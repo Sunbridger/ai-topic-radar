@@ -1,5 +1,5 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,7 +27,7 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 30
+   "count": 49
   },
   "GitHub Trending": {
    "ok": true,
@@ -43,15 +43,15 @@
   }
  },
  "stats": {
-  "in": 262,
-  "sensitive": 3,
-  "seen": 5,
-  "dup": 33,
-  "stale": 44,
-  "ai": 29,
-  "trend": 123
+  "in": 281,
+  "sensitive": 4,
+  "seen": 7,
+  "dup": 32,
+  "stale": 1,
+  "ai": 66,
+  "trend": 131
  },
  "cards": 10,
- "note": "今日AI短剧与AI视频玩法素材最足，工具类以开源剪辑和小模型体验为主。",
+ "note": "今日 AI 热点集中在安全减速与智能体工具，适合做借势科普和实测。",
  "pushed": true
 }
