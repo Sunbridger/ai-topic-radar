@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-03",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,7 +27,7 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 49
+   "count": 30
   },
   "GitHub Trending": {
    "ok": true,
@@ -39,19 +39,19 @@
   },
   "X / FxTwitter": {
    "ok": true,
-   "count": 6
+   "count": 9
   }
  },
  "stats": {
-  "in": 281,
-  "sensitive": 4,
-  "seen": 7,
-  "dup": 32,
-  "stale": 1,
-  "ai": 66,
-  "trend": 131
+  "in": 265,
+  "sensitive": 8,
+  "seen": 9,
+  "dup": 31,
+  "stale": 12,
+  "ai": 52,
+  "trend": 125
  },
- "cards": 10,
- "note": "今日 AI 热点集中在安全减速与智能体工具，适合做借势科普和实测。",
+ "cards": 9,
+ "note": "AI图争议与隐私注入最贴近大众，工具类选题偏技术需降门槛。",
  "pushed": true
 }
