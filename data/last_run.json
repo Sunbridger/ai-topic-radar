@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,31 +27,32 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 30
+   "count": 28
   },
   "GitHub Trending": {
    "ok": true,
    "count": 16
   },
   "arXiv": {
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)"
   },
   "X / FxTwitter": {
    "ok": true,
-   "count": 9
+   "count": 3
   }
  },
  "stats": {
-  "in": 265,
-  "sensitive": 8,
-  "seen": 9,
-  "dup": 31,
-  "stale": 12,
-  "ai": 52,
-  "trend": 125
+  "in": 217,
+  "sensitive": 3,
+  "seen": 10,
+  "dup": 39,
+  "stale": 3,
+  "ai": 14,
+  "trend": 121
  },
- "cards": 9,
- "note": "AI图争议与隐私注入最贴近大众，工具类选题偏技术需降门槛。",
+ "cards": 10,
+ "note": "AI二创争议与开源模型发布最热，短剧和就业话题易落地。",
  "pushed": true
 }
