@@ -27,32 +27,31 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 28
+   "count": 42
   },
   "GitHub Trending": {
    "ok": true,
    "count": 16
   },
   "arXiv": {
-   "ok": false,
-   "count": 0,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)"
+   "ok": true,
+   "count": 40
   },
   "X / FxTwitter": {
    "ok": true,
-   "count": 3
+   "count": 15
   }
  },
  "stats": {
-  "in": 217,
-  "sensitive": 3,
-  "seen": 10,
-  "dup": 39,
-  "stale": 3,
-  "ai": 14,
-  "trend": 121
+  "in": 283,
+  "sensitive": 4,
+  "seen": 15,
+  "dup": 34,
+  "stale": 10,
+  "ai": 64,
+  "trend": 122
  },
  "cards": 10,
- "note": "AI二创争议与开源模型发布最热，短剧和就业话题易落地。",
+ "note": "今日模型开源与工具落地双热，本地部署和实用玩法最值得写。",
  "pushed": true
 }
