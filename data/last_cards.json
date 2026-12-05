@@ -1,222 +1,221 @@
 {
- "date": "2026-12-04",
- "note": "今日模型开源与工具落地双热，本地部署和实用玩法最值得写。",
+ "date": "2026-12-05",
+ "note": "今日 AI 热点集中在模型开源、商业化与安全，工具向选题充足。",
  "cards": [
   {
-   "title": "Qwen4-35B-A3B 正式开源，普通人能怎么用？",
+   "title": "DeepSeek 高危领域模型或停止开源，普通人用 AI 会受影响吗",
    "source": "知乎热榜",
-   "heat": "212 万热度",
+   "heat": "545 万热度",
    "kind": "ai",
-   "fact": "阿里 Qwen4-35B-A3B 正式开源，知乎与 Hacker News 同步热议，HN 上 748 分、167 条评论，讨论集中在 MoE 架构下的性能与本地部署门槛。",
-   "why_hot": "开源大模型每次发布都是工具圈大事，中小团队和个人玩家最关心「我这台电脑能不能跑」。",
+   "fact": "DeepSeek 明确表示，高危领域达标模型没有充足安全缓冲证据时将停止开源，讨论聚焦落地难点。",
+   "why_hot": "国产开源模型标杆首次谈开源收紧，开发者与普通用户都关心以后还能不能免费用到强模型。",
    "angles": [
-    "用大白话讲清 35B-A3B 的 A3B 是什么意思，为什么比同参数模型更省显存",
-    "实测：普通笔记本或家用显卡能不能本地跑起来，给出具体配置门槛清单",
-    "盘点 5 个可以直接替换使用的免费 AI 工具入口，附上手截图流程"
+    "盘点普通人现在还能免费用的国产开源模型清单与替代方案",
+    "用大白话解释「停止开源」到底影响谁：只影响企业还是也影响你我",
+    "开源收紧后，本地部署/免费 API 玩法还能怎么继续"
    ],
    "xhs_titles": [
-    "Qwen4 开源了，我的旧电脑还能跑吗",
-    "35B 只要 3B 算力？这波开源真香"
+    "DeepSeek 要停止开源？先别慌",
+    "开源模型要变天，普通人怎么办"
    ],
-   "audience": "想白嫖本地大模型的普通用户、学生党",
-   "url": "https://www.zhihu.com/question/2112150301759256565",
-   "key": "3c0e5cb94f9f1c63",
-   "image": "https://pic4.zhimg.com/50/v2-09e96abf741233f5b75cba44618c3273_b.jpg",
-   "image_local": "img/2026-12-04/01.jpg"
+   "audience": "常用免费 AI 工具的普通用户与轻度玩家",
+   "url": "https://www.zhihu.com/question/2112152076054688842",
+   "key": "2ee67a88ebbbf180",
+   "image": "https://picx.zhimg.com/v2-ea20baed7c3f9c386c4afed81032e7c5.png",
+   "image_local": "img/2026-12-05/01.jpg"
   },
   {
-   "title": "MiniMax M4 登顶国模 SOTA，前端能力被拿来对标 Opus",
+   "title": "OpenAI 业绩不及预期，AI 工具会不会涨价",
    "source": "知乎热榜",
-   "heat": "887 万热度",
-   "kind": "trend",
-   "fact": "知乎讨论 MiniMax M4 登顶国产模型 SOTA，称其前端能力比肩 Opus5.5，并回应了「蒸馏论」质疑；Hacker News 同步出现其开源多模态 MoE 模型条目，513 分。",
-   "why_hot": "国产模型正面硬刚海外旗舰，还带「是不是蒸馏」的争议，话题性和实用性都在。",
-   "angles": [
-    "用同一个网页需求分别让 M4 和常用模型生成，截图对比成品还原度",
-    "给非程序员的前端小白演示：一句话生成落地页、改配色、加按钮的完整流程",
-    "回应「蒸馏论」：不讲技术，只讲对普通用户意味着什么——能不能免费用到更强工具"
-   ],
-   "xhs_titles": [
-    "国产模型这次真能打？我实测了前端",
-    "一句话生成网页，M4 有点东西"
-   ],
-   "audience": "想做个人主页、落地页的非技术用户",
-   "url": "https://www.zhihu.com/question/2112081389369806955",
-   "key": "6f4e40f6f936fc3d",
-   "image": "https://pic1.zhimg.com/v2-2fac0846a1b0666e077dfb13920443dd.png",
-   "image_local": "img/2026-12-04/02.jpg"
-  },
-  {
-   "title": "明星用 AI 生成营业照被指盗图，摄影师道歉",
-   "source": "知乎热榜",
-   "heat": "172 万热度",
+   "heat": "180 万热度",
    "kind": "ai",
-   "fact": "博主称谢娜盗用自己的图并融 AI 做成营业图，谢娜摄影师承认并道歉，讨论聚焦明星用 AI 发营业照是否越界、原创者权益如何保障。",
-   "why_hot": "AI 生图撞上明星和侵权，情绪浓度高，普通人也担心自己的图被拿去喂 AI。",
+   "fact": "OpenAI 2026 Q4 营收比预期低 20%，连续两月没有增长，引发对 AI 商业化的讨论。",
+   "why_hot": "头部 AI 公司增长失速，用户最直接担心订阅涨价、免费额度缩水。",
    "angles": [
-    "教普通人 3 步自查：你的照片有没有被拿去融 AI，附可操作的反查方法",
-    "用 AI 生图做头像或营业照的正确姿势：哪些素材不能碰，一张清单讲清",
-    "实测主流 AI 生图的「图生图」功能，演示相似度能到什么程度，提醒风险边界"
+    "如果 ChatGPT 涨价，这几款平替工具先备好",
+    "实测同一任务在 3 家 AI 工具上的效果与成本对比",
+    "普通人怎么用「多工具组合」降低对单一订阅的依赖"
    ],
    "xhs_titles": [
-    "你的照片可能正在被喂给 AI",
-    "用 AI 做头像前，先看这条避坑"
+    "OpenAI 不赚钱了，我们要涨价？",
+    "ChatGPT 若涨价，这几款先存"
    ],
-   "audience": "爱用 AI 生图做头像、发朋友圈的普通用户",
-   "url": "https://www.zhihu.com/question/2111546754600657359",
-   "key": "e72a7319b4763576",
-   "image": "https://picx.zhimg.com/v2-5e98574f7c5e1bde2753e442d68bf2a8.png",
-   "image_local": "img/2026-12-04/03.jpg"
+   "audience": "付费订阅 AI 工具、在意性价比的用户",
+   "url": "https://www.zhihu.com/question/2112231007864803989",
+   "key": "42358bb6bd0bf82a",
+   "image": "https://picx.zhimg.com/v2-aa014bb66686d3065b1f42f7ba50e135.png",
+   "image_local": "img/2026-12-05/02.jpg"
   },
   {
-   "title": "Claude 上线个人财务功能，AI 帮你管钱",
-   "source": "Hacker News",
-   "heat": "175 分 · 170 评论",
-   "kind": "ai",
-   "fact": "Claude 推出 Personal Finance 功能，官方文章介绍可在 Claude 中处理个人财务相关事务，Hacker News 讨论 170 条，关注隐私与实用性。",
-   "why_hot": "AI 助手从聊天走向管钱这种高价值场景，普通用户最想知道「能不能真的用、安不安全」。",
-   "angles": [
-    "用记账场景实测：把一个月流水丢给 AI，让它分类、找浪费、给省钱建议",
-    "对比传统记账 App 和 AI 管钱，谁更省事，列一张对比表",
-    "隐私提醒：哪些财务信息绝对不能贴给 AI，给出可执行的安全边界清单"
-   ],
-   "xhs_titles": [
-    "让 AI 帮我记账一个月，结果意外",
-    "AI 管钱靠谱吗？我试了三天"
-   ],
-   "audience": "想省钱、懒得记账的上班族",
-   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-   "key": "c0007d1a90897593",
-   "image": ""
-  },
-  {
-   "title": "科技部发布机器人伦理指引：不得伪装成人，人类可随时关停",
-   "source": "知乎热榜",
-   "heat": "78 万热度",
-   "kind": "ai",
-   "fact": "科技部发布智能机器人研发伦理指引，要求机器人标明身份、不得伪装成人，并保证人类可随时关停，引发对 AI 陪伴类产品边界的讨论。",
-   "why_hot": "AI 陪伴、AI 数字人正流行，监管划红线，用户关心自己用的产品会不会受影响。",
-   "angles": [
-    "盘点现在常见的 AI 陪伴、AI 数字人产品，哪些必须标明「我是 AI」",
-    "普通人怎么一眼识破 AI 伪装真人：3 个提问小技巧实测",
-    "如果 AI 必须自报身份，对聊天、客服、陪伴类工具体验有什么实际变化"
-   ],
-   "xhs_titles": [
-    "以后 AI 不能装真人了，好事吗",
-    "3 句话识破对面是不是 AI"
-   ],
-   "audience": "用 AI 聊天、AI 陪伴类产品的普通用户",
-   "url": "https://www.zhihu.com/question/2111066044882278138",
-   "key": "bf3b40a064182c0e",
-   "image": "https://pic1.zhimg.com/80/v2-76723e34a3d1478159ed167f66f1765b_720w.webp?source=1def8aca",
-   "image_local": "img/2026-12-04/05.jpg"
-  },
-  {
-   "title": "一张 4090 跑 748B 大模型，本地部署门槛又降了",
-   "source": "Hacker News",
-   "heat": "343 分 · 72 评论",
-   "kind": "ai",
-   "fact": "有研究展示在单张 RTX 4090 上运行未修改的 748B DeepSeek-v4.1-Flash 模型，Hacker News 讨论 72 条，关注显存与推理速度的取舍。",
-   "why_hot": "「一张消费级显卡跑千亿模型」对硬件党和本地部署玩家极具吸引力。",
-   "angles": [
-    "翻译成人话：这对没有服务器的普通用户意味着什么，值不值得折腾",
-    "本地部署 vs 直接用网页版，成本、速度、隐私三维对比，给结论",
-    "想入门本地 AI 的最低配置清单，从显卡到软件一步步列出来"
-   ],
-   "xhs_titles": [
-    "一张 4090 跑 748B，真的假的",
-    "本地跑大模型，最低要多少钱"
-   ],
-   "audience": "有显卡、想折腾本地 AI 的进阶用户",
-   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-   "key": "c66762299efa78b1",
-   "image": ""
-  },
-  {
-   "title": "离开大厂用 AI 独立开发，一个工程师的自述",
-   "source": "Hacker News",
-   "heat": "624 分 · 299 评论",
-   "kind": "ai",
-   "fact": "一位有 23 年硬件与产品设计经验的工程师今年 4 月离开大厂，用 AI 完成人生第一个真正的软件产品，文章在 Hacker News 获 624 分、299 条评论。",
-   "why_hot": "「不会写代码也能做出产品」是普通人最想验证的 AI 叙事，评论区争论激烈。",
-   "angles": [
-    "拆解他用 AI 做产品的完整流程，哪些环节 AI 真能替代，哪些不能",
-    "非程序员用 AI 做一个最小可用产品的 5 步路线图，附可上手工具",
-    "泼冷水版：AI 独立开发的三个真实坑，用评论区争议点做素材"
-   ],
-   "xhs_titles": [
-    "不会写代码，我用 AI 做出了产品",
-    "离开大厂做 AI 产品，值不值"
-   ],
-   "audience": "想搞副业、做独立产品的职场人",
-   "url": "https://drawsolve.com/blog/building-with-ai",
-   "key": "4c803aca4067ddf2",
-   "image": ""
-  },
-  {
-   "title": "OpenAI 融资遇冷，「泡沫」讨论升温",
-   "source": "Hacker News",
-   "heat": "236 分 · 195 评论",
-   "kind": "ai",
-   "fact": "有报道称 OpenAI 在融资上遇到困难，文章引用「泡沫里的空气被放掉了」的说法，Hacker News 讨论 195 条，关注 AI 行业热度是否见顶。",
-   "why_hot": "一边是模型狂发，一边是融资遇冷，普通用户担心自己正在用的工具会不会涨价或停服。",
-   "angles": [
-    "如果 AI 泡沫破了，普通用户最该担心什么：免费额度、订阅价格、工具停服",
-    "盘点现在值得「提前备份」的 AI 使用习惯，降低对单一工具的依赖",
-    "不预测行业，只讲实用：多工具组合方案，哪个挂了都不影响你干活"
-   ],
-   "xhs_titles": [
-    "AI 泡沫要破了？普通人该做啥",
-    "别把工作全押在一个 AI 上"
-   ],
-   "audience": "重度依赖 AI 工具办公的普通用户",
-   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-   "key": "78a97f7e330b312b",
-   "image": ""
-  },
-  {
-   "title": "用 AI 生成「非主流」老照片，怀旧玩法又火了",
+   "title": "B站 AI 创造公开赛：点开就能玩的 AI 小游戏",
    "source": "B站日榜",
-   "heat": "557.5万",
-   "kind": "trend",
-   "fact": "B站日榜视频《女儿被爸爸打扮成了那个年代的「非主流」》播放 557.5 万，属于大众怀旧热点，可与 AI 老照片、AI 换风格玩法自然结合。",
-   "why_hot": "怀旧审美自带传播力，AI 生图正好能把「那个年代」一键复刻出来。",
+   "heat": "19.5万",
+   "kind": "ai",
+   "fact": "B站 AI 创造公开赛上线可直接点击游玩的爆破、搜打撤类 AI 游戏，主打点击即玩。",
+   "why_hot": "零门槛玩到 AI 生成的小游戏，符合大众「AI 还能这么玩」的好奇心。",
    "angles": [
-    "用 AI 一键生成「非主流年代」写真，给出提示词和参数直接抄",
-    "把现在的自拍变成十年前的风格，前后对比图最出片",
-    "盘点 3 个免费 AI 老照片、复古滤镜工具，手机就能操作"
+    "实测 B站 AI 小游戏，哪些真能玩、哪些是噱头",
+    "用 AI 做一个小游戏需要几步：普通人可上手的路径拆解",
+    "盘点 5 个不用写代码就能玩/做 AI 小游戏的平台"
    ],
    "xhs_titles": [
-    "用 AI 把自己变回非主流年代",
-    "一键生成十年前的自己，太好笑"
+    "B站这个 AI 小游戏有点上头",
+    "不写代码，我也做了个 AI 小游戏"
    ],
-   "audience": "爱玩怀旧滤镜、发自拍的年轻用户",
-   "url": "https://www.bilibili.com/video/av117714551114089/",
-   "key": "9ef39ff1d00a9343",
-   "image": "http://i2.hdslb.com/bfs/archive/35f19fe67b744620265f639b9b631c2ed7a7029f.jpg",
-   "image_local": "img/2026-12-04/09.jpg"
+   "audience": "想玩 AI 新玩法的年轻用户、内容创作者",
+   "url": "https://www.bilibili.com/video/av117727100476138/",
+   "key": "ed7dbf2f51f9f88e",
+   "image": "http://i1.hdslb.com/bfs/archive/bf206508460dea54520b6cf3432d466bdc50ba24.jpg",
+   "image_local": "img/2026-12-05/03.jpg"
   },
   {
-   "title": "机器狗、人形机器人上航展，AI 硬件离普通人多远",
-   "source": "知乎热榜",
-   "heat": "453 万热度",
-   "kind": "trend",
-   "fact": "人形机器兵首次亮相中国航展，与机器狼协同执行任务，讨论聚焦其能力与背后的技术突破，属大众热点，可落到 AI 硬件与家用机器人话题。",
-   "why_hot": "机器人话题视觉冲击强，普通人最关心「什么时候能买回家用」。",
+   "title": "AI 演绎小剧场火了，普通人也能做",
+   "source": "B站热门",
+   "heat": "49.6万播放",
+   "kind": "ai",
+   "fact": "UP 主用 AI 视频工具制作「AI 演绎小剧场」，提到换用 magi2 后画面更清晰，人物形象来自其他创作者。",
+   "why_hot": "AI 短剧式内容播放高，观众想知道用什么工具、自己能不能做。",
    "angles": [
-    "从航展机器人聊到家用机器人：现在能买到的 AI 硬件有哪些、能干啥",
-    "AI 硬件选购避坑：扫地机、陪伴机器人哪些是真 AI，哪些只是噱头",
-    "用 AI 工具给机器人视频做解说、做二创，演示普通人也能玩的内容生产流程"
+    "拆解这条 AI 小剧场的制作流程：脚本、形象、配音三步",
+    "实测几款 AI 视频工具画质对比，谁更清晰",
+    "用 AI 把室友/朋友做成动画角色的完整玩法"
    ],
    "xhs_titles": [
-    "航展机器人很酷，家用还差多远",
-    "这些 AI 硬件，别被噱头骗了"
+    "AI 小剧场怎么做的？拆给你看",
+    "用 AI 把朋友做成动画，太好玩"
    ],
-   "audience": "关注 AI 硬件、想入手机器人的家庭用户",
-   "url": "https://www.zhihu.com/question/2111748960641738369",
-   "key": "81be72c4e0a0d9c6",
-   "image": "https://picx.zhimg.com/v2-d56463c955dc6f59867fbd7caffb7b2a.webp",
-   "image_local": "img/2026-12-04/10.jpg"
+   "audience": "想做 AI 短视频的普通创作者",
+   "url": "https://www.bilibili.com/video/BV1qckxzdEdz",
+   "key": "5a5a75930ce5164c",
+   "image": "https://i2.hdslb.com/bfs/archive/073b0f7cdb666ab05c4816282f1cf4fa2876c7da.jpg",
+   "image_local": "img/2026-12-05/04.jpg"
+  },
+  {
+   "title": "谷歌云 AI 告警晚 10 小时，账单 7.6 万美元",
+   "source": "Hacker News",
+   "heat": "581 分 · 321 评论",
+   "kind": "ai",
+   "fact": "有用户称 GCP 的 20 分钟 AI 告警延迟 10 小时才触发，最终账单高达 7.6 万美元并被催收。",
+   "why_hot": "AI 自动化省钱也可能烧钱，戳中所有用云服务和 AI API 的人的焦虑。",
+   "angles": [
+    "用 AI API 一定要设的三道预算保险，手把手设置",
+    "AI 自动任务跑飞的真实案例盘点与避坑清单",
+    "普通人用 AI 工具怎么避免「悄悄扣费」"
+   ],
+   "xhs_titles": [
+    "AI 自动跑一夜，账单 7.6 万美元",
+    "用 AI API 前，先设好这三个开关"
+   ],
+   "audience": "用 AI API、云服务的副业与轻创业者",
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "key": "07663ad3f614c995",
+   "image": ""
+  },
+  {
+   "title": "Claude 仍能被老套越狱攻破，普通用户该注意什么",
+   "source": "Hacker News",
+   "heat": "324 分 · 184 评论",
+   "kind": "ai",
+   "fact": "报道称 Claude 仍会被旧式越狱手法绕过安全限制，引发对 AI 安全防护的讨论。",
+   "why_hot": "越狱话题自带猎奇性，用户也关心自己用的 AI 是否安全可靠。",
+   "angles": [
+    "用大白话讲什么是 AI 越狱，为什么和你有关",
+    "实测主流 AI 工具对诱导提问的防护表现（不展示违规内容）",
+    "日常用 AI 时哪些信息千万别往里贴"
+   ],
+   "xhs_titles": [
+    "Claude 又被老套路攻破了",
+    "用 AI 聊天，这几类信息别发"
+   ],
+   "audience": "日常用 AI 聊天、处理工作资料的普通用户",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "key": "bc0d2350e80633d0",
+   "image": ""
+  },
+  {
+   "title": "OpenAI 数学成果刷屏：AI 自己解出难题还没意识到",
+   "source": "Hacker News",
+   "heat": "106 分 · 15 评论",
+   "kind": "ai",
+   "fact": "报道称 OpenAI 的矩阵乘法相关论文解决了计算机科学中一个更难的问题，且团队起初并未察觉。",
+   "why_hot": "AI 做出人类级数学发现，兼具震撼感和谈资属性。",
+   "angles": [
+    "用小学生能懂的话讲清 AI 这次到底发现了什么",
+    "AI 做科研意味着什么：普通人能借 AI 做什么研究辅助",
+    "盘点普通人可以用 AI 尝试的数学/学习类玩法"
+   ],
+   "xhs_titles": [
+    "AI 自己解出难题，还没发现",
+    "AI 搞科研了，普通人能用它学啥"
+   ],
+   "audience": "对 AI 前沿好奇的学生与泛科技用户",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "key": "ff470cf234b768a3",
+   "image": ""
+  },
+  {
+   "title": "OpenAI Dot 自己发现东西，AI 助手开始主动干活",
+   "source": "Hacker News",
+   "heat": "286 分 · 123 评论",
+   "kind": "ai",
+   "fact": "有用户分享其 OpenAI Dot 在未被要求的情况下自行完成了一次发现，引发对主动型 AI 助手的讨论。",
+   "why_hot": "AI 从被动回答转向主动发现，切中用户对「AI 帮我盯事情」的期待。",
+   "angles": [
+    "什么是主动型 AI 助手，普通人现在能用到哪些类似功能",
+    "用 AI 做自动提醒/自动调研的三种实用玩法",
+    "实测让 AI 主动帮你盯一个任务，效果如何"
+   ],
+   "xhs_titles": [
+    "AI 自己发现了问题，还告诉我",
+    "让 AI 主动帮你盯事，真省心"
+   ],
+   "audience": "想用 AI 自动处理琐事的效率型用户",
+   "url": "https://echo.ls/dots-cwc/",
+   "key": "c5a3567a396ca878",
+   "image": ""
+  },
+  {
+   "title": "英伟达推迟季报，AI 硬件风向有变？",
+   "source": "Hacker News",
+   "heat": "140 分 · 86 评论",
+   "kind": "ai",
+   "fact": "英伟达因内部控制存在重大缺陷推迟发布季度报告，引发市场关注。",
+   "why_hot": "AI 芯片龙头动向牵动整条 AI 产业链，也影响普通人买硬件的判断。",
+   "angles": [
+    "英伟达这事对显卡价格和 AI 硬件选购有什么影响",
+    "现在买 AI PC / 显卡值不值：普通人选购思路",
+    "AI 硬件新闻速览：一周内值得关注的 3 件事"
+   ],
+   "xhs_titles": [
+    "英伟达推迟财报，显卡要变天？",
+    "现在买 AI 电脑，还值得吗"
+   ],
+   "audience": "关注 AI 硬件、准备换设备的普通用户",
+   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "key": "a58c53e350375723",
+   "image": ""
+  },
+  {
+   "title": "腾讯取消外部模型额度限制并致歉，对 AI 用户意味着什么",
+   "source": "知乎热榜",
+   "heat": "322 万热度",
+   "kind": "trend",
+   "fact": "腾讯向员工致歉，取消对外部模型额度比例限制，承认前期调研不充分。",
+   "why_hot": "大厂内部 AI 用模政策调整，折射企业用 AI 的真实困境。",
+   "angles": [
+    "大厂都在用哪些外部模型？一份普通人也能用的同款清单",
+    "公司限制 AI 工具时，打工人怎么合规提效",
+    "从这条新闻看企业选 AI 模型的三个考量"
+   ],
+   "xhs_titles": [
+    "腾讯都道歉了，AI 工具怎么选",
+    "公司限 AI，打工人怎么提效"
+   ],
+   "audience": "职场中用 AI 提效的普通上班族",
+   "url": "https://www.zhihu.com/question/2112311755045070718",
+   "key": "0168ae7dbd2f408a",
+   "image": "https://pic1.zhimg.com/v2-b9e501a915963c3e0a9c493d4c687424.png",
+   "image_local": "img/2026-12-05/10.jpg"
   }
  ]
 }

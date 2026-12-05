@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,11 +27,11 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 42
+   "count": 40
   },
   "GitHub Trending": {
    "ok": true,
-   "count": 16
+   "count": 11
   },
   "arXiv": {
    "ok": true,
@@ -39,19 +39,19 @@
   },
   "X / FxTwitter": {
    "ok": true,
-   "count": 15
+   "count": 12
   }
  },
  "stats": {
-  "in": 283,
-  "sensitive": 4,
-  "seen": 15,
-  "dup": 34,
-  "stale": 10,
-  "ai": 64,
-  "trend": 122
+  "in": 273,
+  "sensitive": 5,
+  "seen": 4,
+  "dup": 33,
+  "stale": 48,
+  "ai": 24,
+  "trend": 125
  },
  "cards": 10,
- "note": "今日模型开源与工具落地双热，本地部署和实用玩法最值得写。",
+ "note": "今日 AI 热点集中在模型开源、商业化与安全，工具向选题充足。",
  "pushed": true
 }
