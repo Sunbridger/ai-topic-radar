@@ -1,221 +1,178 @@
 {
- "date": "2026-12-05",
- "note": "今日 AI 热点集中在模型开源、商业化与安全，工具向选题充足。",
+ "date": "2026-12-06",
+ "note": "AI工具类硬货多，DeepSeek与本地部署最值得先写。",
  "cards": [
   {
-   "title": "DeepSeek 高危领域模型或停止开源，普通人用 AI 会受影响吗",
+   "title": "AI剧里的人脸为啥都长得像？",
    "source": "知乎热榜",
-   "heat": "545 万热度",
+   "heat": "90 万热度",
    "kind": "ai",
-   "fact": "DeepSeek 明确表示，高危领域达标模型没有充足安全缓冲证据时将停止开源，讨论聚焦落地难点。",
-   "why_hot": "国产开源模型标杆首次谈开源收紧，开发者与普通用户都关心以后还能不能免费用到强模型。",
+   "fact": "知乎热榜讨论AI剧人物脸高度雷同，是训练素材、模型局限还是创作者偷懒。",
+   "why_hot": "AI短剧、AI图大量涌入内容平台，普通人一眼看出“同一张脸”，共鸣强、门槛低。",
    "angles": [
-    "盘点普通人现在还能免费用的国产开源模型清单与替代方案",
-    "用大白话解释「停止开源」到底影响谁：只影响企业还是也影响你我",
-    "开源收紧后，本地部署/免费 API 玩法还能怎么继续"
+    "用同一句提示词在3个AI生图工具生成人物，对比脸型相似度，做成九宫格实测",
+    "拆解AI脸雷同的3个原因：训练素材偏、模型默认审美、创作者复用同一模板",
+    "教读者用3步提示词技巧（年龄、地域、面部特征描述）生成不撞脸的AI角色"
    ],
    "xhs_titles": [
-    "DeepSeek 要停止开源？先别慌",
-    "开源模型要变天，普通人怎么办"
+    "AI剧的脸为啥都长一样？实测3款工具",
+    "别再生成同一张AI脸！3个提示词技巧"
    ],
-   "audience": "常用免费 AI 工具的普通用户与轻度玩家",
-   "url": "https://www.zhihu.com/question/2112152076054688842",
-   "key": "2ee67a88ebbbf180",
-   "image": "https://picx.zhimg.com/v2-ea20baed7c3f9c386c4afed81032e7c5.png",
-   "image_local": "img/2026-12-05/01.jpg"
+   "audience": "做AI短剧、AI头像、AI写真的普通用户",
+   "url": "https://www.zhihu.com/question/2110839680786874920",
+   "key": "fcd8b3178feea069",
+   "image": "https://pic1.zhimg.com/80/v2-6f0306c756731abc30031cdaeeea6ea8_1440w.webp",
+   "image_local": "img/2026-12-06/01.jpg"
   },
   {
-   "title": "OpenAI 业绩不及预期，AI 工具会不会涨价",
+   "title": "DeepSeek开源门槛声明下架风波",
    "source": "知乎热榜",
-   "heat": "180 万热度",
+   "heat": "39 关注 · 22 回答",
    "kind": "ai",
-   "fact": "OpenAI 2026 Q4 营收比预期低 20%，连续两月没有增长，引发对 AI 商业化的讨论。",
-   "why_hot": "头部 AI 公司增长失速，用户最直接担心订阅涨价、免费额度缩水。",
+   "fact": "12月3日晚DeepSeek发布风险管理政策摘要，称考虑对最先进模型设发布限制，引发“不再开源”猜测，4日该文件已从官网撤下，传闻为法务误传。",
+   "why_hot": "开源与闭源直接关系普通用户能否免费用到强模型，讨论迅速发酵。",
    "angles": [
-    "如果 ChatGPT 涨价，这几款平替工具先备好",
-    "实测同一任务在 3 家 AI 工具上的效果与成本对比",
-    "普通人怎么用「多工具组合」降低对单一订阅的依赖"
+    "用大白话讲清“开源权重”对普通用户意味着什么：免费能用、能本地跑、能改",
+    "盘点普通人现在还能免费用到的DeepSeek入口和用法，做一张清单",
+    "复盘这次文件下架时间线，教读者怎么判断模型“会不会突然收费”"
    ],
    "xhs_titles": [
-    "OpenAI 不赚钱了，我们要涨价？",
-    "ChatGPT 若涨价，这几款先存"
+    "DeepSeek要闭源了？先别慌看这篇",
+    "开源模型若收费，普通人还有哪些免费路"
    ],
-   "audience": "付费订阅 AI 工具、在意性价比的用户",
-   "url": "https://www.zhihu.com/question/2112231007864803989",
-   "key": "42358bb6bd0bf82a",
-   "image": "https://picx.zhimg.com/v2-aa014bb66686d3065b1f42f7ba50e135.png",
-   "image_local": "img/2026-12-05/02.jpg"
-  },
-  {
-   "title": "B站 AI 创造公开赛：点开就能玩的 AI 小游戏",
-   "source": "B站日榜",
-   "heat": "19.5万",
-   "kind": "ai",
-   "fact": "B站 AI 创造公开赛上线可直接点击游玩的爆破、搜打撤类 AI 游戏，主打点击即玩。",
-   "why_hot": "零门槛玩到 AI 生成的小游戏，符合大众「AI 还能这么玩」的好奇心。",
-   "angles": [
-    "实测 B站 AI 小游戏，哪些真能玩、哪些是噱头",
-    "用 AI 做一个小游戏需要几步：普通人可上手的路径拆解",
-    "盘点 5 个不用写代码就能玩/做 AI 小游戏的平台"
-   ],
-   "xhs_titles": [
-    "B站这个 AI 小游戏有点上头",
-    "不写代码，我也做了个 AI 小游戏"
-   ],
-   "audience": "想玩 AI 新玩法的年轻用户、内容创作者",
-   "url": "https://www.bilibili.com/video/av117727100476138/",
-   "key": "ed7dbf2f51f9f88e",
-   "image": "http://i1.hdslb.com/bfs/archive/bf206508460dea54520b6cf3432d466bdc50ba24.jpg",
-   "image_local": "img/2026-12-05/03.jpg"
-  },
-  {
-   "title": "AI 演绎小剧场火了，普通人也能做",
-   "source": "B站热门",
-   "heat": "49.6万播放",
-   "kind": "ai",
-   "fact": "UP 主用 AI 视频工具制作「AI 演绎小剧场」，提到换用 magi2 后画面更清晰，人物形象来自其他创作者。",
-   "why_hot": "AI 短剧式内容播放高，观众想知道用什么工具、自己能不能做。",
-   "angles": [
-    "拆解这条 AI 小剧场的制作流程：脚本、形象、配音三步",
-    "实测几款 AI 视频工具画质对比，谁更清晰",
-    "用 AI 把室友/朋友做成动画角色的完整玩法"
-   ],
-   "xhs_titles": [
-    "AI 小剧场怎么做的？拆给你看",
-    "用 AI 把朋友做成动画，太好玩"
-   ],
-   "audience": "想做 AI 短视频的普通创作者",
-   "url": "https://www.bilibili.com/video/BV1qckxzdEdz",
-   "key": "5a5a75930ce5164c",
-   "image": "https://i2.hdslb.com/bfs/archive/073b0f7cdb666ab05c4816282f1cf4fa2876c7da.jpg",
-   "image_local": "img/2026-12-05/04.jpg"
-  },
-  {
-   "title": "谷歌云 AI 告警晚 10 小时，账单 7.6 万美元",
-   "source": "Hacker News",
-   "heat": "581 分 · 321 评论",
-   "kind": "ai",
-   "fact": "有用户称 GCP 的 20 分钟 AI 告警延迟 10 小时才触发，最终账单高达 7.6 万美元并被催收。",
-   "why_hot": "AI 自动化省钱也可能烧钱，戳中所有用云服务和 AI API 的人的焦虑。",
-   "angles": [
-    "用 AI API 一定要设的三道预算保险，手把手设置",
-    "AI 自动任务跑飞的真实案例盘点与避坑清单",
-    "普通人用 AI 工具怎么避免「悄悄扣费」"
-   ],
-   "xhs_titles": [
-    "AI 自动跑一夜，账单 7.6 万美元",
-    "用 AI API 前，先设好这三个开关"
-   ],
-   "audience": "用 AI API、云服务的副业与轻创业者",
-   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "key": "07663ad3f614c995",
+   "audience": "用DeepSeek写文案、做表格的普通用户",
+   "url": "https://www.zhihu.com/question/2112565731204375932",
+   "key": "4a4390b5dc14c5c1",
    "image": ""
   },
   {
-   "title": "Claude 仍能被老套越狱攻破，普通用户该注意什么",
-   "source": "Hacker News",
-   "heat": "324 分 · 184 评论",
+   "title": "免费跑Claude Code的项目冲上GitHub榜",
+   "source": "GitHub Trending",
+   "heat": "397 stars today",
    "kind": "ai",
-   "fact": "报道称 Claude 仍会被旧式越狱手法绕过安全限制，引发对 AI 安全防护的讨论。",
-   "why_hot": "越狱话题自带猎奇性，用户也关心自己用的 AI 是否安全可靠。",
+   "fact": "free-claude-code项目称可在终端、App、IDE或手机上免费使用Claude Code、Codex等十余种编码工具，标称13亿+免费token。",
+   "why_hot": "Claude Code付费门槛高，“免费额度”直击想用AI写代码又不想付费的人。",
    "angles": [
-    "用大白话讲什么是 AI 越狱，为什么和你有关",
-    "实测主流 AI 工具对诱导提问的防护表现（不展示违规内容）",
-    "日常用 AI 时哪些信息千万别往里贴"
+    "实测这个免费方案能不能跑通，从注册到出第一行代码全流程截图",
+    "不写代码的人也能用：用它做表格脚本、批量改文件名、整理文件的实际案例",
+    "免费额度类工具的避坑清单：额度真假、隐私风险、什么时候该换回官方"
    ],
    "xhs_titles": [
-    "Claude 又被老套路攻破了",
-    "用 AI 聊天，这几类信息别发"
+    "13亿免费token？Claude Code白嫖实测",
+    "不写代码也能用Claude Code，我试了"
    ],
-   "audience": "日常用 AI 聊天、处理工作资料的普通用户",
-   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "key": "bc0d2350e80633d0",
+   "audience": "想用AI写脚本、做自动化的非开发者",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "key": "cfedff0e34b67224",
+   "image": "https://opengraph.githubassets.com/1/Alishahryar1/free-claude-code",
+   "image_local": "img/2026-12-06/03.jpg"
+  },
+  {
+   "title": "Strata：普通电脑一键跑大模型",
+   "source": "GitHub Trending",
+   "heat": "804 stars today",
+   "kind": "ai",
+   "fact": "Strata是面向消费级硬件的AI推理引擎，支持Windows/Linux/Mac一键安装，兼容Intel、AMD、Nvidia和Apple硬件。",
+   "why_hot": "本地跑大模型一直是高门槛话题，一键安装+全硬件支持降低了尝试成本。",
+   "angles": [
+    "用一台普通笔记本实测一键安装，跑通后测生成速度和效果",
+    "讲清本地跑模型的3个好处：不联网、不花钱、隐私数据不出本机",
+    "对比本地模型和网页版AI：写文案、改简历、总结文档分别该用哪个"
+   ],
+   "xhs_titles": [
+    "普通电脑也能跑大模型？一键安装实测",
+    "不花钱不联网，本地AI装好就能用"
+   ],
+   "audience": "有普通笔记本、在意隐私和成本的用户",
+   "url": "https://github.com/Niko1221/Strata",
+   "key": "d5d75ce2f8a5bded",
+   "image": "https://opengraph.githubassets.com/1/Niko1221/Strata",
+   "image_local": "img/2026-12-06/04.jpg"
+  },
+  {
+   "title": "给AI编程助手喂设计规范，UI自动统一",
+   "source": "GitHub Trending",
+   "heat": "1,600 stars today",
+   "kind": "ai",
+   "fact": "awesome-design-md收集了各大品牌设计系统的DESIGN.md文件分析，放进项目后coding agent可生成风格匹配的UI。",
+   "why_hot": "非设计师用AI做页面最怕风格乱，这个思路简单可复制，星数一天破千。",
+   "angles": [
+    "用一份DESIGN.md让AI生成统一风格的个人主页，前后对比图",
+    "教读者3步写出自己的DESIGN.md：配色、字号、圆角、按钮规范",
+    "同一需求分别不给和给设计规范，让AI做两版页面，对比差距"
+   ],
+   "xhs_titles": [
+    "给AI一份设计规范，页面瞬间不土了",
+    "不会设计也能让AI做出统一风格UI"
+   ],
+   "audience": "用AI做落地页、作品集、小店页面的普通人",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "key": "66fec25ce32aac02",
+   "image": "https://opengraph.githubassets.com/1/VoltAgent/awesome-design-md",
+   "image_local": "img/2026-12-06/05.jpg"
+  },
+  {
+   "title": "Mistral推出面向大型代码库的编码agent",
+   "source": "Hacker News",
+   "heat": "345 分 · 120 评论",
+   "kind": "ai",
+   "fact": "Mistral发布Vibe，定位为面向大型代码库的coding agent。",
+   "why_hot": "编码agent赛道持续升温，海外开发者讨论度高，国内普通用户关注度一般。",
+   "angles": [
+    "用一句话讲清coding agent和聊天式AI写代码的区别，配动图演示",
+    "非程序员视角：这类工具能帮我改博客、修网页错位吗？实测一次",
+    "盘点当前主流编码agent各自适合谁，做一张选择对照表"
+   ],
+   "xhs_titles": [
+    "又一个AI写代码神器，普通人能用吗",
+    "AI编程agent这么多，到底该选哪个"
+   ],
+   "audience": "做独立站、博客、想入门的轻度用户",
+   "url": "https://mistral.ai/products/vibe/",
+   "key": "3685d49faa9468c2",
    "image": ""
   },
   {
-   "title": "OpenAI 数学成果刷屏：AI 自己解出难题还没意识到",
+   "title": "巴西就YouTube假AI医生向谷歌追责",
    "source": "Hacker News",
-   "heat": "106 分 · 15 评论",
+   "heat": "169 分 · 58 评论",
    "kind": "ai",
-   "fact": "报道称 OpenAI 的矩阵乘法相关论文解决了计算机科学中一个更难的问题，且团队起初并未察觉。",
-   "why_hot": "AI 做出人类级数学发现，兼具震撼感和谈资属性。",
+   "fact": "巴西就YouTube上冒充医生的AI虚假内容向谷歌追责。",
+   "why_hot": "AI生成假专家内容泛滥，普通人担心被误导，和日常刷视频强相关。",
    "angles": [
-    "用小学生能懂的话讲清 AI 这次到底发现了什么",
-    "AI 做科研意味着什么：普通人能借 AI 做什么研究辅助",
-    "盘点普通人可以用 AI 尝试的数学/学习类玩法"
+    "教读者3招识别AI假医生、假专家视频：口型、手部、资质查证",
+    "用AI工具实测生成一条“假专家”视频，展示破绽在哪里",
+    "整理一份AI内容自查清单：哪些领域的内容看到要先怀疑"
    ],
    "xhs_titles": [
-    "AI 自己解出难题，还没发现",
-    "AI 搞科研了，普通人能用它学啥"
+    "刷到AI假医生？3招一眼识破",
+    "AI假专家视频泛滥，这几处破绽很明显"
    ],
-   "audience": "对 AI 前沿好奇的学生与泛科技用户",
-   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-   "key": "ff470cf234b768a3",
+   "audience": "常刷短视频、关心家人被骗的普通用户",
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "key": "479fd13c0ffee381",
    "image": ""
   },
   {
-   "title": "OpenAI Dot 自己发现东西，AI 助手开始主动干活",
+   "title": "AI诈骗经济研究：说服话术如何让人上当",
    "source": "Hacker News",
-   "heat": "286 分 · 123 评论",
+   "heat": "124 分 · 49 评论",
    "kind": "ai",
-   "fact": "有用户分享其 OpenAI Dot 在未被要求的情况下自行完成了一次发现，引发对主动型 AI 助手的讨论。",
-   "why_hot": "AI 从被动回答转向主动发现，切中用户对「AI 帮我盯事情」的期待。",
+   "fact": "一项研究讨论AI驱动的诈骗经济，涉及说服知识与消费者脆弱性。",
+   "why_hot": "AI降低诈骗内容生产成本，普通人防骗需求强，话题贴近生活。",
    "angles": [
-    "什么是主动型 AI 助手，普通人现在能用到哪些类似功能",
-    "用 AI 做自动提醒/自动调研的三种实用玩法",
-    "实测让 AI 主动帮你盯一个任务，效果如何"
+    "用AI生成一段诈骗话术做演示，再逐句拆解套路关键词",
+    "给爸妈的3条AI诈骗防线：转账前必做的一步、可疑话术清单",
+    "实测主流AI会不会拒绝生成诈骗文案，展示各家安全边界"
    ],
    "xhs_titles": [
-    "AI 自己发现了问题，还告诉我",
-    "让 AI 主动帮你盯事，真省心"
+    "AI诈骗话术长这样，逐句拆给你看",
+    "教爸妈防AI诈骗，这3条最实用"
    ],
-   "audience": "想用 AI 自动处理琐事的效率型用户",
-   "url": "https://echo.ls/dots-cwc/",
-   "key": "c5a3567a396ca878",
+   "audience": "关心家人防骗、常收陌生信息的用户",
+   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "key": "09d09be149cb69a2",
    "image": ""
-  },
-  {
-   "title": "英伟达推迟季报，AI 硬件风向有变？",
-   "source": "Hacker News",
-   "heat": "140 分 · 86 评论",
-   "kind": "ai",
-   "fact": "英伟达因内部控制存在重大缺陷推迟发布季度报告，引发市场关注。",
-   "why_hot": "AI 芯片龙头动向牵动整条 AI 产业链，也影响普通人买硬件的判断。",
-   "angles": [
-    "英伟达这事对显卡价格和 AI 硬件选购有什么影响",
-    "现在买 AI PC / 显卡值不值：普通人选购思路",
-    "AI 硬件新闻速览：一周内值得关注的 3 件事"
-   ],
-   "xhs_titles": [
-    "英伟达推迟财报，显卡要变天？",
-    "现在买 AI 电脑，还值得吗"
-   ],
-   "audience": "关注 AI 硬件、准备换设备的普通用户",
-   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-   "key": "a58c53e350375723",
-   "image": ""
-  },
-  {
-   "title": "腾讯取消外部模型额度限制并致歉，对 AI 用户意味着什么",
-   "source": "知乎热榜",
-   "heat": "322 万热度",
-   "kind": "trend",
-   "fact": "腾讯向员工致歉，取消对外部模型额度比例限制，承认前期调研不充分。",
-   "why_hot": "大厂内部 AI 用模政策调整，折射企业用 AI 的真实困境。",
-   "angles": [
-    "大厂都在用哪些外部模型？一份普通人也能用的同款清单",
-    "公司限制 AI 工具时，打工人怎么合规提效",
-    "从这条新闻看企业选 AI 模型的三个考量"
-   ],
-   "xhs_titles": [
-    "腾讯都道歉了，AI 工具怎么选",
-    "公司限 AI，打工人怎么提效"
-   ],
-   "audience": "职场中用 AI 提效的普通上班族",
-   "url": "https://www.zhihu.com/question/2112311755045070718",
-   "key": "0168ae7dbd2f408a",
-   "image": "https://pic1.zhimg.com/v2-b9e501a915963c3e0a9c493d4c687424.png",
-   "image_local": "img/2026-12-05/10.jpg"
   }
  ]
 }

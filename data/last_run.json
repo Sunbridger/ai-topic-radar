@@ -1,5 +1,5 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,11 +27,11 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 40
+   "count": 32
   },
   "GitHub Trending": {
    "ok": true,
-   "count": 11
+   "count": 14
   },
   "arXiv": {
    "ok": true,
@@ -43,15 +43,15 @@
   }
  },
  "stats": {
-  "in": 273,
-  "sensitive": 5,
-  "seen": 4,
-  "dup": 33,
+  "in": 268,
+  "sensitive": 6,
+  "seen": 3,
+  "dup": 30,
   "stale": 48,
-  "ai": 24,
+  "ai": 31,
   "trend": 125
  },
- "cards": 10,
- "note": "今日 AI 热点集中在模型开源、商业化与安全，工具向选题充足。",
+ "cards": 8,
+ "note": "AI工具类硬货多，DeepSeek与本地部署最值得先写。",
  "pushed": true
 }
