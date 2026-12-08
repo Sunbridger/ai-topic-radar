@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,11 +27,11 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 28
+   "count": 38
   },
   "GitHub Trending": {
    "ok": true,
-   "count": 12
+   "count": 16
   },
   "arXiv": {
    "ok": true,
@@ -39,19 +39,19 @@
   },
   "X / FxTwitter": {
    "ok": true,
-   "count": 12
+   "count": 9
   }
  },
  "stats": {
-  "in": 262,
+  "in": 273,
   "sensitive": 4,
-  "seen": 2,
-  "dup": 31,
-  "stale": 51,
-  "ai": 21,
-  "trend": 129
+  "seen": 6,
+  "dup": 32,
+  "stale": 5,
+  "ai": 61,
+  "trend": 126
  },
- "cards": 9,
- "note": "今日AI热点偏技术圈，工具实测与省钱玩法最契合账号。",
+ "cards": 10,
+ "note": "AI 替代焦虑与本地部署工具双热，借势安全话题可落地。",
  "pushed": true
 }
