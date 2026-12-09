@@ -1,223 +1,199 @@
 {
- "date": "2026-12-08",
- "note": "AI 替代焦虑与本地部署工具双热，借势安全话题可落地。",
+ "date": "2026-12-09",
+ "note": "今日AI热点密集，隐私安全与AI红利最贴普通用户。",
  "cards": [
   {
-   "title": "段永平说Claude写了99%代码，普通人该慌吗",
-   "source": "知乎热榜",
-   "heat": "300 万热度",
-   "kind": "ai",
-   "fact": "段永平称 Claude 已经写了 99% 的代码、码农基本都会失业，引发对程序员未来竞争力的讨论。",
-   "why_hot": "AI 替代焦虑直接砸到高薪职业，非技术用户也想借机看清 AI 能干到哪一步。",
-   "angles": [
-    "用 Claude 实测写一个小工具，把从需求到跑通的全程截图，看它到底能替代多少人工",
-    "列出 5 个非程序员也能用 Claude 完成的代码类任务（改表格脚本、批量重命名、爬公开数据）",
-    "对比 Claude 与国内可用 AI 写同一段代码的结果，讲清普通人怎么验收 AI 代码"
-   ],
-   "xhs_titles": [
-    "99%代码AI写？我实测了Claude",
-    "不会写代码的人，现在能靠AI做啥"
-   ],
-   "audience": "担心被 AI 替代的职场人、想用 AI 提效的非技术用户",
-   "url": "https://www.zhihu.com/question/2113565941862884685",
-   "key": "10f06cfde342086d",
-   "image": "https://picx.zhimg.com/80/v2-497dde897170e704eecb5606dda6f604_720w.webp?source=1def8aca",
-   "image_local": "img/2026-12-08/01.jpg"
-  },
-  {
-   "title": "OpenAI 传要做 AI 手机，富士康代工",
-   "source": "知乎热榜",
-   "heat": "76 万热度",
-   "kind": "ai",
-   "fact": "传闻富士康获得 OpenAI 手机项目订单，讨论若 OpenAI 真做 AI 手机可能带来哪些突破。",
-   "why_hot": "AI 硬件是今年最大想象空间，手机又是人人有的设备，天然吸眼球。",
-   "angles": [
-    "盘点现在手机里已经能用的 AI 功能，哪些是真有用、哪些是噱头",
-    "预测 OpenAI 手机最可能先做的 3 个场景（语音助手、拍照理解、跨 App 自动操作）",
-    "现在就能提前体验：把手机变成 AI 助手的 4 个设置和 App 组合"
-   ],
-   "xhs_titles": [
-    "OpenAI要做手机了？先看现在能用的",
-    "AI手机还没来，这些功能先用起来"
-   ],
-   "audience": "关注 AI 硬件的普通用户、想提前用上 AI 手机体验的人",
-   "url": "https://www.zhihu.com/question/2106791347248166278",
-   "key": "2d822b522ca3cd5d",
-   "image": "https://pic3.zhimg.com/50/v2-2d625ce8a3c4dc2dc4543a2e9fac76ac_b.jpg",
-   "image_local": "img/2026-12-08/02.jpg"
-  },
-  {
-   "title": "AI 像 00 年互联网：普通人现在该做什么",
+   "title": "马斯克称AI奇点已到来",
    "source": "微博热搜",
-   "heat": "35万",
+   "heat": "32万",
    "kind": "ai",
-   "fact": "微博话题讨论「发现 AI 有点像 00 年的互联网」，把当下 AI 阶段与早期互联网类比。",
-   "why_hot": "类比好懂，唤起错过上一波互联网红利的中年焦虑和入场冲动。",
+   "fact": "马斯克在社交平台表态称AI奇点已经到来，引发大众对AI发展速度与普通人生活变化的讨论。",
+   "why_hot": "马斯克自带流量，奇点话题直接戳中普通人对AI替代工作的焦虑与好奇。",
    "angles": [
-    "用 00 年互联网的 4 个机会对照今天 AI 的 4 个入门方向（写作、作图、做表、客服）",
-    "普通人零成本试 AI 的一周计划：每天一个工具一个任务",
-    "采访身边 3 个用 AI 赚钱/省时间的人，讲他们怎么起步"
+    "用3个日常场景实测现在的AI到底有多强，验证奇点说法",
+    "盘点普通人今年最该上手的5个AI工具清单",
+    "对比三年前和现在的AI能力，做时间线式图文"
    ],
    "xhs_titles": [
-    "AI像00年互联网，普通人别再看戏",
-    "错过互联网，这次AI别再错过"
+    "马斯克说奇点来了，我实测了3天",
+    "AI奇点已到？普通人先学这5个工具"
    ],
-   "audience": "想入场但不知从哪开始的普通职场人和宝妈",
-   "url": "https://s.weibo.com/weibo?q=%E5%8F%91%E7%8E%B0AI%E6%9C%89%E7%82%B9%E5%83%8F00%E5%B9%B4%E7%9A%84%E4%BA%92%E8%81%94%E7%BD%91",
-   "key": "9d8e197e5f55ba2a",
+   "audience": "对AI好奇但没入门的普通上班族与学生",
+   "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E6%96%AF%E5%85%8B%E7%A7%B0AI%E5%A5%87%E7%82%B9%E5%B7%B2%E5%88%B0%E6%9D%A5",
+   "key": "6a0ee883019cc112",
    "image": ""
   },
   {
-   "title": "智驾撞车事故：AI 能力边界怎么跟普通人讲",
-   "source": "抖音热榜",
-   "heat": "人民日报",
+   "title": "AI效率红利在2026年流向了谁",
+   "source": "知乎热榜",
+   "heat": "204 万热度",
    "kind": "ai",
-   "fact": "男子高速开智驾时睡着，车辆冲入施工区域撞得腾空，交警提醒智能驾驶不是自动驾驶。",
-   "why_hot": "人民日报发布，安全话题传播极广，AI 能力被高估是大众共同痛点。",
+   "fact": "知乎热榜讨论AI带来的巨大效率红利在2026年究竟被哪些人获得，引发对AI收益分配的讨论。",
+   "why_hot": "打工人关心自己是不是被AI红利落下，话题有强代入感和焦虑感。",
    "angles": [
-    "用这次事故讲清「AI 辅助」和「AI 自动」的区别，套用到写作、翻译、客服工具上",
-    "列出 5 个最容易高估 AI 的日常场景，以及正确用法",
-    "教一套「AI 输出三秒检查法」，避免直接照搬 AI 结果"
+    "拆解普通人能拿到的3类AI红利：省时间、接私活、学新技能",
+    "实测同一份工作用AI和不用AI的耗时对比",
+    "列出今年最值得投入的AI提效场景清单"
    ],
    "xhs_titles": [
-    "智驾撞车提醒：AI别当全自动用",
-    "AI帮你干活，但这几件事别全信"
+    "AI红利都去哪了？我算了一笔账",
+    "2026年AI红利，普通人这样接住"
    ],
-   "audience": "日常用 AI 工具但不懂技术边界的普通用户",
-   "url": "https://www.douyin.com/video/7716379269970152758",
-   "key": "70d2dfc6758c97f4",
-   "image": "https://p26-sign.douyinpic.com/tos-cn-i-dy/bb8bd11c1bfc4f859d92ef1e5f2d9833~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1797922800&x-signature=khtH%2BCRM5JFVMtR3eu2xB0bigc4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=20261208154228DAB77FE2C9336D75F2AD",
-   "image_local": "img/2026-12-08/04.jpg"
+   "audience": "想用AI提效但不知从哪下手的职场人",
+   "url": "https://www.zhihu.com/question/2111522390534353730",
+   "key": "023a9c3ed5bf9125",
+   "image": "https://pic3.zhimg.com/100/v2-b9cd9e9a449924879fc2f79f9ef13a90_r.jpg",
+   "image_local": "img/2026-12-09/02.jpg"
   },
   {
-   "title": "在 Mac 上跑本地大模型，新工具让它更简单",
-   "source": "GitHub Trending",
-   "heat": "1,026 stars today",
+   "title": "别给AI乱传文件：隐私泄露与训练风险",
+   "source": "知乎热榜",
+   "heat": "190 万热度",
    "kind": "ai",
-   "fact": "magnitude 是开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让普通 Mac 和 PC 也能跑模型，支持 Apple Silicon、NVIDIA、AMD、Intel。",
-   "why_hot": "本地跑 AI 省钱又隐私，星数一天破千，说明需求真实。",
+   "fact": "网友提醒不要随意给AI上传文件，可能造成隐私泄露并被用于训练，引发对AI使用安全的讨论。",
+   "why_hot": "人人都在传文件给AI，隐私风险直接关系到每个用户，焦虑感强。",
    "angles": [
-    "手把手在 Mac 上装 magnitude，跑通第一个本地模型",
-    "本地模型 vs 在线模型：费用、隐私、速度三项实测对比",
-    "哪些任务适合本地跑（改稿、总结、翻译），哪些还是得用在线大模型"
+    "实测常见AI工具上传文件后的隐私设置开关在哪",
+    "列出4类绝对不能传给AI的文件清单",
+    "给出脱敏后再喂AI的3步操作法"
    ],
    "xhs_titles": [
-    "Mac也能跑大模型了，手把手教你",
-    "不花钱不联网，本地AI这样装"
+    "别再把文件乱传AI了，真会出事",
+    "喂AI前先做这3步，隐私不裸奔"
    ],
-   "audience": "有 Mac 或游戏本、在意隐私和费用的普通用户",
-   "url": "https://github.com/magnitudedev/magnitude",
-   "key": "e96b95e4ad8a2bb0",
-   "image": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
-   "image_local": "img/2026-12-08/05.jpg"
+   "audience": "常用AI处理文档的办公族与学生",
+   "url": "https://www.zhihu.com/question/2063358431243630519",
+   "key": "5772c9d89b03f4e3",
+   "image": "https://picx.zhimg.com/80/v2-44f7eb2f56abc0058056ed415148da10_720w.webp?source=1def8aca",
+   "image_local": "img/2026-12-09/03.jpg"
   },
   {
-   "title": "把想法一键变流程图，archify 实测",
-   "source": "GitHub Trending",
-   "heat": "712 stars today",
+   "title": "微软AI CEO称故意落后OpenAI和Anthropic",
+   "source": "知乎热榜",
+   "heat": "206 万热度",
    "kind": "ai",
-   "fact": "archify 能把任何想法、计划或代码库转成交互式图表或一页答案，支持 10 种图表类型、架构诊断和讲解视频。",
-   "why_hot": "不用画图功底就能出专业图表，职场汇报刚需，星数涨得快。",
+   "fact": "微软AI CEO表示团队是故意落后于OpenAI和Anthropic，引发对微软AI策略与产品节奏的讨论。",
+   "why_hot": "大厂互怼自带话题度，用户关心这会不会影响自己用的Copilot等产品。",
    "angles": [
-    "用一段工作想法丢给 archify，看它生成流程图的全过程",
-    "对比 archify 和手动用 AI 画图的效果，哪个更适合写方案",
-    "3 个直接能用的场景：做项目计划、梳理副业流程、给老板讲方案"
+    "盘点微软系AI工具现状，哪些好用哪些鸡肋",
+    "对比Copilot与ChatGPT同任务实测",
+    "解读落后策略对普通用户意味着什么"
    ],
    "xhs_titles": [
-    "想法变流程图，这工具太省事了",
-    "不会画图也能做专业方案图"
+    "微软承认故意落后，Copilot还能用吗",
+    "微软AI认输？我实测了它家工具"
    ],
-   "audience": "要写方案做汇报的职场人、做副业的内容创作者",
-   "url": "https://github.com/tt-a1i/archify",
-   "key": "1ea170657f80152d",
-   "image": "https://opengraph.githubassets.com/1/tt-a1i/archify",
-   "image_local": ""
+   "audience": "在用Copilot等微软AI产品的普通用户",
+   "url": "https://www.zhihu.com/question/2113749979558954389",
+   "key": "f33635dd38583191",
+   "image": "https://pic1.zhimg.com/v2-fc8656fa09c18e7fa53083790b50a7c0.png",
+   "image_local": "img/2026-12-09/04.jpg"
   },
   {
-   "title": "让 AI 直接操作你的浏览器，OpenCLI 玩法",
-   "source": "GitHub Trending",
-   "heat": "124 stars today",
-   "kind": "ai",
-   "fact": "OpenCLI 能把任意网站变成命令行，自动操作已登录的 Chrome，内置 170 多个网站适配，支持 Claude Code、Cursor、MCP。",
-   "why_hot": "让 AI 替你点网页是很多人想象的场景，工具落地就有话题。",
-   "angles": [
-    "用 OpenCLI 让 AI 自动整理收藏夹或抓取公开信息，全程录屏",
-    "讲清「AI 操作浏览器」能做什么、不能做什么，避免踩坑",
-    "给非程序员的最低门槛玩法：从 3 个内置适配网站开始试"
-   ],
-   "xhs_titles": [
-    "让AI替你点网页，这玩法真上头",
-    "浏览器自动化，普通人也能玩"
-   ],
-   "audience": "爱折腾效率工具的上班族和自媒体人",
-   "url": "https://github.com/jackwener/OpenCLI",
-   "key": "cdc3b2b5efd044bf",
-   "image": "https://opengraph.githubassets.com/1/jackwener/OpenCLI",
-   "image_local": "img/2026-12-08/07.jpg"
-  },
-  {
-   "title": "AI 技能到底重不重要？老外吵翻了",
-   "source": "Hacker News",
-   "heat": "309 分 · 275 评论",
-   "kind": "ai",
-   "fact": "Hacker News 讨论「AI 技能是否无关紧要」，起因是公司内部分享 AI 工作流后，有人认为会用 AI 并不构成真正技能。",
-   "why_hot": "直接戳中「学 AI 提示词有没有用」的普遍疑惑，讨论量大。",
-   "angles": [
-    "把评论区两种观点翻译成人话，普通人该信哪边",
-    "实测同一任务：会写提示词 vs 随便问，结果差多少",
-    "真正拉开差距的不是提示词，而是这 3 个习惯"
-   ],
-   "xhs_titles": [
-    "AI技能没用？吵完我悟了",
-    "提示词到底值不值得学，实测"
-   ],
-   "audience": "刚学 AI、纠结要不要深入学的普通用户",
-   "url": "https://news.ycombinator.com/item?id=50796504",
-   "key": "b1bd4dd1cf899946",
-   "image": ""
-  },
-  {
-   "title": "学校禁用搜索里的 AI 功能，家长该想什么",
-   "source": "Hacker News",
-   "heat": "116 分 · 74 评论",
-   "kind": "ai",
-   "fact": "纽约市学校关闭 Google 搜索中的 AI 功能，表示「我们要表明立场」。",
-   "why_hot": "AI 进校园争议大，家长和老师都关心孩子该不该用 AI。",
-   "angles": [
-    "家长视角：孩子用 AI 写作业，哪些用法该管、哪些该鼓励",
-    "给学生的 3 个 AI 学习用法：提问、讲解、自测，而不是代写",
-    "普通用户怎么关掉搜索里的 AI 摘要，找回原始结果"
-   ],
-   "xhs_titles": [
-    "学校禁用AI，家长该管到什么程度",
-    "孩子用AI写作业，这样引导才对"
-   ],
-   "audience": "有学龄孩子的家长、关心 AI 教育影响的用户",
-   "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
-   "key": "fbf151175fe53408",
-   "image": ""
-  },
-  {
-   "title": "AI 帮数学家攻难题，普通人能学到什么",
+   "title": "B站AI动画《聊斋·陆判》自制出圈",
    "source": "B站热门",
-   "heat": "21.8万播放",
+   "heat": "82.9万播放",
    "kind": "ai",
-   "fact": "B 站视频讨论莱文特相关进展：AI 创造新理论，击破 ABC 猜想等八大难题。",
-   "why_hot": "AI 攻数学难题自带震撼感，B 站播放已起量。",
+   "fact": "B站UP主用AI自制聊斋系列动画《陆判》上集，取材原著换心换头故事，播放量82.9万。",
+   "why_hot": "AI做动画门槛骤降，普通人对用AI讲故事的玩法兴趣很高。",
    "angles": [
-    "用大白话讲这条新闻到底说了什么，别夸大也别贬低",
-    "AI 做科研的套路，普通人可以照搬到工作和学习里",
-    "从这条新闻看 AI 擅长什么、不擅长什么，给普通用户的使用建议"
+    "拆解一条AI动画从脚本到成片的工具链",
+    "用AI复刻经典故事做短片的入门流程",
+    "盘点3个适合新手的AI视频生成工具对比"
    ],
    "xhs_titles": [
-    "AI破解数学难题？说人话版",
-    "AI搞科研，普通人能抄的3招"
+    "他用AI做了聊斋动画，我拆了流程",
+    "零基础用AI做动画，先学这3步"
    ],
-   "audience": "对 AI 前沿好奇、想理解 AI 能力边界的普通用户",
-   "url": "https://www.bilibili.com/video/BV1NFkozZEzF",
-   "key": "3637eba8f1b4cf9f",
-   "image": "https://i1.hdslb.com/bfs/archive/8196dc55dc58a5447243bf0d223b6d78d9c61a82.jpg",
-   "image_local": "img/2026-12-08/10.jpg"
+   "audience": "想做AI视频但没基础的内容爱好者",
+   "url": "https://www.bilibili.com/video/BV15ikQzZET6",
+   "key": "1292a9702e39c1f5",
+   "image": "https://i1.hdslb.com/bfs/archive/a320f0d362484d59229c336e000bdbd4ae1c38cd.jpg",
+   "image_local": "img/2026-12-09/05.jpg"
+  },
+  {
+   "title": "Local LLM development is here?",
+   "source": "Hacker News",
+   "heat": "334 分 · 317 评论",
+   "kind": "ai",
+   "fact": "HN热帖讨论本地大模型开发是否已经成熟，评论区围绕本地跑模型的硬件与体验展开。",
+   "why_hot": "本地跑AI意味着隐私和免费，普通用户对不联网用AI兴趣上升。",
+   "angles": [
+    "用大白话解释本地大模型是什么、适合谁",
+    "盘点3款傻瓜式本地AI工具的上手体验",
+    "本地AI和云端AI在隐私与效果上的对比"
+   ],
+   "xhs_titles": [
+    "本地跑AI真来了？普通人也能装",
+    "不联网也能用AI，这3款试试"
+   ],
+   "audience": "在意隐私、想免费长期用AI的用户",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "key": "ddf668e4b348cb3f",
+   "image": ""
+  },
+  {
+   "title": "GitHub Copilot Fusion：三分之一步骤的编码智能体",
+   "source": "Hacker News",
+   "heat": "193 分 · 117 评论",
+   "kind": "ai",
+   "fact": "GitHub发布Copilot Fusion，称其在编码智能体中成本仅为三分之一，引发开发者与AI编程用户关注。",
+   "why_hot": "AI写代码成本大降，非开发者做小工具的门槛也随之降低。",
+   "angles": [
+    "用Copilot类工具零代码做一个小工具的实测",
+    "对比几款AI编程工具的成本与效果",
+    "不会写代码的人如何用AI做出第一个小应用"
+   ],
+   "xhs_titles": [
+    "AI写代码便宜三分之二，我试了",
+    "不会代码也能用AI做小工具"
+   ],
+   "audience": "想用AI做小工具的非技术用户",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "key": "b505d4dd0e888a24",
+   "image": ""
+  },
+  {
+   "title": "OpenRouter发布State of AI 2026",
+   "source": "Hacker News",
+   "heat": "421 分 · 146 评论",
+   "kind": "ai",
+   "fact": "OpenRouter发布2026年AI现状报告，汇总模型使用与调用情况，引发对当下主流模型格局的讨论。",
+   "why_hot": "年度报告类内容信息密度高，用户想知道大家到底在用哪个AI。",
+   "angles": [
+    "用报告数据盘点今年最受欢迎的AI模型",
+    "按用途推荐模型：写作、编程、图片各选谁",
+    "把报告结论翻译成普通人选工具的3条建议"
+   ],
+   "xhs_titles": [
+    "2026大家都在用哪个AI？看数据",
+    "年度AI报告，帮你选对工具"
+   ],
+   "audience": "在多个AI工具间犹豫的普通用户",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "key": "51b98017f36a2c64",
+   "image": ""
+  },
+  {
+   "title": "开源全双工语音交互智能体AmphionLive",
+   "source": "arXiv",
+   "heat": "2026-12-08",
+   "kind": "ai",
+   "fact": "arXiv发布AmphionLive，开源全双工语音交互智能体，公开数据、模型与实时运行框架。",
+   "why_hot": "语音AI是普通人最直观的交互方式，开源意味着更多免费玩法。",
+   "angles": [
+    "用大白话讲全双工语音AI和普通语音助手的区别",
+    "盘点能免费体验的语音AI工具与玩法",
+    "语音AI在练口语、做播客场景的实测"
+   ],
+   "xhs_titles": [
+    "语音AI升级了，像真人一样对话",
+    "用语音AI练口语，实测有效"
+   ],
+   "audience": "想用语音AI练口语、做内容的人",
+   "url": "http://arxiv.org/abs/2612.13684v1",
+   "key": "8256620f5fc0ec44",
+   "image": ""
   }
  ]
 }
