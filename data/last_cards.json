@@ -1,199 +1,222 @@
 {
- "date": "2026-12-09",
- "note": "今日AI热点密集，隐私安全与AI红利最贴普通用户。",
+ "date": "2026-12-10",
+ "note": "今日AI视频玩法与免费工具福利最能打，海外模型动态可做补充。",
  "cards": [
   {
-   "title": "马斯克称AI奇点已到来",
+   "title": "豆包工作给教师免费发价值千元会员",
    "source": "微博热搜",
-   "heat": "32万",
+   "heat": "33万",
    "kind": "ai",
-   "fact": "马斯克在社交平台表态称AI奇点已经到来，引发大众对AI发展速度与普通人生活变化的讨论。",
-   "why_hot": "马斯克自带流量，奇点话题直接戳中普通人对AI替代工作的焦虑与好奇。",
+   "fact": "豆包工作宣布向教师免费发放价值千元会员，教师群体可零成本用上AI办公工具。",
+   "why_hot": "教师节式福利+免费千元会员，教师群体转发意愿强，普通人关心自己能否蹭到同类福利。",
    "angles": [
-    "用3个日常场景实测现在的AI到底有多强，验证奇点说法",
-    "盘点普通人今年最该上手的5个AI工具清单",
-    "对比三年前和现在的AI能力，做时间线式图文"
+    "手把手教教师三步领取会员，附截图流程",
+    "教师用豆包工作的5个真实场景：备课、出卷、家长通知",
+    "非教师视角：盘点现在还能免费白嫖的AI会员清单"
    ],
    "xhs_titles": [
-    "马斯克说奇点来了，我实测了3天",
-    "AI奇点已到？普通人先学这5个工具"
+    "教师免费领千元AI会员，别错过",
+    "豆包给老师发千元会员，手慢无"
    ],
-   "audience": "对AI好奇但没入门的普通上班族与学生",
-   "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E6%96%AF%E5%85%8B%E7%A7%B0AI%E5%A5%87%E7%82%B9%E5%B7%B2%E5%88%B0%E6%9D%A5",
-   "key": "6a0ee883019cc112",
+   "audience": "中小学教师及想薅AI会员羊毛的普通用户",
+   "url": "https://s.weibo.com/weibo?q=%E8%B1%86%E5%8C%85%E5%B7%A5%E4%BD%9C%E7%BB%99%E6%95%99%E5%B8%88%E5%85%8D%E8%B4%B9%E5%8F%91%E4%BB%B7%E5%80%BC%E5%8D%83%E5%85%83%E4%BC%9A%E5%91%98",
+   "key": "ae07b6a5f174f71b",
    "image": ""
   },
   {
-   "title": "AI效率红利在2026年流向了谁",
-   "source": "知乎热榜",
-   "heat": "204 万热度",
+   "title": "童年荒诞录：全片由即梦AI制作",
+   "source": "抖音热榜",
+   "heat": "炖捣像素",
    "kind": "ai",
-   "fact": "知乎热榜讨论AI带来的巨大效率红利在2026年究竟被哪些人获得，引发对AI收益分配的讨论。",
-   "why_hot": "打工人关心自己是不是被AI红利落下，话题有强代入感和焦虑感。",
+   "fact": "一条怀旧向短片《童年荒诞录》全片由即梦AI制作，主打00后童年回忆，并挂靠即梦AI创作者成长计划。",
+   "why_hot": "怀旧情绪+全AI制作标签，让普通人第一次直观看到AI能独立成片。",
    "angles": [
-    "拆解普通人能拿到的3类AI红利：省时间、接私活、学新技能",
-    "实测同一份工作用AI和不用AI的耗时对比",
-    "列出今年最值得投入的AI提效场景清单"
+    "拆解这条片子用了即梦哪些功能：图生视频、运镜、配音",
+    "复刻教程：用即梦做一条自己的童年回忆短片",
+    "零基础做AI短片的最小流程：3个提示词模板直接抄"
    ],
    "xhs_titles": [
-    "AI红利都去哪了？我算了一笔账",
-    "2026年AI红利，普通人这样接住"
+    "全片AI做的童年片，我看哭了",
+    "用即梦做童年短片，3步搞定"
    ],
-   "audience": "想用AI提效但不知从哪下手的职场人",
-   "url": "https://www.zhihu.com/question/2111522390534353730",
-   "key": "023a9c3ed5bf9125",
-   "image": "https://pic3.zhimg.com/100/v2-b9cd9e9a449924879fc2f79f9ef13a90_r.jpg",
-   "image_local": "img/2026-12-09/02.jpg"
+   "audience": "想入门AI视频的普通用户、怀旧内容爱好者",
+   "url": "https://www.douyin.com/video/7716817156737862962",
+   "key": "34831d7942843012",
+   "image": "https://p11-sign.douyinpic.com/tos-cn-i-dy/0ae700877e384f57bc7d36d6c8dd66da~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1798106400&x-signature=kedwcZWAf9tTieE1wwFPIGTj5ek%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=20261210184220B08260AE83885652EFD2",
+   "image_local": "img/2026-12-10/02.jpg"
   },
   {
-   "title": "别给AI乱传文件：隐私泄露与训练风险",
-   "source": "知乎热榜",
-   "heat": "190 万热度",
+   "title": "B站AI影视片场：AI短片连续霸榜",
+   "source": "B站日榜",
+   "heat": "150.6万",
    "kind": "ai",
-   "fact": "网友提醒不要随意给AI上传文件，可能造成隐私泄露并被用于训练，引发对AI使用安全的讨论。",
-   "why_hot": "人人都在传文件给AI，隐私风险直接关系到每个用户，焦虑感强。",
+   "fact": "B站AI影视片场作品《她死在分手那天》登日榜，播放150.6万，主打AI生成的情感向影视短片。",
+   "why_hot": "AI短片从炫技转向讲情感故事，观众为剧情买单而非技术。",
    "angles": [
-    "实测常见AI工具上传文件后的隐私设置开关在哪",
-    "列出4类绝对不能传给AI的文件清单",
-    "给出脱敏后再喂AI的3步操作法"
+    "盘点B站AI影视片场3部高分作品，看AI怎么讲故事",
+    "情感向AI短片提示词拆解：如何让AI演出情绪",
+    "普通人做AI短片的设备与工具清单（手机即可）"
    ],
    "xhs_titles": [
-    "别再把文件乱传AI了，真会出事",
-    "喂AI前先做这3步，隐私不裸奔"
+    "B站AI短片150万播放，凭什么",
+    "不会剪辑也能做AI电影感短片"
    ],
-   "audience": "常用AI处理文档的办公族与学生",
-   "url": "https://www.zhihu.com/question/2063358431243630519",
-   "key": "5772c9d89b03f4e3",
-   "image": "https://picx.zhimg.com/80/v2-44f7eb2f56abc0058056ed415148da10_720w.webp?source=1def8aca",
-   "image_local": "img/2026-12-09/03.jpg"
+   "audience": "想做AI短片的内容创作者、影视爱好者",
+   "url": "https://www.bilibili.com/video/av117744364232217/",
+   "key": "6dfaecc0ced5ec08",
+   "image": "http://i2.hdslb.com/bfs/archive/6653a075254b1ae899ff9195e29117a74ce43bc8.jpg",
+   "image_local": "img/2026-12-10/03.jpg"
   },
   {
-   "title": "微软AI CEO称故意落后OpenAI和Anthropic",
-   "source": "知乎热榜",
-   "heat": "206 万热度",
+   "title": "扎啤者联盟：AI全民制作人玩梗灭霸",
+   "source": "B站日榜",
+   "heat": "67.7万",
    "kind": "ai",
-   "fact": "微软AI CEO表示团队是故意落后于OpenAI和Anthropic，引发对微软AI策略与产品节奏的讨论。",
-   "why_hot": "大厂互怼自带话题度，用户关心这会不会影响自己用的Copilot等产品。",
+   "fact": "《扎啤者联盟》以灭霸寻找完美时间线为主题，属B站AI全民制作人活动作品，播放67.7万。",
+   "why_hot": "热门IP+AI整活，门槛低、梗密度高，容易引发二创跟风。",
    "angles": [
-    "盘点微软系AI工具现状，哪些好用哪些鸡肋",
-    "对比Copilot与ChatGPT同任务实测",
-    "解读落后策略对普通用户意味着什么"
+    "用AI把经典影视角色做成自己的短剧，工具与提示词分享",
+    "AI全民制作人活动参赛攻略：怎么投、做什么题材容易上榜",
+    "整活向AI视频的3个套路：换脸、改剧情、加特效"
    ],
    "xhs_titles": [
-    "微软承认故意落后，Copilot还能用吗",
-    "微软AI认输？我实测了它家工具"
+    "用AI拍灭霸短剧，太好笑了",
+    "AI整活视频，0基础也能上榜"
    ],
-   "audience": "在用Copilot等微软AI产品的普通用户",
-   "url": "https://www.zhihu.com/question/2113749979558954389",
-   "key": "f33635dd38583191",
-   "image": "https://pic1.zhimg.com/v2-fc8656fa09c18e7fa53083790b50a7c0.png",
-   "image_local": "img/2026-12-09/04.jpg"
+   "audience": "爱玩梗的年轻用户、AI视频新手",
+   "url": "https://www.bilibili.com/video/av117750152432509/",
+   "key": "b801ad13c3dde022",
+   "image": "http://i1.hdslb.com/bfs/archive/c6a9a27702929b403f155d67567e281d6d0a1a43.jpg",
+   "image_local": "img/2026-12-10/04.jpg"
   },
   {
-   "title": "B站AI动画《聊斋·陆判》自制出圈",
-   "source": "B站热门",
-   "heat": "82.9万播放",
-   "kind": "ai",
-   "fact": "B站UP主用AI自制聊斋系列动画《陆判》上集，取材原著换心换头故事，播放量82.9万。",
-   "why_hot": "AI做动画门槛骤降，普通人对用AI讲故事的玩法兴趣很高。",
-   "angles": [
-    "拆解一条AI动画从脚本到成片的工具链",
-    "用AI复刻经典故事做短片的入门流程",
-    "盘点3个适合新手的AI视频生成工具对比"
-   ],
-   "xhs_titles": [
-    "他用AI做了聊斋动画，我拆了流程",
-    "零基础用AI做动画，先学这3步"
-   ],
-   "audience": "想做AI视频但没基础的内容爱好者",
-   "url": "https://www.bilibili.com/video/BV15ikQzZET6",
-   "key": "1292a9702e39c1f5",
-   "image": "https://i1.hdslb.com/bfs/archive/a320f0d362484d59229c336e000bdbd4ae1c38cd.jpg",
-   "image_local": "img/2026-12-09/05.jpg"
-  },
-  {
-   "title": "Local LLM development is here?",
+   "title": "Claude上线Explore：AI应用商店来了",
    "source": "Hacker News",
-   "heat": "334 分 · 317 评论",
+   "heat": "143 分 · 89 评论",
    "kind": "ai",
-   "fact": "HN热帖讨论本地大模型开发是否已经成熟，评论区围绕本地跑模型的硬件与体验展开。",
-   "why_hot": "本地跑AI意味着隐私和免费，普通用户对不联网用AI兴趣上升。",
+   "fact": "Anthropic宣布推出Explore，一个Claude artifacts应用商店，用户可浏览和使用他人制作的Claude小应用。",
+   "why_hot": "AI从聊天框走向应用商店，普通人可一键用现成AI小工具。",
    "angles": [
-    "用大白话解释本地大模型是什么、适合谁",
-    "盘点3款傻瓜式本地AI工具的上手体验",
-    "本地AI和云端AI在隐私与效果上的对比"
+    "Explore里值得先试的5类Claude小应用",
+    "不用写代码，怎么在Claude里做出自己的小工具",
+    "AI应用商店对比：Claude Explore vs 其他平台"
    ],
    "xhs_titles": [
-    "本地跑AI真来了？普通人也能装",
-    "不联网也能用AI，这3款试试"
+    "Claude上线应用商店，免费好用",
+    "不写代码也能做AI小工具"
    ],
-   "audience": "在意隐私、想免费长期用AI的用户",
-   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-   "key": "ddf668e4b348cb3f",
+   "audience": "想用AI提效的办公人群、轻量创作者",
+   "url": "https://claude.com/resources/articles/explore-artifacts",
+   "key": "be358686c6d313bf",
    "image": ""
   },
   {
-   "title": "GitHub Copilot Fusion：三分之一步骤的编码智能体",
+   "title": "AI副业赚钱手册冲上GitHub趋势",
+   "source": "GitHub Trending",
+   "heat": "232 stars today",
+   "kind": "ai",
+   "fact": "开源项目ai-money-maker-handbook登上GitHub趋势，汇总利用AI做副业项目的思路与方法。",
+   "why_hot": "副业+AI双热点，普通人最关心“能不能真的赚到钱”。",
+   "angles": [
+    "手册里最适合新手的3个AI副业方向",
+    "实测其中一个方向：从0到第一笔收入的全过程",
+    "避坑版：AI副业里最常见的3种割韭菜套路"
+   ],
+   "xhs_titles": [
+    "AI副业手册火了，我挑了3个能做",
+    "普通人用AI搞副业，先看这份"
+   ],
+   "audience": "想做副业的上班族、学生党",
+   "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+   "key": "00df2fafe574ba0f",
+   "image": "https://opengraph.githubassets.com/1/XiaomingX/ai-money-maker-handbook",
+   "image_local": "img/2026-12-10/06.jpg"
+  },
+  {
+   "title": "本地AI工作室：聊天绘图视频一个App搞定",
+   "source": "GitHub Trending",
+   "heat": "504 stars today",
+   "kind": "ai",
+   "fact": "开源项目locally-uncensored登上GitHub趋势，号称桌面端一体化本地AI工作室，含聊天、图像、视频生成和编程代理，支持Windows和Linux，无需Docker。",
+   "why_hot": "一个免费App打包所有AI能力，且本地运行，隐私和成本都戳中痛点。",
+   "angles": [
+    "这个本地AI工作室能干什么：功能实测清单",
+    "本地跑AI vs 云端会员：一年能省多少钱",
+    "安装避坑指南：配置要求与常见报错"
+   ],
+   "xhs_titles": [
+    "免费本地AI工作室，聊天绘图全包",
+    "不花会员费，电脑本地跑AI"
+   ],
+   "audience": "有电脑基础、在意隐私和成本的AI用户",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "key": "1afc5fba6d58a245",
+   "image": "https://opengraph.githubassets.com/1/PurpleDoubleD/locally-uncensored",
+   "image_local": "img/2026-12-10/07.jpg"
+  },
+  {
+   "title": "Kimi K3.1 Pro对标Claude，国产模型再进一步",
    "source": "Hacker News",
-   "heat": "193 分 · 117 评论",
+   "heat": "423 分 · 142 评论",
    "kind": "ai",
-   "fact": "GitHub发布Copilot Fusion，称其在编码智能体中成本仅为三分之一，引发开发者与AI编程用户关注。",
-   "why_hot": "AI写代码成本大降，非开发者做小工具的门槛也随之降低。",
+   "fact": "英国AI安全研究所博客称，Kimi K3.1 Pro在其新网络测试环境中表现与Claude Mythos 5相当。",
+   "why_hot": "国产模型与国际头部模型同台对比，引发能力与可用性讨论。",
    "angles": [
-    "用Copilot类工具零代码做一个小工具的实测",
-    "对比几款AI编程工具的成本与效果",
-    "不会写代码的人如何用AI做出第一个小应用"
+    "Kimi K3.1 Pro实测：写作、长文档、代码三项对比",
+    "国产模型怎么选：Kimi、豆包、通义使用场景分工",
+    "普通人用Kimi的5个提效场景"
    ],
    "xhs_titles": [
-    "AI写代码便宜三分之二，我试了",
-    "不会代码也能用AI做小工具"
+    "国产Kimi对标Claude，实测来了",
+    "Kimi新模型，普通人怎么用"
    ],
-   "audience": "想用AI做小工具的非技术用户",
-   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-   "key": "b505d4dd0e888a24",
+   "audience": "关注国产AI工具的办公人群、学生",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "key": "ccae0d4929d9f97b",
    "image": ""
   },
   {
-   "title": "OpenRouter发布State of AI 2026",
+   "title": "AI到底费多少水和电？官方给出数据",
    "source": "Hacker News",
-   "heat": "421 分 · 146 评论",
+   "heat": "242 分 · 260 评论",
    "kind": "ai",
-   "fact": "OpenRouter发布2026年AI现状报告，汇总模型使用与调用情况，引发对当下主流模型格局的讨论。",
-   "why_hot": "年度报告类内容信息密度高，用户想知道大家到底在用哪个AI。",
+   "fact": "OpenAI发布文章，说明AI使用的水和电力消耗情况，回应外界对AI能耗的关注。",
+   "why_hot": "AI能耗争议大，普通人既好奇又担心自己用AI的“环境账”。",
    "angles": [
-    "用报告数据盘点今年最受欢迎的AI模型",
-    "按用途推荐模型：写作、编程、图片各选谁",
-    "把报告结论翻译成普通人选工具的3条建议"
+    "一次AI对话大概耗多少水？用生活化类比讲清",
+    "普通人省AI能耗的3个小习惯",
+    "AI能耗争议：哪些说法被夸大了"
    ],
    "xhs_titles": [
-    "2026大家都在用哪个AI？看数据",
-    "年度AI报告，帮你选对工具"
+    "问一次AI耗多少水？答案意外",
+    "天天用AI，到底费多少电"
    ],
-   "audience": "在多个AI工具间犹豫的普通用户",
-   "url": "https://openrouter.ai/state-of-ai/2026",
-   "key": "51b98017f36a2c64",
+   "audience": "关心AI环境影响与科技话题的普通用户",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+   "key": "fe40fc5f58eba232",
    "image": ""
   },
   {
-   "title": "开源全双工语音交互智能体AmphionLive",
-   "source": "arXiv",
-   "heat": "2026-12-08",
+   "title": "AI Agent记忆难题，开源方案火了",
+   "source": "GitHub Trending",
+   "heat": "1,573 stars today",
    "kind": "ai",
-   "fact": "arXiv发布AmphionLive，开源全双工语音交互智能体，公开数据、模型与实时运行框架。",
-   "why_hot": "语音AI是普通人最直观的交互方式，开源意味着更多免费玩法。",
+   "fact": "开源项目hindsight登上GitHub趋势，主打“会学习的Agent记忆”，单日新增1573星。",
+   "why_hot": "AI记忆是Agent落地关键痛点，开发者与AI玩家都在关注。",
    "angles": [
-    "用大白话讲全双工语音AI和普通语音助手的区别",
-    "盘点能免费体验的语音AI工具与玩法",
-    "语音AI在练口语、做播客场景的实测"
+    "AI记忆是什么：用大白话讲清Agent记不住事的问题",
+    "带记忆的AI助手能帮你做什么：3个日常场景",
+    "普通用户视角：哪些AI工具已经自带长期记忆"
    ],
    "xhs_titles": [
-    "语音AI升级了，像真人一样对话",
-    "用语音AI练口语，实测有效"
+    "AI总忘事？这个开源方案火了",
+    "让AI记住你的3个办法"
    ],
-   "audience": "想用语音AI练口语、做内容的人",
-   "url": "http://arxiv.org/abs/2612.13684v1",
-   "key": "8256620f5fc0ec44",
-   "image": ""
+   "audience": "AI工具深度用户、轻开发者",
+   "url": "https://github.com/hindsightai/hindsight",
+   "key": "ba648c7bfe0946e3",
+   "image": "https://opengraph.githubassets.com/1/hindsightai/hindsight",
+   "image_local": "img/2026-12-10/10.jpg"
   }
  ]
 }

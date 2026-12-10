@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,11 +27,11 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 31
+   "count": 40
   },
   "GitHub Trending": {
    "ok": true,
-   "count": 21
+   "count": 12
   },
   "arXiv": {
    "ok": true,
@@ -39,19 +39,19 @@
   },
   "X / FxTwitter": {
    "ok": true,
-   "count": 3
+   "count": 6
   }
  },
  "stats": {
-  "in": 265,
-  "sensitive": 5,
-  "seen": 4,
-  "dup": 37,
-  "stale": 2,
-  "ai": 64,
+  "in": 268,
+  "sensitive": 11,
+  "seen": 2,
+  "dup": 32,
+  "stale": 3,
+  "ai": 72,
   "trend": 120
  },
- "cards": 9,
- "note": "今日AI热点密集，隐私安全与AI红利最贴普通用户。",
+ "cards": 10,
+ "note": "今日AI视频玩法与免费工具福利最能打，海外模型动态可做补充。",
  "pushed": true
 }
