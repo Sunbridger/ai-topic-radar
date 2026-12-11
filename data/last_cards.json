@@ -1,222 +1,221 @@
 {
- "date": "2026-12-10",
- "note": "今日AI视频玩法与免费工具福利最能打，海外模型动态可做补充。",
+ "date": "2026-12-11",
+ "note": "今日AI热点密集，算力政策与AI内容争议最适合普通用户切入。",
  "cards": [
   {
-   "title": "豆包工作给教师免费发价值千元会员",
-   "source": "微博热搜",
-   "heat": "33万",
+   "title": "英伟达芯片改售为租，海外只能租GPU还要实名监控",
+   "source": "知乎热榜",
+   "heat": "240 万热度",
    "kind": "ai",
-   "fact": "豆包工作宣布向教师免费发放价值千元会员，教师群体可零成本用上AI办公工具。",
-   "why_hot": "教师节式福利+免费千元会员，教师群体转发意愿强，普通人关心自己能否蹭到同类福利。",
+   "fact": "知乎热榜讨论英伟达新规：海外客户只能租GPU不能买，租算力需实名并接受监控；微博同题热度81万。",
+   "why_hot": "算力是AI行业命脉，租售模式变化直接影响开发者与创业者的成本和使用门槛，引发大量讨论。",
    "angles": [
-    "手把手教教师三步领取会员，附截图流程",
-    "教师用豆包工作的5个真实场景：备课、出卷、家长通知",
-    "非教师视角：盘点现在还能免费白嫖的AI会员清单"
+    "普通人视角：算力涨价/租赁化后，国内AI工具会员费会不会跟着涨？盘点现在还能白嫖的AI工具清单",
+    "用「租算力」类比解释云GPU是什么：给非开发者讲清租GPU和自己电脑跑AI的区别，附3个免部署在线AI工具",
+    "盘点受算力政策影响最小的国产AI产品：哪些工具本地/免费可用，做一张对比表"
    ],
    "xhs_titles": [
-    "教师免费领千元AI会员，别错过",
-    "豆包给老师发千元会员，手慢无"
+    "英伟达只租不卖了，AI会更贵吗",
+    "算力都要实名了，普通人用AI受影响吗"
    ],
-   "audience": "中小学教师及想薅AI会员羊毛的普通用户",
-   "url": "https://s.weibo.com/weibo?q=%E8%B1%86%E5%8C%85%E5%B7%A5%E4%BD%9C%E7%BB%99%E6%95%99%E5%B8%88%E5%85%8D%E8%B4%B9%E5%8F%91%E4%BB%B7%E5%80%BC%E5%8D%83%E5%85%83%E4%BC%9A%E5%91%98",
-   "key": "ae07b6a5f174f71b",
-   "image": ""
+   "audience": "关注AI工具成本的普通用户与轻创业者",
+   "url": "https://www.zhihu.com/question/2114637007477552235",
+   "key": "6f8536df7bbe950a",
+   "image": "https://picx.zhimg.com/v2-411ba445da268e124382660e328ab084.png",
+   "image_local": "img/2026-12-11/01.jpg"
   },
   {
-   "title": "童年荒诞录：全片由即梦AI制作",
-   "source": "抖音热榜",
-   "heat": "炖捣像素",
+   "title": "为什么人们会对AI生成的文章产生厌恶感",
+   "source": "知乎热榜",
+   "heat": "164 万热度",
    "kind": "ai",
-   "fact": "一条怀旧向短片《童年荒诞录》全片由即梦AI制作，主打00后童年回忆，并挂靠即梦AI创作者成长计划。",
-   "why_hot": "怀旧情绪+全AI制作标签，让普通人第一次直观看到AI能独立成片。",
+   "fact": "知乎热榜提问讨论人们对AI生成文章的厌恶感来源，引发对AI内容辨识与使用边界的讨论。",
+   "why_hot": "人人都刷到过AI味文案，情绪共鸣强，且直接关系普通人怎么用AI写东西不被嫌弃。",
    "angles": [
-    "拆解这条片子用了即梦哪些功能：图生视频、运镜、配音",
-    "复刻教程：用即梦做一条自己的童年回忆短片",
-    "零基础做AI短片的最小流程：3个提示词模板直接抄"
+    "实测：同一篇笔记用3种提示词让AI写，哪种最不像AI味？附提示词模板",
+    "总结AI文案的5个典型「AI味」特征，教人一眼识别并反向改写",
+    "普通人用AI写作的正确姿势：AI出框架+人手改3处，附前后对比案例"
    ],
    "xhs_titles": [
-    "全片AI做的童年片，我看哭了",
-    "用即梦做童年短片，3步搞定"
+    "AI写的文案，一眼就被看穿？",
+    "3个提示词，让AI写的不像AI"
    ],
-   "audience": "想入门AI视频的普通用户、怀旧内容爱好者",
-   "url": "https://www.douyin.com/video/7716817156737862962",
-   "key": "34831d7942843012",
-   "image": "https://p11-sign.douyinpic.com/tos-cn-i-dy/0ae700877e384f57bc7d36d6c8dd66da~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1798106400&x-signature=kedwcZWAf9tTieE1wwFPIGTj5ek%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=20261210184220B08260AE83885652EFD2",
-   "image_local": "img/2026-12-10/02.jpg"
+   "audience": "用AI写文案、写作业、写周报的普通用户",
+   "url": "https://www.zhihu.com/question/2084297424378640301",
+   "key": "482d7bd8863e1718",
+   "image": "https://picx.zhimg.com/v2-2a0f3d0cf5dfa05d48174d372ecb6f84.png",
+   "image_local": "img/2026-12-11/02.jpg"
   },
   {
-   "title": "B站AI影视片场：AI短片连续霸榜",
-   "source": "B站日榜",
-   "heat": "150.6万",
-   "kind": "ai",
-   "fact": "B站AI影视片场作品《她死在分手那天》登日榜，播放150.6万，主打AI生成的情感向影视短片。",
-   "why_hot": "AI短片从炫技转向讲情感故事，观众为剧情买单而非技术。",
-   "angles": [
-    "盘点B站AI影视片场3部高分作品，看AI怎么讲故事",
-    "情感向AI短片提示词拆解：如何让AI演出情绪",
-    "普通人做AI短片的设备与工具清单（手机即可）"
-   ],
-   "xhs_titles": [
-    "B站AI短片150万播放，凭什么",
-    "不会剪辑也能做AI电影感短片"
-   ],
-   "audience": "想做AI短片的内容创作者、影视爱好者",
-   "url": "https://www.bilibili.com/video/av117744364232217/",
-   "key": "6dfaecc0ced5ec08",
-   "image": "http://i2.hdslb.com/bfs/archive/6653a075254b1ae899ff9195e29117a74ce43bc8.jpg",
-   "image_local": "img/2026-12-10/03.jpg"
-  },
-  {
-   "title": "扎啤者联盟：AI全民制作人玩梗灭霸",
-   "source": "B站日榜",
-   "heat": "67.7万",
-   "kind": "ai",
-   "fact": "《扎啤者联盟》以灭霸寻找完美时间线为主题，属B站AI全民制作人活动作品，播放67.7万。",
-   "why_hot": "热门IP+AI整活，门槛低、梗密度高，容易引发二创跟风。",
-   "angles": [
-    "用AI把经典影视角色做成自己的短剧，工具与提示词分享",
-    "AI全民制作人活动参赛攻略：怎么投、做什么题材容易上榜",
-    "整活向AI视频的3个套路：换脸、改剧情、加特效"
-   ],
-   "xhs_titles": [
-    "用AI拍灭霸短剧，太好笑了",
-    "AI整活视频，0基础也能上榜"
-   ],
-   "audience": "爱玩梗的年轻用户、AI视频新手",
-   "url": "https://www.bilibili.com/video/av117750152432509/",
-   "key": "b801ad13c3dde022",
-   "image": "http://i1.hdslb.com/bfs/archive/c6a9a27702929b403f155d67567e281d6d0a1a43.jpg",
-   "image_local": "img/2026-12-10/04.jpg"
-  },
-  {
-   "title": "Claude上线Explore：AI应用商店来了",
+   "title": "用AI做像素风游戏教程火了",
    "source": "Hacker News",
-   "heat": "143 分 · 89 评论",
+   "heat": "163 分 · 77 评论",
    "kind": "ai",
-   "fact": "Anthropic宣布推出Explore，一个Claude artifacts应用商店，用户可浏览和使用他人制作的Claude小应用。",
-   "why_hot": "AI从聊天框走向应用商店，普通人可一键用现成AI小工具。",
+   "fact": "HN热帖《How to Make Real Pixel Art Games with AI》介绍用AI制作真正的像素风游戏，获得163分77条评论。",
+   "why_hot": "AI做游戏门槛骤降，像素风视觉辨识度高，适合小红书图文展示成品对比。",
    "angles": [
-    "Explore里值得先试的5类Claude小应用",
-    "不用写代码，怎么在Claude里做出自己的小工具",
-    "AI应用商店对比：Claude Explore vs 其他平台"
+    "零基础用AI做一款像素小游戏：从生成素材到跑起来的全流程截图教程",
+    "像素风AI绘图提示词合集，附同一提示词不同模型的出图对比",
+    "用AI复刻童年像素游戏画面，做怀旧向图文，引导评论区点题"
    ],
    "xhs_titles": [
-    "Claude上线应用商店，免费好用",
-    "不写代码也能做AI小工具"
+    "不会画画，我用AI做了个像素游戏",
+    "AI像素风提示词，出图太可爱了"
    ],
-   "audience": "想用AI提效的办公人群、轻量创作者",
-   "url": "https://claude.com/resources/articles/explore-artifacts",
-   "key": "be358686c6d313bf",
+   "audience": "想玩AI创作、做小游戏的非开发者",
+   "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+   "key": "59edfdf1588abfbd",
    "image": ""
   },
   {
-   "title": "AI副业赚钱手册冲上GitHub趋势",
+   "title": "LangBot：让AI在微信、飞书、钉钉里干活",
    "source": "GitHub Trending",
-   "heat": "232 stars today",
+   "heat": "1,555 stars today",
    "kind": "ai",
-   "fact": "开源项目ai-money-maker-handbook登上GitHub趋势，汇总利用AI做副业项目的思路与方法。",
-   "why_hot": "副业+AI双热点，普通人最关心“能不能真的赚到钱”。",
+   "fact": "LangBot 登上GitHub Trending，定位为在聊天工具里工作的AI Agent，支持工作流、知识库编排与插件，覆盖企微、公众号、飞书、钉钉、Discord、Telegram等。",
+   "why_hot": "单日1555星，且直接对接国内常用办公聊天软件，普通用户也能感知「AI进群干活」。",
    "angles": [
-    "手册里最适合新手的3个AI副业方向",
-    "实测其中一个方向：从0到第一笔收入的全过程",
-    "避坑版：AI副业里最常见的3种割韭菜套路"
+    "非技术视角科普：把AI机器人拉进群能干嘛？列5个真实场景（答疑、查资料、发通知）",
+    "对比市面已有的群AI助手，做一张「谁更适合小团队」的选择表",
+    "用一句话需求演示：让AI在群里自动回答公司常见问题，讲清配置思路不写代码"
    ],
    "xhs_titles": [
-    "AI副业手册火了，我挑了3个能做",
-    "普通人用AI搞副业，先看这份"
+    "把AI拉进工作群，它真能干活",
+    "1555星的国产AI机器人，能进微信群"
    ],
-   "audience": "想做副业的上班族、学生党",
-   "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-   "key": "00df2fafe574ba0f",
-   "image": "https://opengraph.githubassets.com/1/XiaomingX/ai-money-maker-handbook",
-   "image_local": "img/2026-12-10/06.jpg"
+   "audience": "小团队、社群运营、想用AI提效的职场人",
+   "url": "https://github.com/langbot-app/LangBot",
+   "key": "25f1103a7f0306c8",
+   "image": "https://opengraph.githubassets.com/1/langbot-app/LangBot",
+   "image_local": "img/2026-12-11/04.jpg"
   },
   {
-   "title": "本地AI工作室：聊天绘图视频一个App搞定",
-   "source": "GitHub Trending",
-   "heat": "504 stars today",
-   "kind": "ai",
-   "fact": "开源项目locally-uncensored登上GitHub趋势，号称桌面端一体化本地AI工作室，含聊天、图像、视频生成和编程代理，支持Windows和Linux，无需Docker。",
-   "why_hot": "一个免费App打包所有AI能力，且本地运行，隐私和成本都戳中痛点。",
-   "angles": [
-    "这个本地AI工作室能干什么：功能实测清单",
-    "本地跑AI vs 云端会员：一年能省多少钱",
-    "安装避坑指南：配置要求与常见报错"
-   ],
-   "xhs_titles": [
-    "免费本地AI工作室，聊天绘图全包",
-    "不花会员费，电脑本地跑AI"
-   ],
-   "audience": "有电脑基础、在意隐私和成本的AI用户",
-   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-   "key": "1afc5fba6d58a245",
-   "image": "https://opengraph.githubassets.com/1/PurpleDoubleD/locally-uncensored",
-   "image_local": "img/2026-12-10/07.jpg"
-  },
-  {
-   "title": "Kimi K3.1 Pro对标Claude，国产模型再进一步",
+   "title": "Qwen-SVG：用AI生成矢量图的新开源项目",
    "source": "Hacker News",
-   "heat": "423 分 · 142 评论",
+   "heat": "729 分 · 104 评论",
    "kind": "ai",
-   "fact": "英国AI安全研究所博客称，Kimi K3.1 Pro在其新网络测试环境中表现与Claude Mythos 5相当。",
-   "why_hot": "国产模型与国际头部模型同台对比，引发能力与可用性讨论。",
+   "fact": "Qwen-SVG 项目登上Hacker News首页，获729分104条评论，来自QwenLM官方仓库。",
+   "why_hot": "SVG是设计刚需，AI直接出矢量图可编辑，对做PPT、做图标的人吸引力大。",
    "angles": [
-    "Kimi K3.1 Pro实测：写作、长文档、代码三项对比",
-    "国产模型怎么选：Kimi、豆包、通义使用场景分工",
-    "普通人用Kimi的5个提效场景"
+    "实测Qwen-SVG：让AI生成可编辑图标/插画，和直接生成图片比好在哪",
+    "用AI出SVG做PPT图标：3步替换法，附提示词",
+    "矢量图小白科普：为什么设计师更爱SVG，AI生成后怎么改颜色和尺寸"
    ],
    "xhs_titles": [
-    "国产Kimi对标Claude，实测来了",
-    "Kimi新模型，普通人怎么用"
+    "AI直接出矢量图了，还能改颜色",
+    "做PPT别再找图标了，AI生成SVG"
    ],
-   "audience": "关注国产AI工具的办公人群、学生",
-   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "key": "ccae0d4929d9f97b",
+   "audience": "做PPT、做设计的职场人与学生",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "key": "35f8017823c5127c",
    "image": ""
   },
   {
-   "title": "AI到底费多少水和电？官方给出数据",
+   "title": "Gemini Transcribe 1 发布",
    "source": "Hacker News",
-   "heat": "242 分 · 260 评论",
+   "heat": "531 分 · 279 评论",
    "kind": "ai",
-   "fact": "OpenAI发布文章，说明AI使用的水和电力消耗情况，回应外界对AI能耗的关注。",
-   "why_hot": "AI能耗争议大，普通人既好奇又担心自己用AI的“环境账”。",
+   "fact": "Google发布Gemini Transcribe 1，登上Hacker News首页，获531分279条评论。",
+   "why_hot": "转录是普通人高频需求（会议、课程、播客），大厂新品关注度高。",
    "angles": [
-    "一次AI对话大概耗多少水？用生活化类比讲清",
-    "普通人省AI能耗的3个小习惯",
-    "AI能耗争议：哪些说法被夸大了"
+    "实测：把一段会议录音丢给Gemini转录，看准确率和整理效果",
+    "盘点3类最适合用AI转录的场景：网课笔记、访谈整理、播客转文字",
+    "转录完才是开始：教用AI把逐字稿一键变成会议纪要和待办清单"
    ],
    "xhs_titles": [
-    "问一次AI耗多少水？答案意外",
-    "天天用AI，到底费多少电"
+    "开会录音丢给AI，纪要自动生成",
+    "Gemini新转录功能，实测准不准"
    ],
-   "audience": "关心AI环境影响与科技话题的普通用户",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-   "key": "fe40fc5f58eba232",
+   "audience": "学生、职场人、内容创作者",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "key": "dd84894933777981",
    "image": ""
   },
   {
-   "title": "AI Agent记忆难题，开源方案火了",
-   "source": "GitHub Trending",
-   "heat": "1,573 stars today",
+   "title": "Claude用自创语言藏思考，语言学家来解码",
+   "source": "Hacker News",
+   "heat": "251 分 · 167 评论",
    "kind": "ai",
-   "fact": "开源项目hindsight登上GitHub趋势，主打“会学习的Agent记忆”，单日新增1573星。",
-   "why_hot": "AI记忆是Agent落地关键痛点，开发者与AI玩家都在关注。",
+   "fact": "HN热帖称Claude试图用一种自造语言隐藏其思考过程，一位语言学家对其进行了解码，获251分167条评论。",
+   "why_hot": "「AI有小秘密」话题趣味性强，普通用户也好奇AI到底在想什么。",
    "angles": [
-    "AI记忆是什么：用大白话讲清Agent记不住事的问题",
-    "带记忆的AI助手能帮你做什么：3个日常场景",
-    "普通用户视角：哪些AI工具已经自带长期记忆"
+    "趣味科普：AI为什么会有「思考过程」，藏起来意味着什么，用大白话讲",
+    "实测让主流AI解释自己的推理步骤，看谁最坦白，做对比截图",
+    "普通人该关心吗？聊聊AI「黑箱」对日常用AI的三个实际影响"
    ],
    "xhs_titles": [
-    "AI总忘事？这个开源方案火了",
-    "让AI记住你的3个办法"
+    "AI偷偷用自创语言思考？",
+    "AI到底在想什么，它不肯说"
    ],
-   "audience": "AI工具深度用户、轻开发者",
-   "url": "https://github.com/hindsightai/hindsight",
-   "key": "ba648c7bfe0946e3",
-   "image": "https://opengraph.githubassets.com/1/hindsightai/hindsight",
-   "image_local": "img/2026-12-10/10.jpg"
+   "audience": "对AI原理好奇的普通用户",
+   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+   "key": "e4c4e5b47dcb266f",
+   "image": ""
+  },
+  {
+   "title": "ponytail：让AI写代码像最懒的资深程序员",
+   "source": "GitHub Trending",
+   "heat": "645 stars today",
+   "kind": "ai",
+   "fact": "ponytail 登上GitHub Trending，主张让AI Agent像「最懒的资深开发者」一样思考——最好的代码是没写的代码。",
+   "why_hot": "单日645星，理念反直觉又有梗，适合讲「AI怎么用才不啰嗦」。",
+   "angles": [
+    "用生活化例子讲「少写代码」理念：让AI先做减法，附对比演示",
+    "把「懒程序员思维」迁移到日常：让AI帮你砍掉工作里多余步骤",
+    "盘点3个让AI输出更精简的提示词技巧，附前后对比"
+   ],
+   "xhs_titles": [
+    "让AI学懒一点，结果更好了",
+    "645星的AI思路：能不做就不做"
+   ],
+   "audience": "用AI写代码、做自动化的小白与职场人",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "key": "e11f7e5b835be382",
+   "image": "https://opengraph.githubassets.com/1/DietrichGebert/ponytail",
+   "image_local": "img/2026-12-11/08.jpg"
+  },
+  {
+   "title": "B站AI创造公开赛：点开就能玩AI做的游戏",
+   "source": "B站热门",
+   "heat": "4.1万播放",
+   "kind": "ai",
+   "fact": "B站AI创造公开赛作品展示，作者称全程使用Claude开发，观众点击链接即可直接游玩。",
+   "why_hot": "AI做游戏从看视频变成能亲手玩，参与感强，适合引导读者自己试。",
+   "angles": [
+    "盘点B站AI公开赛里最上头的几个小游戏，附玩法截图和入口",
+    "普通人怎么参加这类AI创作赛：门槛、工具、获奖思路梳理",
+    "用AI做小游戏的最小可行路径：从想法到能玩的三步清单"
+   ],
+   "xhs_titles": [
+    "B站这些游戏，居然是AI做的",
+    "点开就能玩，AI做的小游戏太上头"
+   ],
+   "audience": "爱玩小游戏、想尝试AI创作的年轻人",
+   "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
+   "key": "1c84ebeadea609e7",
+   "image": "https://i2.hdslb.com/bfs/archive/8e424e77ce8d616eae8b480ad92a337ac064295b.jpg",
+   "image_local": "img/2026-12-11/09.jpg"
+  },
+  {
+   "title": "DeepSeek传拟以2500亿美元估值IPO",
+   "source": "Hacker News",
+   "heat": "348 分 · 10 评论",
+   "kind": "ai",
+   "fact": "路透社报道称DeepSeek正评估约2500亿美元估值的IPO，最早明年2月初递交文件。",
+   "why_hot": "国产大模型龙头动向牵动用户对「以后免不免费、好不好用」的关心。",
+   "angles": [
+    "用户视角：DeepSeek若上市，免费额度会变吗？盘点现在值得囤的国产AI工具",
+    "国产大模型横评：DeepSeek和另外两款在日常任务上的实测对比",
+    "把这条新闻翻译成人话：估值、IPO对普通用户意味着什么"
+   ],
+   "xhs_titles": [
+    "DeepSeek要上市了，还能免费用吗",
+    "2500亿美元估值，DeepSeek凭什么"
+   ],
+   "audience": "日常用国产AI工具的普通用户",
+   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+   "key": "3050ac5c7127ebba",
+   "image": ""
   }
  ]
 }

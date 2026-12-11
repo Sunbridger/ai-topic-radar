@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,31 +27,32 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 40
+   "count": 39
   },
   "GitHub Trending": {
    "ok": true,
-   "count": 12
+   "count": 15
   },
   "arXiv": {
    "ok": true,
    "count": 40
   },
   "X / FxTwitter": {
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "count": 0,
+   "error": "ValueError: FxTwitter 全部失败：OpenAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/OpenAI/feed.xml; AnthropicAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/AnthropicAI/feed.xml; karpathy: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/karpathy/feed.xml; _akhaliq: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/_akhaliq/feed.xml; sama: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/sama/feed.xml"
   }
  },
  "stats": {
-  "in": 268,
-  "sensitive": 11,
-  "seen": 2,
-  "dup": 32,
-  "stale": 3,
-  "ai": 72,
-  "trend": 120
+  "in": 264,
+  "sensitive": 5,
+  "seen": 5,
+  "dup": 30,
+  "stale": 0,
+  "ai": 73,
+  "trend": 124
  },
  "cards": 10,
- "note": "今日AI视频玩法与免费工具福利最能打，海外模型动态可做补充。",
+ "note": "今日AI热点密集，算力政策与AI内容争议最适合普通用户切入。",
  "pushed": true
 }
