@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,11 +27,11 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 39
+   "count": 34
   },
   "GitHub Trending": {
    "ok": true,
-   "count": 15
+   "count": 12
   },
   "arXiv": {
    "ok": true,
@@ -44,15 +44,15 @@
   }
  },
  "stats": {
-  "in": 264,
-  "sensitive": 5,
-  "seen": 5,
-  "dup": 30,
-  "stale": 0,
-  "ai": 73,
-  "trend": 124
+  "in": 256,
+  "sensitive": 2,
+  "seen": 7,
+  "dup": 32,
+  "stale": 40,
+  "ai": 23,
+  "trend": 122
  },
  "cards": 10,
- "note": "今日AI热点密集，算力政策与AI内容争议最适合普通用户切入。",
+ "note": "今日AI热点密集：新模型、Agent技能、AI创作赛均有可写点。",
  "pushed": true
 }
