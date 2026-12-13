@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,7 +27,7 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 34
+   "count": 29
   },
   "GitHub Trending": {
    "ok": true,
@@ -40,19 +40,19 @@
   "X / FxTwitter": {
    "ok": false,
    "count": 0,
-   "error": "ValueError: FxTwitter 全部失败：OpenAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/OpenAI/feed.xml; AnthropicAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/AnthropicAI/feed.xml; karpathy: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/karpathy/feed.xml; _akhaliq: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/_akhaliq/feed.xml; sama: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/sama/feed.xml"
+   "error": "ValueError: FxTwitter 全部失败：OpenAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/OpenAI/feed.xml; AnthropicAI: 404 Client Error: Not Found for url: https://fxtwitter.com/AnthropicAI/feed.xml; karpathy: 404 Client Error: Not Found for url: https://fxtwitter.com/karpathy/feed.xml; _akhaliq: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/_akhaliq/feed.xml; sama: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/sama/feed.xml"
   }
  },
  "stats": {
-  "in": 256,
-  "sensitive": 2,
-  "seen": 7,
-  "dup": 32,
+  "in": 251,
+  "sensitive": 1,
+  "seen": 6,
+  "dup": 30,
   "stale": 40,
-  "ai": 23,
-  "trend": 122
+  "ai": 17,
+  "trend": 128
  },
  "cards": 10,
- "note": "今日AI热点密集：新模型、Agent技能、AI创作赛均有可写点。",
+ "note": "今日AI热点密集，模型能力与AI视频玩法最值得写。",
  "pushed": true
 }

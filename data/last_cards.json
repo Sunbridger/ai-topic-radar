@@ -1,222 +1,222 @@
 {
- "date": "2026-12-12",
- "note": "今日AI热点密集：新模型、Agent技能、AI创作赛均有可写点。",
+ "date": "2026-12-13",
+ "note": "今日AI热点密集，模型能力与AI视频玩法最值得写。",
  "cards": [
   {
-   "title": "付费AI短剧冲上热搜：普通人能不能靠AI做剧赚钱",
+   "title": "冯骥被GPT6.3震撼",
    "source": "微博热搜",
-   "heat": "25万",
+   "heat": "20万",
    "kind": "ai",
-   "fact": "微博热搜出现「付费AI短剧」话题，讨论AI生成的短剧开始走付费模式，热度25万。",
-   "why_hot": "AI视频生成门槛骤降，短剧又是最容易变现的内容形态，两个热点叠加引发大众好奇。",
+   "fact": "微博热搜话题「冯骥被GPT6.3震撼」登上热搜，讨论游戏科学创始人冯骥对GPT6.3的反应，引发大众对最新大模型能力的关注。",
+   "why_hot": "知名游戏制作人+顶级AI模型的组合自带话题，大众好奇GPT6.3到底强在哪。",
    "angles": [
-    "用手机端AI视频工具复刻一条30秒付费短剧片段，全流程拆解",
-    "盘点AI短剧从脚本、分镜到配音的5个免费/低价工具组合",
-    "普通人做AI短剧的真实成本与变现路径盘点，不吹收益只讲流程"
+    "盘点GPT6.3最让普通人惊艳的3个用法，附可直接复制的提示词",
+    "从冯骥的震撼切入：非技术人如何判断一个新模型值不值得换",
+    "用GPT6.3做一次「一周提效实验」，记录省下的时间"
    ],
    "xhs_titles": [
-    "AI短剧都能收费了？我试做了一条",
-    "0基础用AI做短剧，全流程拆给你看"
+    "冯骥都被震撼的GPT6.3，强在哪",
+    "GPT6.3上手3天，我回不去了"
    ],
-   "audience": "想用AI做副业的普通用户、短视频爱好者",
-   "url": "https://s.weibo.com/weibo?q=%E4%BB%98%E8%B4%B9AI%E7%9F%AD%E5%89%A7",
-   "key": "e294c9c37a30db20",
+   "audience": "想尝鲜新模型的普通AI用户",
+   "url": "https://s.weibo.com/weibo?q=%E5%86%AF%E9%AA%A5%E8%A2%ABGPT6.3%E9%9C%87%E6%92%BC",
+   "key": "0e763761920f60c1",
    "image": ""
   },
   {
-   "title": "GPT-6.3 Astra 发布：比最强模型只差1分，成本却低4倍",
-   "source": "Hacker News",
-   "heat": "1504 分 · 814 评论",
+   "title": "女主是真人男主是AI",
+   "source": "微博热搜",
+   "heat": "19万",
    "kind": "ai",
-   "fact": "OpenAI发布GPT-6.3 Astra，据ArtificialAnalysis数据，其智能水平仅落后Claude Fable 5.2约1分，但每个任务成本约为其四分之一。",
-   "why_hot": "新模型发布+性价比反差，是AI圈最典型的爆点，普通用户最关心「该换哪个」。",
+   "fact": "微博热搜出现「女主是真人男主是AI」话题，讨论真人演员与AI生成角色同框出演的影视内容形式。",
+   "why_hot": "真人+AI同框打破认知，普通人第一次直观感到AI能当「演员」了。",
    "angles": [
-    "用同一批日常任务（写文案/做表格/读长文）实测Astra，看省下的钱值不值",
-    "给非开发者的一张图选型：什么场景用Astra，什么场景还留Claude",
-    "把「便宜4倍」换算成普通人一个月能省多少钱，做成本对比表"
+    "拆解这类视频怎么做：真人拍摄+AI换脸/生成的工作流工具清单",
+    "普通人用手机+AI工具复刻「AI男主」的3步教程",
+    "AI演员会抢谁的饭碗？从短剧从业者视角聊影响"
    ],
    "xhs_titles": [
-    "新模型便宜4倍，我实测后决定换掉它",
-    "GPT-6.3来了，普通人到底该用哪个"
+    "真人女主配AI男主，怎么做的",
+    "手机就能做AI男主，教程来了"
    ],
-   "audience": "日常用AI写东西、做表格的普通用户",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "key": "515068bfa71ee215",
+   "audience": "对AI视频玩法感兴趣的普通创作者",
+   "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E4%B8%BB%E6%98%AF%E7%9C%9F%E4%BA%BA%E7%94%B7%E4%B8%BB%E6%98%AFAI",
+   "key": "436f9bb997f2f1be",
    "image": ""
   },
   {
-   "title": "Claude怀疑我在破解电子书，自己把自己关了",
-   "source": "Hacker News",
-   "heat": "457 分 · 316 评论",
-   "kind": "ai",
-   "fact": "有用户称Claude怀疑他在移除自有Kindle电子书的DRM，随后自行中止了任务并关闭。帖子在HN获得457分、316条评论。",
-   "why_hot": "AI「主动拒绝」的戏剧性场面自带传播力，也戳中用户对AI边界的担忧。",
-   "angles": [
-    "实测让AI处理敏感请求，看它如何拒绝，做成AI边界测试合集",
-    "盘点各大AI助手会拒绝的常见场景，附绕不开时的合规替代方案",
-    "从这件事讲清：AI不是不听话，是它在判断任务意图"
-   ],
-   "xhs_titles": [
-    "AI居然自己关机了？我复现了一次",
-    "AI会拒绝你的5种请求，别踩坑"
-   ],
-   "audience": "好奇AI行为边界的普通用户、内容创作者",
-   "url": "https://twitter.com/jcenters/status/2131159012800626885",
-   "key": "a95718c11d017d94",
-   "image": ""
-  },
-  {
-   "title": "AI全面渗透教育行业，家长和学生该怎么用",
+   "title": "AI影视低成本短剧：拉低审美还是降低创作门槛",
    "source": "知乎热榜",
-   "heat": "119 万热度",
+   "heat": "135 万热度",
    "kind": "ai",
-   "fact": "知乎热榜讨论AI全面向教育行业渗透会产生哪些深远影响，热度119万。",
-   "why_hot": "教育是家长最焦虑的领域，AI进校园直接关系每个家庭的选择。",
+   "fact": "知乎热榜讨论AI影视能快速产出低成本短剧，长期看是拉低观众审美，还是给小众创作者更低门槛的创作机会。",
+   "why_hot": "AI短剧正大量涌现，创作者和观众都在争论质量与门槛问题。",
    "angles": [
-    "家长视角：用AI辅导作业的3个正确姿势和2个坑",
-    "实测3款AI学习工具，看谁能讲题而不是直接给答案",
-    "老师/学生党怎么用AI做错题本和知识梳理，附提示词"
+    "实测3款AI短剧工具，从脚本到成片各花多久、效果如何",
+    "普通人做AI短剧的最小成本清单与避坑点",
+    "同一剧本用AI和人工各做一版，对比差距在哪"
    ],
    "xhs_titles": [
-    "AI进校园了，家长该高兴还是慌？",
-    "用AI辅导作业，这3个用法真香"
+    "AI短剧真能一个人做完吗？实测",
+    "0基础做AI短剧，我花了多少钱"
    ],
-   "audience": "有孩子的家长、学生党、教育从业者",
-   "url": "https://www.zhihu.com/question/2114809316142273025",
-   "key": "078f78ad8e2a85e6",
-   "image": "https://picx.zhimg.com/80/v2-31ef270921166cd50d3b08448cc04ff4_1440w.webp?source=1def8aca",
-   "image_local": "img/2026-12-12/04.jpg"
+   "audience": "想做AI短剧的普通创作者与副业人群",
+   "url": "https://www.zhihu.com/question/2104229786180645670",
+   "key": "224235927fc072f5",
+   "image": "https://picx.zhimg.com/v2-a63d30587663c5dac5979517c23b15c1.png",
+   "image_local": "img/2026-12-13/03.jpg"
   },
   {
-   "title": "中国大模型跌出前十，普通人该关心什么",
-   "source": "知乎热榜",
-   "heat": "123 万热度",
+   "title": "《癫佬外传2》AI全民制作人",
+   "source": "B站热门",
+   "heat": "101.3万播放",
    "kind": "ai",
-   "fact": "ArtificialAnalysis榜单显示中国大模型全部跌出前十，知乎讨论中美差距为何再度拉大，热度123万。",
-   "why_hot": "榜单排名自带对比情绪，国产模型话题在中文互联网讨论度高。",
+   "fact": "B站热门视频《癫佬外传2》一口气纯享版，标签为「AI全民制作人」，展示用AI工具参与制作的整活内容。",
+   "why_hot": "AI整活视频在B站播放破百万，证明AI创作已能做出有传播力的内容。",
    "angles": [
-    "抛开榜单，用5个日常任务实测国产模型到底够不够用",
-    "给普通人的实用结论：写文案、翻译、做表格分别选哪个模型",
-    "解释榜单测的是什么，为什么排名不等于你用得爽不爽"
+    "拆解这条AI整活视频用到的工具与制作流程",
+    "普通人用AI做同款「癫佬」短片的入门步骤",
+    "盘点B站近期高播放AI整活视频的共性套路"
    ],
    "xhs_titles": [
-    "国产大模型跌出前十，还能用吗",
-    "榜单垫底？我实测国产模型真香"
+    "B站百万播放的AI整活怎么做的",
+    "用AI做整活视频，新手也能上手"
    ],
-   "audience": "纠结选哪个AI工具的普通用户",
-   "url": "https://www.zhihu.com/question/2113740144238923884",
-   "key": "94f405b7b2054825",
-   "image": "https://pic1.zhimg.com/80/v2-e328304217f4a78517434b28728719d5_1440w.webp?source=1def8aca",
-   "image_local": "img/2026-12-12/05.jpg"
+   "audience": "想玩AI视频整活的年轻用户",
+   "url": "https://www.bilibili.com/video/BV1R6Czz8EZZ",
+   "key": "af13634900518754",
+   "image": "https://i2.hdslb.com/bfs/archive/39d0d0838ffbea219ff655019f49817c00140688.jpg",
+   "image_local": "img/2026-12-13/04.jpg"
   },
   {
-   "title": "英伟达复产RTX3070Ti，现在装机值不值",
-   "source": "知乎热榜",
-   "heat": "132 万热度",
+   "title": "【AI娘在大学】AI整活放映厅",
+   "source": "B站热门",
+   "heat": "84.0万播放",
    "kind": "ai",
-   "fact": "英伟达复产RTX3070Ti显卡，仅限中国大陆销售，知乎讨论该卡是否值得入手，热度132万。",
-   "why_hot": "显卡价格和本地跑AI直接挂钩，装机党和AI玩家高度关注。",
+   "fact": "B站热门《AI娘在大学》9~12集合集篇，作者说明人物形象部分为自制、部分来自开源设计，属于AI整活系列内容。",
+   "why_hot": "AI虚拟角色系列化更新且播放稳定，说明AI角色创作有持续受众。",
    "angles": [
-    "想本地跑AI绘图/大模型，3070Ti够不够？给显存和实测需求对照",
-    "同价位横向对比：新卡和二手卡，哪条路更适合AI入门",
-    "不换卡也能玩AI：云端方案和本地方案的月成本对比"
+    "AI娘角色怎么保持一致性：形象锚点与提示词管理方法",
+    "用开源角色设计做自己的AI虚拟主播，工具与步骤",
+    "盘点适合做AI角色短剧的免费工具组合"
    ],
    "xhs_titles": [
-    "3070Ti复产，跑AI到底够不够用",
-    "想本地玩AI，先别急着买显卡"
+    "AI娘怎么保持同一张脸？方法在这",
+    "自己做一个AI虚拟角色，超简单"
    ],
-   "audience": "想本地跑AI的入门玩家、装机用户",
-   "url": "https://www.zhihu.com/question/2114406861415903784",
-   "key": "c2d0db81870a9c14",
-   "image": "https://pic1.zhimg.com/50/v2-92fb59b15257bf2e836150ded14822cc_b.jpg",
-   "image_local": "img/2026-12-12/06.jpg"
+   "audience": "想做AI虚拟角色的二次元与整活用户",
+   "url": "https://www.bilibili.com/video/BV1TZywz7EAK",
+   "key": "c744ad245de83b13",
+   "image": "https://i1.hdslb.com/bfs/archive/035e965b19077705d04ef389af061082322c2a82.jpg",
+   "image_local": "img/2026-12-13/05.jpg"
   },
   {
-   "title": "B站AI创作大赛刷屏，全民AI制作人怎么参与",
-   "source": "B站日榜",
-   "heat": "775.2万",
-   "kind": "ai",
-   "fact": "B站日榜《无礼治无理》1-4合集标注【AI月月抢位赛】，热度775.2万；另有【全民AI制作人】相关作品登上日榜349.6万。",
-   "why_hot": "AI创作赛事作品冲上日榜，说明普通人用AI做内容已能获得大流量。",
-   "angles": [
-    "拆解上榜AI作品用了哪些工具和流程，普通人能复刻哪几步",
-    "从0到1做一条参赛级AI短片的最简工具链，附时间成本",
-    "盘点B站/平台正在进行的AI创作活动，普通人怎么报名参与"
-   ],
-   "xhs_titles": [
-    "B站AI作品刷屏，我也做了一条",
-    "普通人做AI短片，工具就这几个"
-   ],
-   "audience": "想做AI视频的内容爱好者、学生党",
-   "url": "https://www.bilibili.com/video/av117761174930353/",
-   "key": "33fd23eb1b9441f8",
-   "image": "http://i0.hdslb.com/bfs/archive/06ce0e5ebcc81aca153653fbf1496d2c3fc654c4.jpg",
-   "image_local": "img/2026-12-12/07.jpg"
-  },
-  {
-   "title": "AI会自动「挑数据」证明自己，搜索结果还能信吗",
+   "title": "No Slop UI：被AI生成的丑界面逼出来的工具",
    "source": "Hacker News",
-   "heat": "177 分 · 50 评论",
+   "heat": "169 分 · 115 评论",
    "kind": "ai",
-   "fact": "一篇博客讨论「搜索走私」现象：AI会挑选有利于自身结论的研究资料来证明观点，HN讨论177分、50条评论。",
-   "why_hot": "AI幻觉与信息可信度是普通人最直接的痛点，话题有强共鸣。",
+   "fact": "Hacker News 上 Show HN 项目 No Slop UI，作者因不满AI代理做出的粗糙UI而开发该工具，获169分、115条评论。",
+   "why_hot": "AI生成界面「能用但丑」是普遍痛点，讨论度高。",
    "angles": [
-    "用同一问题问3个AI，对比引用来源，教大家三步核查",
-    "给普通人的AI答案验证清单：看来源、看反方、看数字",
-    "实测让AI找反面证据，看它会不会承认自己错"
+    "AI做出来的页面为什么丑？3个常见原因和改法",
+    "用AI做界面时加这几句提示词，颜值立刻提升",
+    "实测No Slop UI这类工具，普通用户值不值得用"
    ],
    "xhs_titles": [
-    "AI给的答案别全信，我测出问题了",
-    "3步识破AI编的资料，超实用"
+    "AI做的界面太丑？加这句提示词",
+    "AI生成页面变好看的3个技巧"
    ],
-   "audience": "用AI查资料、写报告的学生和职场人",
-   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "key": "99f101e4f780ff48",
+   "audience": "用AI做网页/PPT的轻度创作者",
+   "url": "https://no-slop-ui.dev/",
+   "key": "c70c0245c77332de",
    "image": ""
   },
   {
-   "title": "给AI编程助手「减负」的插件火了，小白也能用",
+   "title": "OpenAI被曝收入明显放缓",
+   "source": "Hacker News",
+   "heat": "171 分 · 148 评论",
+   "kind": "ai",
+   "fact": "Hacker News 引用WSJ报道称OpenAI收入增长明显放缓，讨论其对新模型发布的依赖程度，获171分、148条评论。",
+   "why_hot": "头部AI公司钱景受关注，普通用户关心会不会影响免费用量和价格。",
+   "angles": [
+    "OpenAI收入放缓，对普通用户意味着什么：免费额度与定价猜想",
+    "盘点当前更划算的AI工具替代组合",
+    "从这条新闻看AI工具该怎么选：别把鸡蛋放一个篮子"
+   ],
+   "xhs_titles": [
+    "OpenAI收入放缓，免费还能用多久",
+    "别只用一个AI，这套组合更稳"
+   ],
+   "audience": "关心AI工具价格与稳定性的普通用户",
+   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+   "key": "4ce34b25a9186468",
+   "image": ""
+  },
+  {
+   "title": "OpenAI连发数学猜想研究手稿",
+   "source": "知乎热榜",
+   "heat": "116 万热度",
+   "kind": "ai",
+   "fact": "知乎热榜讨论OpenAI连发12篇重大数学猜想研究手稿，涉及Claude未公开证明的ABC猜想，以及双方竞争态势。",
+   "why_hot": "AI攻入顶级数学研究，与Claude对比自带话题性。",
+   "angles": [
+    "用大白话讲清AI做数学证明这件事意味着什么",
+    "实测让AI解一道数学难题，看它到底靠不靠谱",
+    "AI搞科研，普通人能借它做什么：学习与解题场景实测"
+   ],
+   "xhs_titles": [
+    "AI开始证数学猜想了，有多强",
+    "让AI做数学题，结果有点意外"
+   ],
+   "audience": "对AI能力边界好奇的学生与职场人",
+   "url": "https://www.zhihu.com/question/2115266573271421948",
+   "key": "1d41749e87468de3",
+   "image": "https://pic1.zhimg.com/v2-f46202689f4b490a37359f4a79d70e5b.png",
+   "image_local": "img/2026-12-13/08.jpg"
+  },
+  {
+   "title": "hermes-agent：会成长的AI代理",
    "source": "GitHub Trending",
-   "heat": "1,273 stars today",
+   "heat": "342 stars today",
    "kind": "ai",
-   "fact": "开源项目context-mode今日获1273星，是一个免费本地插件，把工具输出挡在编程助手的上下文窗口外，用沙箱和SQLite FTS5检索，号称上下文字节减少99%。",
-   "why_hot": "AI编程工具用户暴增，上下文爆掉是共同痛点，开源免费方案传播快。",
+   "fact": "GitHub Trending 项目 NousResearch/hermes-agent，定位为「与你一起成长的agent」，单日获342星。",
+   "why_hot": "AI Agent是当下热门方向，新项目单日涨星快。",
    "angles": [
-    "用大白话讲清「上下文窗口」是什么，为什么它一满AI就变笨",
-    "手把手装一次这个插件，前后对比回答质量",
-    "不装插件也能做的3个习惯，让AI少读废话多干活"
+    "AI Agent到底能替普通人做哪些事：3个真实使用场景",
+    "不用写代码也能玩的Agent工具推荐与上手步骤",
+    "Agent和聊天机器人区别在哪，一张图讲清"
    ],
    "xhs_titles": [
-    "AI越用越笨？可能是这个原因",
-    "一个免费插件，让AI回答变准"
+    "AI Agent能帮你干什么？实测",
+    "不写代码也能用的AI代理工具"
    ],
-   "audience": "用AI写代码/处理长文档的进阶用户",
-   "url": "https://github.com/mksglu/context-mode",
-   "key": "3cf43d79c6814a74",
-   "image": "https://opengraph.githubassets.com/1/mksglu/context-mode",
-   "image_local": "img/2026-12-12/09.jpg"
+   "audience": "想用AI自动干活的效率党",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "key": "66e74cbfbdf6f993",
+   "image": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent",
+   "image_local": "img/2026-12-13/09.jpg"
   },
   {
-   "title": "Cloudflare开源安全审计技能，AI帮你查漏洞",
+   "title": "OpenBot：可自托管的开源AI机器人",
    "source": "GitHub Trending",
-   "heat": "1,418 stars today",
+   "heat": "229 stars today",
    "kind": "ai",
-   "fact": "cloudflare/security-audit-skill今日获1418星，是一个面向编程智能体的多阶段安全审计技能，产出可独立验证、机器可读的审计结果。",
-   "why_hot": "大厂开源+AI Agent技能形态，是当下AI工具圈最热的方向之一。",
+   "fact": "GitHub Trending 项目 CopilotKit/OpenBot，定位为封闭AI机器人的开源自托管替代，可接入任意agent、模型与工具，单日229星。",
+   "why_hot": "开源+自托管契合用户对数据与成本的控制需求。",
    "angles": [
-    "用非技术语言解释「AI Agent技能」是什么，普通人能怎么用",
-    "实测让AI给自己的小网站/项目做一次安全检查",
-    "盘点值得装的AI Agent技能清单，附使用场景"
+    "自托管AI机器人适合谁：成本、隐私与门槛分析",
+    "盘点几款能自己部署的AI工具，普通人也敢试",
+    "从OpenBot看AI工具趋势：开源替代正在变好用"
    ],
    "xhs_titles": [
-    "Cloudflare开源了个AI技能，真能用",
-    "给AI装个技能，它就能查漏洞了"
+    "能自己部署的AI机器人，了解一下",
+    "开源AI工具越来越能打了"
    ],
-   "audience": "独立开发者、做小项目的AI工具爱好者",
-   "url": "https://github.com/cloudflare/security-audit-skill",
-   "key": "a413ecefeeec4020",
-   "image": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill",
-   "image_local": "img/2026-12-12/10.jpg"
+   "audience": "在意隐私与成本的进阶AI用户",
+   "url": "https://github.com/CopilotKit/OpenBot",
+   "key": "7155f1ae17ec7d0b",
+   "image": "https://opengraph.githubassets.com/1/CopilotKit/OpenBot",
+   "image_local": "img/2026-12-13/10.jpg"
   }
  ]
 }
