@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "抖音热榜": {
    "ok": true,
-   "count": 20
+   "count": 19
   },
   "知乎直连": {
    "ok": true,
-   "count": 30
+   "count": 29
   },
   "B站直连": {
    "ok": true,
@@ -27,11 +27,11 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 24
+   "count": 26
   },
   "GitHub Trending": {
    "ok": true,
-   "count": 12
+   "count": 11
   },
   "arXiv": {
    "ok": true,
@@ -40,19 +40,19 @@
   "X / FxTwitter": {
    "ok": false,
    "count": 0,
-   "error": "ValueError: FxTwitter 全部失败：OpenAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/OpenAI/feed.xml; AnthropicAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/AnthropicAI/feed.xml; karpathy: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/karpathy/feed.xml; _akhaliq: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/_akhaliq/feed.xml; sama: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/sama/feed.xml"
+   "error": "ValueError: FxTwitter 全部失败：OpenAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/OpenAI/feed.xml; AnthropicAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/AnthropicAI/feed.xml; karpathy: 404 Client Error: Not Found for url: https://fxtwitter.com/karpathy/feed.xml; _akhaliq: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/_akhaliq/feed.xml; sama: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/sama/feed.xml"
   }
  },
  "stats": {
-  "in": 246,
-  "sensitive": 5,
-  "seen": 6,
-  "dup": 35,
-  "stale": 40,
-  "ai": 19,
-  "trend": 115
+  "in": 245,
+  "sensitive": 1,
+  "seen": 3,
+  "dup": 38,
+  "stale": 0,
+  "ai": 62,
+  "trend": 117
  },
  "cards": 10,
- "note": "GPT-6.3 系列霸榜，围绕实测与分辨AI图做选题最稳。",
+ "note": "AI工具与玩法热点充足，优先写AI操作电脑、国行AI和AI视频创作。",
  "pushed": true
 }
