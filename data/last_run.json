@@ -19,7 +19,7 @@
   },
   "知乎直连": {
    "ok": true,
-   "count": 29
+   "count": 26
   },
   "B站直连": {
    "ok": true,
@@ -27,7 +27,7 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 26
+   "count": 35
   },
   "GitHub Trending": {
    "ok": true,
@@ -40,19 +40,19 @@
   "X / FxTwitter": {
    "ok": false,
    "count": 0,
-   "error": "ValueError: FxTwitter 全部失败：OpenAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/OpenAI/feed.xml; AnthropicAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/AnthropicAI/feed.xml; karpathy: 404 Client Error: Not Found for url: https://fxtwitter.com/karpathy/feed.xml; _akhaliq: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/_akhaliq/feed.xml; sama: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/sama/feed.xml"
+   "error": "ValueError: FxTwitter 全部失败：OpenAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/OpenAI/feed.xml; AnthropicAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/AnthropicAI/feed.xml; karpathy: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/karpathy/feed.xml; _akhaliq: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/_akhaliq/feed.xml; sama: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/sama/feed.xml"
   }
  },
  "stats": {
-  "in": 245,
-  "sensitive": 1,
-  "seen": 3,
-  "dup": 38,
+  "in": 251,
+  "sensitive": 6,
+  "seen": 5,
+  "dup": 29,
   "stale": 0,
-  "ai": 62,
+  "ai": 63,
   "trend": 117
  },
  "cards": 10,
- "note": "AI工具与玩法热点充足，优先写AI操作电脑、国行AI和AI视频创作。",
+ "note": "今日以 ChatGPT 合并、DeepSeek 榜单和 AI 创作玩法为主，硬件话题可做借势。",
  "pushed": true
 }
