@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "抖音热榜": {
    "ok": true,
-   "count": 19
+   "count": 20
   },
   "知乎直连": {
    "ok": true,
-   "count": 26
+   "count": 30
   },
   "B站直连": {
    "ok": true,
@@ -27,32 +27,31 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 35
+   "count": 49
   },
   "GitHub Trending": {
    "ok": true,
-   "count": 11
+   "count": 12
   },
   "arXiv": {
    "ok": true,
    "count": 40
   },
   "X / FxTwitter": {
-   "ok": false,
-   "count": 0,
-   "error": "ValueError: FxTwitter 全部失败：OpenAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/OpenAI/feed.xml; AnthropicAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/AnthropicAI/feed.xml; karpathy: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/karpathy/feed.xml; _akhaliq: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/_akhaliq/feed.xml; sama: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/sama/feed.xml"
+   "ok": true,
+   "count": 3
   }
  },
  "stats": {
-  "in": 251,
-  "sensitive": 6,
+  "in": 274,
+  "sensitive": 5,
   "seen": 5,
   "dup": 29,
-  "stale": 0,
-  "ai": 63,
-  "trend": 117
+  "stale": 36,
+  "ai": 39,
+  "trend": 123
  },
  "cards": 10,
- "note": "今日以 ChatGPT 合并、DeepSeek 榜单和 AI 创作玩法为主，硬件话题可做借势。",
+ "note": "智能体停运、模型提速与AI打码安全三条最值得做，其余作备选。",
  "pushed": true
 }

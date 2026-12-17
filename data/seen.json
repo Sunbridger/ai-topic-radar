@@ -1,41 +1,5 @@
 {
  "entries": {
-  "6a0ee883019cc112": {
-   "title": "马斯克称AI奇点已到来",
-   "date": "2026-12-09"
-  },
-  "023a9c3ed5bf9125": {
-   "title": "AI效率红利在2026年流向了谁",
-   "date": "2026-12-09"
-  },
-  "5772c9d89b03f4e3": {
-   "title": "别给AI乱传文件：隐私泄露与训练风险",
-   "date": "2026-12-09"
-  },
-  "f33635dd38583191": {
-   "title": "微软AI CEO称故意落后OpenAI和Anthropic",
-   "date": "2026-12-09"
-  },
-  "1292a9702e39c1f5": {
-   "title": "B站AI动画《聊斋·陆判》自制出圈",
-   "date": "2026-12-09"
-  },
-  "ddf668e4b348cb3f": {
-   "title": "Local LLM development is here?",
-   "date": "2026-12-09"
-  },
-  "b505d4dd0e888a24": {
-   "title": "GitHub Copilot Fusion：三分之一步骤的编码智能体",
-   "date": "2026-12-09"
-  },
-  "51b98017f36a2c64": {
-   "title": "OpenRouter发布State of AI 2026",
-   "date": "2026-12-09"
-  },
-  "8256620f5fc0ec44": {
-   "title": "开源全双工语音交互智能体AmphionLive",
-   "date": "2026-12-09"
-  },
   "ae07b6a5f174f71b": {
    "title": "豆包工作给教师免费发价值千元会员",
    "date": "2026-12-10"
@@ -315,6 +279,46 @@
   "8aa11af816aae21c": {
    "title": "OpenAI 插件仓库登上 GitHub Trending",
    "date": "2026-12-16"
+  },
+  "a326db6bc0e2bf38": {
+   "title": "GPT-6.3 Astra 能破解打码图，截图打码还安全吗？",
+   "date": "2026-12-17"
+  },
+  "d9eb1164b44e8fba": {
+   "title": "百度文心智能体平台宣布 12 月 31 日停运",
+   "date": "2026-12-17"
+  },
+  "a6098d23b3966a75": {
+   "title": "DeepSeek 逼近 500 tokens/s，大模型提速对普通人意味着什么",
+   "date": "2026-12-17"
+  },
+  "2baaaa9244a09b1c": {
+   "title": "AI 抗癌药研发或迎 3 年突破",
+   "date": "2026-12-17"
+  },
+  "7a0a63013e847278": {
+   "title": "Claude 输出刷屏被吐槽：AI 长文正在淹没同事",
+   "date": "2026-12-17"
+  },
+  "07c16019cbe10c1f": {
+   "title": "Gemini Live 1 与 Gemini Live Duplex 1 发布",
+   "date": "2026-12-17"
+  },
+  "ae369d29c9115c2b": {
+   "title": "DeepSeek Flash 在编程基准上超过 Sonnet 5.5 和 GPT-6 Astra",
+   "date": "2026-12-17"
+  },
+  "efe5b3f29d046b91": {
+   "title": "AI 整活视频：女儿更新后变聪明，全用在偷看电视",
+   "date": "2026-12-17"
+  },
+  "5be5d75b766897f2": {
+   "title": "Claude Code 最佳实践仓库走红，从 vibe coding 到 agentic engineering",
+   "date": "2026-12-17"
+  },
+  "21e910ca6d229971": {
+   "title": "RTX3070Ti 复产，仅三家合作伙伴规划供货",
+   "date": "2026-12-17"
   }
  }
 }
