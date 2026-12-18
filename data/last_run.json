@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "抖音热榜": {
    "ok": true,
-   "count": 20
+   "count": 19
   },
   "知乎直连": {
    "ok": true,
@@ -27,11 +27,11 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 49
+   "count": 43
   },
   "GitHub Trending": {
    "ok": true,
-   "count": 12
+   "count": 11
   },
   "arXiv": {
    "ok": true,
@@ -39,19 +39,19 @@
   },
   "X / FxTwitter": {
    "ok": true,
-   "count": 3
+   "count": 12
   }
  },
  "stats": {
-  "in": 274,
-  "sensitive": 5,
-  "seen": 5,
-  "dup": 29,
-  "stale": 36,
-  "ai": 39,
-  "trend": 123
+  "in": 275,
+  "sensitive": 13,
+  "seen": 3,
+  "dup": 28,
+  "stale": 45,
+  "ai": 27,
+  "trend": 117
  },
  "cards": 10,
- "note": "智能体停运、模型提速与AI打码安全三条最值得做，其余作备选。",
+ "note": "模型实测与AI提效类话题最匹配，借势职场红利可写。",
  "pushed": true
 }

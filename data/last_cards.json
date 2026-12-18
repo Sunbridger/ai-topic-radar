@@ -1,222 +1,223 @@
 {
- "date": "2026-12-17",
- "note": "智能体停运、模型提速与AI打码安全三条最值得做，其余作备选。",
+ "date": "2026-12-18",
+ "note": "模型实测与AI提效类话题最匹配，借势职场红利可写。",
  "cards": [
   {
-   "title": "GPT-6.3 Astra 能破解打码图，截图打码还安全吗？",
+   "title": "Deepseek v4.1 flash 1214 实测：便宜但时间不对？",
    "source": "知乎热榜",
-   "heat": "196 万热度",
+   "heat": "233 万热度",
    "kind": "ai",
-   "fact": "知乎热榜讨论 GPT-6.3 Astra 已能破解打码内容，并追问以后发截图打码是否还管用。",
-   "why_hot": "打码是普通人发图前最常用的隐私保护动作，AI 能破解直接冲击日常安全感。",
+   "fact": "知乎热榜讨论 Deepseek v4.1 flash 1214 实测表现，有用户称沿用旧工作流只花 10 块但耗时明显不对劲，另有一条同题候选显示 63 关注、29 回答。",
+   "why_hot": "新模型发布后实测党集中讨论，价格低但效率存疑，直接戳中普通用户“值不值得用”的痛点。",
    "angles": [
-    "实测：用一张打码截图问 AI 能否还原，展示不同打码方式（马赛克、涂抹、模糊）的破解难度",
-    "发图前自查清单：哪些信息千万别靠打码，改用裁剪、贴纸、二次压缩",
-    "把这条做成「AI 隐私避坑」系列开篇，顺带对比几款修图工具的遮挡效果"
+    "用同一套工作流分别跑旧模型和 v4.1 flash，记录花费与耗时对比表",
+    "列出 3 个适合/不适合用 flash 的日常场景（写文案、整理表格、长文总结）",
+    "教读者用“先小任务试跑”的方法判断新模型是否值得切换"
    ],
    "xhs_titles": [
-    "AI能破解打码？截图前先看这篇",
-    "打码不管用了？发图前自查3件事"
+    "Deepseek新模型实测：10块钱但有点慢",
+    "便宜就能用？v4.1 flash真实体验"
    ],
-   "audience": "爱发朋友圈、小红书、群聊截图的普通用户",
-   "url": "https://www.zhihu.com/question/2116637998494381671",
-   "key": "a326db6bc0e2bf38",
-   "image": "https://picx.zhimg.com/80/v2-6c3e3f533cde00ca91ea1e755c34eab7_1440w.webp?source=1def8aca",
-   "image_local": "img/2026-12-17/01.jpg"
+   "audience": "想低成本用AI提效的上班族、学生党",
+   "url": "https://www.zhihu.com/question/2116700550863627710",
+   "key": "45f75192882e7e05",
+   "image": ""
   },
   {
-   "title": "百度文心智能体平台宣布 12 月 31 日停运",
+   "title": "xQc 用 Claude 咆哮式编程做游戏",
    "source": "知乎热榜",
-   "heat": "289 万热度",
+   "heat": "234 万热度",
    "kind": "ai",
-   "fact": "百度文心智能体平台宣布 12 月 31 日停运，知乎热榜讨论其背后考量及各大厂智能体业务布局变化。",
-   "why_hot": "平台停运牵动用过智能体的普通用户和创作者，涉及数据迁移与替代方案。",
+   "fact": "知乎热榜讨论主播 xQc 用 Claude 以“咆哮式编程”方式做游戏，引发对 AI 辅助编程玩法的关注。",
+   "why_hot": "主播整活+AI编程，娱乐性强，普通人第一次看到“不会代码也能做游戏”的可能性。",
    "angles": [
-    "停运前必做：导出/备份你在平台上做的智能体、提示词和对话记录",
-    "替代方案横评：文心、豆包、扣子、通义等智能体平台，普通人该迁到哪",
-    "复盘「智能体平台」为什么难做，提醒普通人别把工作流押在单一平台上"
+    "复刻咆哮式提示词：把“骂着让AI写代码”改成普通人能用的语气模板",
+    "用 Claude 从零做一个简单小游戏，记录每一步对话和踩坑",
+    "对比“认真写提示词”和“咆哮式提示词”的产出差异，看是否真有用"
    ],
    "xhs_titles": [
-    "文心智能体要停运了！先做这3件事",
-    "智能体平台停运，我的东西咋办"
+    "不会代码也能做游戏？跟xQc学这招",
+    "对着AI吼着写代码，居然真成了"
    ],
-   "audience": "用过智能体平台、担心数据丢失的普通创作者",
-   "url": "https://www.zhihu.com/question/2116551503343382643",
-   "key": "d9eb1164b44e8fba",
-   "image": "https://pic4.zhimg.com/v2-a9b6ac9b98c2ca55cd2438302fc509e5_1440w.jpg",
-   "image_local": "img/2026-12-17/02.jpg"
+   "audience": "想玩AI编程但不会写代码的普通用户",
+   "url": "https://www.zhihu.com/question/2115761072330351605",
+   "key": "4046707e8961f53a",
+   "image": "https://picx.zhimg.com/80/v2-4a565777855c60c0dc06618eb99db7b7_1440w.webp?source=1def8aca",
+   "image_local": "img/2026-12-18/02.jpg"
   },
   {
-   "title": "DeepSeek 逼近 500 tokens/s，大模型提速对普通人意味着什么",
+   "title": "冯骥：AI 技巧都会过时，会“许愿”就行",
    "source": "知乎热榜",
-   "heat": "198 万热度",
+   "heat": "84 万热度",
    "kind": "ai",
-   "fact": "知乎热榜讨论 DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，追问大模型继续提速的意义。",
-   "why_hot": "速度数字直观，且和「AI 到底能帮我干什么」的日常体验直接挂钩。",
+   "fact": "冯骥称以后 AI 使用技巧都会过时，只要“会许愿”就行，知乎热榜讨论该观点是否有道理。",
+   "why_hot": "反技巧论击中普通用户焦虑：学了一堆提示词到底有没有用，话题门槛低、共鸣强。",
    "angles": [
-    "实测同一任务在慢速与高速模型下的体验差异：写长文、批量改写、整理会议记录",
-    "提速后能解锁的新玩法：一次生成 10 个版本、边聊边改、批量处理表格",
-    "普通人怎么选模型：什么时候要快、什么时候要准，给一张选择对照表"
+    "把“许愿”翻译成可操作的 3 步：说清楚目标、给例子、让它反问",
+    "拿同一件事写“技巧型提示词”和“许愿型提示词”，对比结果",
+    "整理 5 个日常许愿模板（写周报、做攻略、改文案、做表格、起标题）"
    ],
    "xhs_titles": [
-    "DeepSeek快到读不完，提速有啥用",
-    "AI快10倍后，我多干了这些活"
+    "AI技巧都会过时？会许愿就够了",
+    "别再背提示词了，学会许愿更管用"
    ],
-   "audience": "想用 AI 提效但不会写代码的上班族",
-   "url": "https://www.zhihu.com/question/2116243809835152317",
-   "key": "a6098d23b3966a75",
-   "image": "https://pic2.zhimg.com/50/v2-b065f20039c060f8693a954ce82bc65f_b.jpg",
-   "image_local": "img/2026-12-17/03.jpg"
+   "audience": "被提示词教程劝退的 AI 新手",
+   "url": "https://www.zhihu.com/question/2116084112406716441",
+   "key": "b630b0a9052fa4f0",
+   "image": "https://picx.zhimg.com/v2-69fd7d6be8f59cf583e435e1d424ccb9.png",
+   "image_local": "img/2026-12-18/03.jpg"
   },
   {
-   "title": "AI 抗癌药研发或迎 3 年突破",
-   "source": "微博热搜",
-   "heat": "27万",
+   "title": "劲牌称 AI 红利：全员每周 4.5 天还涨薪",
+   "source": "知乎热榜",
+   "heat": "90 万热度",
    "kind": "ai",
-   "fact": "微博热搜话题称 AI 抗癌药研发或迎 3 年突破。",
-   "why_hot": "AI 医疗是大众高关注话题，数字「3 年」带来期待感，容易引发讨论。",
+   "fact": "湖北劲牌宣布 2027 年起全员每周工作 4.5 天、年涨薪 6000 元且不裁员，称这是 AI 带来的红利。",
+   "why_hot": "“AI 让打工人变轻松”的正面案例稀缺，打工人对 AI 取代工作的焦虑被反向点燃。",
    "angles": [
-    "用大白话讲清 AI 在药物研发里到底干了哪几步，配一张流程图",
-    "普通人视角：AI 制药和你看病吃药有什么关系，别被标题带节奏",
-    "延伸玩法：让 AI 帮你读懂药品说明书、整理就医问题清单"
+    "盘点普通人能立刻上手的 5 个 AI 提效场景，把省下的时间算成“隐形涨薪”",
+    "用 AI 工具做一份“个人周工作时间账单”，看哪些活能交给 AI",
+    "教读者用 AI 整理会议纪要、写周报、做表格，实测每周能省几小时"
    ],
    "xhs_titles": [
-    "AI抗癌药3年突破？先看懂这3步",
-    "AI制药离你的药箱还有多远"
+    "AI红利真来了？这家公司每周4.5天",
+    "AI帮打工人省时间，我算了笔账"
    ],
-   "audience": "关注健康资讯、爱看科技新闻的普通用户",
-   "url": "https://s.weibo.com/weibo?q=AI%E6%8A%97%E7%99%8C%E8%8D%AF%E7%A0%94%E5%8F%91%E6%88%96%E8%BF%8E3%E5%B9%B4%E7%AA%81%E7%A0%B4",
-   "key": "2baaaa9244a09b1c",
-   "image": ""
+   "audience": "关心 AI 对工作影响的职场人",
+   "url": "https://www.zhihu.com/question/2116860774421369286",
+   "key": "94be0e9b039dc875",
+   "image": "https://pic4.zhimg.com/50/v2-2a813dea0c25e1bba744a03fbdb71e05_b.jpg",
+   "image_local": "img/2026-12-18/04.jpg"
   },
   {
-   "title": "Claude 输出刷屏被吐槽：AI 长文正在淹没同事",
-   "source": "Hacker News",
-   "heat": "1013 分 · 463 评论",
+   "title": "Anthropic 称 2027 年 AI 速度是今年 10 倍",
+   "source": "知乎热榜",
+   "heat": "237 万热度",
    "kind": "ai",
-   "fact": "HN 热帖吐槽被大量 Claude 生成的长文刷屏，作者直言受不了这种「文字墙」。",
-   "why_hot": "AI 代写泛滥已成职场通病，引发强烈共鸣和争议。",
+   "fact": "Anthropic 称 2027 年 AI 发展速度是今年的 10 倍，科学和机器人将迎来大变革，知乎热榜展开讨论。",
+   "why_hot": "大厂预测制造未来焦虑与期待，普通人想知道“现在学什么才不被甩下”。",
    "angles": [
-    "AI 长文急救包：3 个提示词让 AI 把废话压缩成 5 条要点",
-    "职场自查：哪些场景别用 AI 代写，哪些场景该用、怎么用才不惹人烦",
-    "对比实验：同一份周报让 AI 写「长版」和「短版」，看同事更买哪个账"
+    "把“10 倍速度”翻译成普通人能感知的 3 个变化：工具更新、岗位变化、学习方式",
+    "列出 2027 年前不容易过时的 5 项 AI 使用能力（提问、验真、拆任务等）",
+    "用当下工具做一个“AI 能力自测清单”，帮读者定位该补哪块"
    ],
    "xhs_titles": [
-    "别再甩我AI长文了！3招压缩",
-    "AI写的报告没人看？问题在这"
+    "AI速度要翻10倍，普通人该学啥",
+    "2027年AI快10倍？先练这5个能力"
    ],
-   "audience": "用 AI 写周报、邮件、方案的职场人",
-   "url": "https://news.ycombinator.com/item?id=50927814",
-   "key": "7a0a63013e847278",
-   "image": ""
+   "audience": "担心被 AI 甩下的普通职场人",
+   "url": "https://www.zhihu.com/question/2116588866421445398",
+   "key": "841f7edbb3d6ba31",
+   "image": "https://picx.zhimg.com/v2-e3a1137729d3aa812f591575d7b2ef2e.png",
+   "image_local": "img/2026-12-18/05.jpg"
   },
   {
-   "title": "Gemini Live 1 与 Gemini Live Duplex 1 发布",
-   "source": "Hacker News",
-   "heat": "238 分 · 98 评论",
-   "kind": "ai",
-   "fact": "Google 博客发布 Gemini Live 1 和 Gemini Live Duplex 1 两款模型。",
-   "why_hot": "语音实时交互是普通人最能直接感知的 AI 能力，新模型发布自带话题。",
-   "angles": [
-    "实测语音对话：让 AI 陪你练口语、模拟面试、做旅行规划",
-    "对比几款语音 AI 的打断、延迟、口音识别，给一张体验表",
-    "语音 AI 的实用场景清单：开车、做饭、带娃时怎么用"
-   ],
-   "xhs_titles": [
-    "Gemini语音新模型，我拿去练口语",
-    "语音AI实测：这3个场景最好用"
-   ],
-   "audience": "想用语音 AI 练口语、做规划的普通用户",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "key": "07c16019cbe10c1f",
-   "image": ""
-  },
-  {
-   "title": "DeepSeek Flash 在编程基准上超过 Sonnet 5.5 和 GPT-6 Astra",
-   "source": "Hacker News",
-   "heat": "212 分 · 87 评论",
-   "kind": "ai",
-   "fact": "Requesty 博客称新 DeepSeek Flash 在其编程基准上击败 Sonnet 5.5 和 GPT-6 Astra。",
-   "why_hot": "模型跑分对比自带流量，普通用户关心「该换哪个 AI 干活」。",
-   "angles": [
-    "非开发者视角：用同一个任务（写脚本、改表格公式、做网页）对比几个模型",
-    "「跑分赢了」对普通人意味着什么：价格、速度、中文能力怎么看",
-    "给一张「什么任务用哪个模型」的懒人选择表"
-   ],
-   "xhs_titles": [
-    "DeepSeek新模型跑分超GPT，值得换吗",
-    "AI模型又打架，普通人怎么选"
-   ],
-   "audience": "想换工具但不想研究参数的普通用户",
-   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-   "key": "ae369d29c9115c2b",
-   "image": ""
-  },
-  {
-   "title": "AI 整活视频：女儿更新后变聪明，全用在偷看电视",
+   "title": "B站 AI 整活：全程 seedance2.5 做异世界当铺",
    "source": "B站热门",
-   "heat": "24.5万播放",
+   "heat": "58.5万播放",
    "kind": "ai",
-   "fact": "B站热门视频用 AI 生成角色演绎「更新后变聪明全用在偷看电视」，并提到视频模型 seedance2.5。",
-   "why_hot": "AI 整活内容门槛低、笑点足，是普通人最容易上手的 AI 玩法。",
+   "fact": "B站热门视频《异世界当铺【AI整活放映厅】》称全程使用 seedance2.5 4k 制作，角色图和场景图提示词可在主页群获取。",
+   "why_hot": "AI 视频整活内容直观好玩，普通人第一次看到“一个人做出动画短片”的完整流程。",
    "angles": [
-    "复刻教程：用 AI 视频模型做一段 15 秒家庭搞笑短剧，分步骤讲提示词",
-    "「更新后变聪明」梗的模板化玩法：给宠物、同事、自己各写一版",
-    "AI 视频工具横向体验：生成速度、人物一致性、字幕效果"
+    "拆解这条视频的制作流程：提示词→角色图→场景图→视频生成",
+    "用同款思路做 30 秒小短片，记录每步耗时和踩坑",
+    "整理 AI 视频提示词写法：角色一致性、场景描述、镜头语言"
    ],
    "xhs_titles": [
-    "用AI做了个偷看电视的女儿",
-    "AI整活短剧，15秒学会"
+    "一个人用AI做了部动画短片",
+    "AI整活视频怎么做的？流程拆解"
    ],
-   "audience": "想玩 AI 视频、做搞笑内容的普通用户",
-   "url": "https://www.bilibili.com/video/BV1tPmUzDEVi",
-   "key": "efe5b3f29d046b91",
-   "image": "https://i0.hdslb.com/bfs/archive/a55b1fb86408345ec46398aef8d3b50d3ff8632c.jpg",
-   "image_local": "img/2026-12-17/08.jpg"
+   "audience": "想玩 AI 视频创作的普通用户",
+   "url": "https://www.bilibili.com/video/BV1kemmz3EpA",
+   "key": "95289159e7316f19",
+   "image": "https://i1.hdslb.com/bfs/archive/cb6d12eb8505a261c8f7e687cae9cf81deb00a42.jpg",
+   "image_local": "img/2026-12-18/06.jpg"
   },
   {
-   "title": "Claude Code 最佳实践仓库走红，从 vibe coding 到 agentic engineering",
-   "source": "GitHub Trending",
-   "heat": "753 stars today",
+   "title": "Mistral 5 Flash Preview 发布：422B 总参数",
+   "source": "X · @_akhaliq",
+   "heat": "X 账号动态",
    "kind": "ai",
-   "fact": "GitHub 上的 claude-code-best-practice 仓库今日涨 753 星，主打从 vibe coding 到 agentic engineering 的实践。",
-   "why_hot": "「让 AI 自己干活」是当下最热玩法，仓库提供了可照抄的实践。",
+   "fact": "Mistral 在 Hugging Face 发布 Mistral 5 Flash Preview，与 NVIDIA 联合预训练，422B 总参数/24B 激活参数，支持 1M 上下文。",
+   "why_hot": "新模型发布是 AI 工具党关注焦点，长上下文和低激活参数对普通用户意味着更便宜好用。",
    "angles": [
-    "挑出仓库里普通人能用的 5 条实践，翻译成大白话",
-    "用 Claude Code 自动整理文件夹、批量改文件名的实操演示",
-    "「vibe coding」和「agentic」的区别，用两个小任务演示"
+    "用 1M 上下文实测：一次性丢进一本长文档让它总结，看效果",
+    "对比 Mistral 5 Flash 和常用模型在写文案、翻译、总结上的表现",
+    "教读者怎么判断新模型值不值得换：先看价格、速度、长文能力三项"
    ],
    "xhs_titles": [
-    "Claude Code最佳实践，挑5条给你",
-    "让AI自己干活，这仓库能照抄"
+    "Mistral新模型来了，1M上下文实测",
+    "422B参数新模型，普通人能用上吗"
    ],
-   "audience": "想尝试 AI 自动干活但怕踩坑的普通用户",
-   "url": "https://github.com/shanraisshan/claude-code-best-practice",
-   "key": "5be5d75b766897f2",
-   "image": "https://opengraph.githubassets.com/1/shanraisshan/claude-code-best-practice",
-   "image_local": "img/2026-12-17/09.jpg"
+   "audience": "关注 AI 模型动态的工具党",
+   "url": "https://x.com/HuggingPapers/status/2133609108712636665",
+   "key": "7f24948f0f64ceb4",
+   "image": "https://pbs.twimg.com/tweet_video_thumb/HZwaLFZbEAAR-pb.jpg",
+   "image_local": "img/2026-12-18/07.jpg"
   },
   {
-   "title": "RTX3070Ti 复产，仅三家合作伙伴规划供货",
-   "source": "知乎热榜",
-   "heat": "187 万热度",
+   "title": "Google 因 Gemini 条款疑云停掉整个 GCP 项目",
+   "source": "Hacker News",
+   "heat": "398 分 · 185 评论",
    "kind": "ai",
-   "fact": "知乎热榜讨论 RTX3070Ti 显卡复产，仅三家英伟达合作伙伴规划供货，并问是否值得入手。",
-   "why_hot": "本地跑 AI 需要显卡，复产话题牵动想入门本地 AI 的用户。",
+   "fact": "Hacker News 讨论 Google 因疑似 Gemini 条款违规，暂停了某团队的整个 GCP 项目。",
+   "why_hot": "AI 服务条款风险首次以“封号”形式被广泛讨论，普通用户担心自己用 AI 也会踩雷。",
    "angles": [
-    "普通人要不要为本地 AI 买显卡：先算清云服务和本地的成本账",
-    "RTX3070Ti 能跑哪些本地 AI 工具，给一张能力清单",
-    "不买显卡也能玩的本地/云端 AI 方案对比"
+    "整理普通人用 AI 工具最容易踩的 5 条条款红线（商用、数据、敏感内容）",
+    "教读者做“AI 账号安全清单”：备份数据、别把核心业务全押一个平台",
+    "对比几家主流 AI 平台的条款差异，给出选择建议"
    ],
    "xhs_titles": [
-    "3070Ti复产，本地跑AI值得买吗",
-    "想本地跑AI？先算这笔账"
+    "用AI被封号？这些条款红线别踩",
+    "AI平台条款坑，普通人先看这5条"
    ],
-   "audience": "想玩本地 AI、考虑入手显卡的普通用户",
-   "url": "https://www.zhihu.com/question/2114895308991755808",
-   "key": "21e910ca6d229971",
-   "image": "https://pica.zhimg.com/v2-8eb765cafe412c48e140673ac1a91ade.png",
-   "image_local": "img/2026-12-17/10.jpg"
+   "audience": "用 AI 工具做副业或工作的普通用户",
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "key": "fc9bbc79ff5fa04d",
+   "image": ""
+  },
+  {
+   "title": "Claude 生成数万条分子生物学猜想",
+   "source": "X · @AnthropicAI",
+   "heat": "X 账号动态",
+   "kind": "ai",
+   "fact": "Anthropic 称与 Claude 合作产出数万条分子生物学候选发现，并分享首批人类可读的猜想，科学家称质量令人印象深刻。",
+   "why_hot": "AI 做科研从口号变成具体成果，普通人好奇“AI 还能帮我发现什么”。",
+   "angles": [
+    "用通俗语言解释 AI 做科研的流程，普通人能借鉴的“提问—验证”思路",
+    "教读者用 AI 做日常“小发现”：整理资料、找规律、提假设",
+    "盘点普通人能用 AI 辅助的 5 个研究型场景（选品、竞品、学习、旅行、健康）"
+   ],
+   "xhs_titles": [
+    "AI生成数万条科学猜想，普通人能学啥",
+    "用AI做小发现，这3步就够了"
+   ],
+   "audience": "对 AI 应用边界好奇的普通用户",
+   "url": "https://x.com/AnthropicAI/status/2133613460378243115",
+   "key": "d79cca07adcf8bf5",
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg",
+   "image_local": "img/2026-12-18/09.jpg"
+  },
+  {
+   "title": "AI 公司终于把“潜台词”说出来了",
+   "source": "Hacker News",
+   "heat": "125 分 · 162 评论",
+   "kind": "ai",
+   "fact": "Hacker News 讨论文章《AI companies said the quiet part out loud》，评论 162 条，聚焦 AI 公司公开表态背后的真实意图。",
+   "why_hot": "AI 公司话术与真实意图的落差引发讨论，普通用户想知道宣传之外该怎么看。",
+   "angles": [
+    "拆解 AI 公司常见宣传话术，教读者 3 个判断真假的提问",
+    "用同一任务测 3 家 AI 工具，看宣传和实际差多少",
+    "整理普通人选 AI 工具只看 4 个指标，不被发布会带节奏"
+   ],
+   "xhs_titles": [
+    "AI公司宣传话术，普通人怎么看穿",
+    "别被发布会带节奏，选AI看这4点"
+   ],
+   "audience": "想理性选 AI 工具的普通用户",
+   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+   "key": "0f43ba314a95aca0",
+   "image": ""
   }
  ]
 }
