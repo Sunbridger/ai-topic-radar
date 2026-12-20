@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "抖音热榜": {
    "ok": true,
-   "count": 19
+   "count": 20
   },
   "知乎直连": {
    "ok": true,
@@ -27,11 +27,11 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 39
+   "count": 27
   },
   "GitHub Trending": {
    "ok": true,
-   "count": 13
+   "count": 14
   },
   "arXiv": {
    "ok": true,
@@ -44,15 +44,15 @@
   }
  },
  "stats": {
-  "in": 261,
-  "sensitive": 5,
-  "seen": 3,
-  "dup": 32,
+  "in": 251,
+  "sensitive": 6,
+  "seen": 4,
+  "dup": 30,
   "stale": 40,
-  "ai": 25,
-  "trend": 123
+  "ai": 27,
+  "trend": 122
  },
  "cards": 10,
- "note": "今日 Gemini Helium 发布热度最高，AI 视频教程与硬件话题可借势。",
+ "note": "AI视频工作流和Agent工具是今日主线，大众热点无合适借势。",
  "pushed": true
 }

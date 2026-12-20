@@ -1,224 +1,224 @@
 {
- "date": "2026-12-19",
- "note": "今日 Gemini Helium 发布热度最高，AI 视频教程与硬件话题可借势。",
+ "date": "2026-12-20",
+ "note": "AI视频工作流和Agent工具是今日主线，大众热点无合适借势。",
  "cards": [
   {
-   "title": "谷歌发布新模型 Gemini Helium",
-   "source": "知乎热榜",
-   "heat": "363 万热度",
-   "kind": "ai",
-   "fact": "Google DeepMind 于 12 月 18 日发布新通用模型 Gemini Helium，微博热搜同步出现“谷歌发布新模型Gemini Helium”，Hacker News 相关帖 613 分、485 评论。",
-   "why_hot": "谷歌新模型发布叠加创始人回归、AI 元老出走等讨论，知乎热度冲到 363 万，成为今天 AI 圈最集中的话题。",
-   "angles": [
-    "用 3 个普通用户场景实测 Gemini Helium：写周报、做 PPT 大纲、改简历，记录耗时和效果",
-    "对比 Gemini Helium 与常用 AI 工具在同一批任务上的表现，做成“谁更适合普通人”清单",
-    "把官方发布信息翻译成“普通人能用的 5 个新功能/新入口”，附上手步骤"
-   ],
-   "xhs_titles": [
-    "谷歌新模型Gemini Helium，普通人怎么用",
-    "363万热度！Gemini Helium到底强在哪"
-   ],
-   "audience": "想尝鲜新 AI 工具、做办公提效的普通用户",
-   "url": "https://www.zhihu.com/question/2117404159565620833",
-   "key": "6325174d0e3dda6b",
-   "image": "https://pic2.zhimg.com/v2-adf0c0216cc78d7ccdda5b77ef9c9bd7_1440w.jpg",
-   "image_local": "img/2026-12-19/01.jpg"
-  },
-  {
-   "title": "谷歌创始人布林回归后 Gemini 反而越来越强",
-   "source": "知乎热榜",
-   "heat": "101 万热度",
-   "kind": "ai",
-   "fact": "知乎讨论布林回归后多位 AI 元老出走、诺奖团队被拆散，但 Gemini 反而越来越强；同期 Gemini Helium 发布，Hacker News 相关帖 613 分。",
-   "why_hot": "“团队动荡但产品变强”的反差叙事自带讨论度，适合做 AI 行业解读和工具选择参考。",
-   "angles": [
-    "用时间线梳理布林回归、元老出走与 Gemini 变强的关系，做 1 张图看懂",
-    "从普通人视角回答“团队换血后，Gemini 还值得用吗”，给使用建议",
-    "盘点 Gemini 近期可感知的变强点，做成“我最近用到的 3 个提升”"
-   ],
-   "xhs_titles": [
-    "谷歌AI团队动荡，Gemini反而更强了？",
-    "布林回归后，Gemini为什么越用越强"
-   ],
-   "audience": "关注 AI 行业变化、想选主力 AI 工具的普通用户",
-   "url": "https://www.zhihu.com/question/2117209904180207647",
-   "key": "7810426d43cc6eec",
-   "image": "https://pica.zhimg.com/80/v2-e0b1de7ec3a16b1260ce12cc81367daa_1440w.webp?source=1def8aca",
-   "image_local": "img/2026-12-19/02.jpg"
-  },
-  {
-   "title": "蔡浩宇 AI 新游《群星低语》宣布停服",
-   "source": "知乎热榜",
-   "heat": "100 万热度",
-   "kind": "ai",
-   "fact": "蔡浩宇的 AI 新游《Whispers from the Star》（《群星低语》）宣布停服，知乎相关讨论热度 100 万。",
-   "why_hot": "AI 游戏明星项目停服，牵动“AI 做游戏到底行不行”的讨论，普通玩家和 AI 爱好者都关注。",
-   "angles": [
-    "复盘《群星低语》从上线到停服的关键节点，讲清 AI 游戏为什么难做",
-    "用 AI 工具模拟做一个“低语式”互动剧情 Demo，展示普通人也能玩 AI 叙事",
-    "总结 AI 游戏停服后玩家能迁移的 3 类替代玩法/工具"
-   ],
-   "xhs_titles": [
-    "蔡浩宇AI新游停服，AI游戏怎么了",
-    "100万热度！群星低语停服复盘"
-   ],
-   "audience": "对 AI 游戏、AI 互动内容感兴趣的普通玩家",
-   "url": "https://www.zhihu.com/question/2116871722620277259",
-   "key": "192dc98a59ef66bb",
-   "image": "https://pic4.zhimg.com/50/v2-d57ca7ca6ae4c9b3ae8317852a74a8e3_b.jpg",
-   "image_local": "img/2026-12-19/03.jpg"
-  },
-  {
-   "title": "动嘴就能拍大片：AI 视频硬核教程",
+   "title": "一个人+10小时+AI=8分钟国风动画，斗战胜佛是怎么做出来的",
    "source": "B站热门",
-   "heat": "32.7万播放",
+   "heat": "35.7万播放",
    "kind": "ai",
-   "fact": "B站热门视频展示“一句词没写，动嘴让 AI 搓出抽象短片”，从剧本、分镜到成片剪辑手把手教“开口成片”。",
-   "why_hot": "“开口成片”降低 AI 视频门槛，教程类内容对普通用户直接可用，播放和收藏潜力高。",
+   "fact": "B站创作者用 GPT-6.3 Astra 和 kling4.5 工作流，一个人花10小时做出8分钟国风动画《斗战胜佛》，打斗和镜头张力被大量讨论。",
+   "why_hot": "普通人用AI做出接近专业水准的动画，时长和完成度都很炸，评论区在追问工作流。",
    "angles": [
-    "照着视频流程做一版“动嘴拍短片”实操，记录提示词和成片效果",
-    "整理 3 个适合新手的 AI 视频题材：抽象短片、产品广告、剧情反转",
-    "对比“写提示词”和“动嘴生成”两种方式，给出省时省力建议"
+    "拆解这条视频的完整工作流：剧本→分镜→图生视频→配音，标出每一步用什么工具",
+    "做一期「同款流程复刻」：用免费/低价工具复现一个30秒国风打斗片段",
+    "对比讲解 GPT-6.3 Astra 与 kling4.5 各自擅长什么，给新手一张选型表"
    ],
    "xhs_titles": [
-    "不写提示词，动嘴就能拍AI短片",
-    "32万播放的AI视频教程，我试了"
+    "一个人10小时做出8分钟动画？",
+    "国风动画不用团队了，AI真能打"
    ],
-   "audience": "想做 AI 视频但不会写提示词的新手",
-   "url": "https://www.bilibili.com/video/BV15eUezZE7y",
-   "key": "ca84570815661f39",
-   "image": "https://i2.hdslb.com/bfs/archive/3da8723827705f636c10ee5075ce39845facae3b.jpg",
-   "image_local": "img/2026-12-19/04.jpg"
+   "audience": "想做短视频/动画但没团队的普通创作者",
+   "url": "https://www.bilibili.com/video/BV1F3UtzJEwB",
+   "key": "c9ffc303a9b28004",
+   "image": "https://i1.hdslb.com/bfs/archive/0ee861962fbf000d32557fd7065704b63be2566c.jpg",
+   "image_local": "img/2026-12-20/01.jpg"
   },
   {
-   "title": "B站 AI MV 大赛：齐天大圣与赵本山二创",
-   "source": "B站日榜",
-   "heat": "141.4万",
+   "title": "OpenAI 给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升116%",
+   "source": "知乎热榜",
+   "heat": "153 万热度",
    "kind": "ai",
-   "fact": "B站日榜出现“齐天大圣【AI MV大赛】”141.4 万热度；B站热门另有《新念诗之王》AI MV 大赛作品，56.3 万播放。",
-   "why_hot": "AI MV 大赛形成二创热潮，经典 IP 加 AI 制作，普通用户容易围观和模仿。",
+   "fact": "知乎热榜讨论 OpenAI 用 AI 给 DeepSeek 和 Kimi 做性能优化，称推理速度最高提升116%。",
+   "why_hot": "大厂互相优化对方模型，反常识又带技术爽感，中文AI圈讨论度高。",
    "angles": [
-    "拆解 AI MV 大赛热门作品的制作流程：歌词、画面、音乐分别用什么工具",
-    "用同一首 BGM 做 2 版 AI MV，对比不同工具的画面风格",
-    "整理“普通人参加 AI MV 大赛”的最低成本工具清单和投稿步骤"
+    "用大白话解释「推理速度提升116%」对普通用户意味着什么：等待变短、成本变低",
+    "盘点普通人现在能免费用到的几个国产模型，实测同一个问题谁更快更好用",
+    "聊「AI帮AI提速」这件事，预测明年调用AI会便宜到什么程度"
    ],
    "xhs_titles": [
-    "AI MV大赛火了，普通人也能做",
-    "141万热度的AI MV，怎么做的"
+    "AI给AI提速116%，跟我有啥关系",
+    "国产模型又快了，免费党狂喜"
    ],
-   "audience": "喜欢二创、想用 AI 做音乐视频的普通用户",
-   "url": "https://www.bilibili.com/video/av117789780213787/",
-   "key": "710d54086addb812",
-   "image": "http://i2.hdslb.com/bfs/archive/0995913443c4b57ca6935962d961c3cdccf9acd1.jpg",
-   "image_local": "img/2026-12-19/05.jpg"
+   "audience": "日常用AI写作、问答的普通用户",
+   "url": "https://www.zhihu.com/question/2117571799584133320",
+   "key": "3ca87f0e82e42e30",
+   "image": "https://picx.zhimg.com/80/v2-d19d52b6934b63bdbfdcbb0254c07b36_1440w.webp?source=1def8aca",
+   "image_local": "img/2026-12-20/02.jpg"
   },
   {
-   "title": "当对手是 AI 羽毛球机器人",
-   "source": "抖音热榜",
-   "heat": "王小羽🏸",
+   "title": "Science 年度科学突破给了「AI改变数学」，AI到底帮了科学家什么",
+   "source": "知乎热榜",
+   "heat": "82 万热度",
    "kind": "ai",
-   "fact": "抖音热榜视频“当对手是AI羽毛球机器人，你们猜我能赢吗”由王小羽发布，展示人与 AI 羽毛球机器人对战。",
-   "why_hot": "AI 硬件进入运动场景，人机对战有强画面感和胜负悬念，适合借势讲 AI 硬件。",
+   "fact": "Science 将 2026 年度科学突破授予「AI改变数学」，引发知乎讨论。",
+   "why_hot": "顶级期刊盖章AI进入基础科研，既权威又贴近「AI到底有没有用」的争议。",
    "angles": [
-    "盘点视频里 AI 羽毛球机器人的能力边界：能接什么球、怕什么球",
-    "从普通人视角聊 AI 运动硬件的 3 个实用场景：陪练、教学、娱乐",
-    "借势做“AI 硬件离普通人还有多远”的轻科普，列 3 类已能买到的产品"
+    "用3个普通人能懂的例子讲AI在数学里做了什么（找规律、验证猜想、辅助证明）",
+    "借势做「AI工具做数学题/整理数据」实测：哪款模型最靠谱",
+    "给家长和学生写：AI时代学数学还有没有必要，怎么用AI当学习搭子"
    ],
    "xhs_titles": [
-    "和AI羽毛球机器人打球，能赢吗",
-    "AI机器人陪我打球，真实体验"
+    "Science都说AI改变了数学",
+    "AI做数学题，到底靠不靠谱"
    ],
-   "audience": "对 AI 硬件、运动科技感兴趣的普通用户",
-   "url": "https://www.douyin.com/video/7720575520488315554",
-   "key": "aedec6e12ff44d7e",
-   "image": "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/oAE9hJEB0AJmEJNpAT6RfTgIDfA8FAALOCArPQ~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1798851600&x-signature=Z0djUfR8BmgDg%2F7dirhLC7HcnU4%3D&from=327834062&s=PackSourceEnum_PUBLISH&se=false&sc=cover&biz_tag=aweme_video&l=20261219090228F732481BC0BBAA40C0AB",
-   "image_local": "img/2026-12-19/06.jpg"
+   "audience": "学生、家长和对AI能力好奇的普通人",
+   "url": "https://www.zhihu.com/question/2117316254675628189",
+   "key": "3211aa3a06521da0",
+   "image": "https://picx.zhimg.com/v2-458ad6c2bbe8a3182153eb859adda310.png",
+   "image_local": "img/2026-12-20/03.jpg"
   },
   {
-   "title": "GPT‑Live‑1.2 支持全双工视频",
-   "source": "Hacker News",
-   "heat": "400 分 · 171 评论",
+   "title": "DeepSeek 回应用 Claude Code 跑分：不会只适配自家产品",
+   "source": "知乎热榜",
+   "heat": "59 万热度",
    "kind": "ai",
-   "fact": "OpenAI 发布 GPT‑Live‑1.2，支持 full-duplex video，Hacker News 讨论 400 分、171 评论。",
-   "why_hot": "全双工视频意味着 AI 能边看边实时对话，是普通用户可感知的交互升级。",
+   "fact": "DeepSeek 回应 Claude Code 跑分争议，称绝不会像某些模型一样只适配自家产品。",
+   "why_hot": "模型互撕+跑分争议，中文用户关心「我该用哪个模型写代码/干活」。",
    "angles": [
-    "用 3 个日常场景测试 GPT‑Live‑1.2：边视频边问、实时翻译、远程指导",
-    "解释“全双工视频”对普通人的意义，对比传统语音/视频 AI 的差别",
-    "整理 GPT‑Live‑1.2 可能替代的 3 个日常操作，给出使用建议"
+    "实测同一份任务在 DeepSeek 和 Claude 上的表现，给出普通用户选型建议",
+    "解释「跑分」和「实际体验」的差距，教读者怎么看榜单不被带节奏",
+    "做一期「不绑定一家」的多模型混用工作流：什么活交给谁"
    ],
    "xhs_titles": [
-    "GPT-Live 1.2能边看视频边聊了",
-    "全双工视频AI，普通人能用来干嘛"
+    "跑分第一≠好用，别被榜单骗了",
+    "多模型混用，才是省钱又高效"
    ],
-   "audience": "关注 AI 助手新交互、想尝鲜的普通用户",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "key": "bba79098d175e468",
+   "audience": "用AI写文案、写代码、做表格的职场人",
+   "url": "https://www.zhihu.com/question/2117543860473684943",
+   "key": "e70091fafa2013dd",
+   "image": "https://pica.zhimg.com/80/v2-f9d5eb80ad62103fd35e0521204c5b4a_1440w.webp?source=1def8aca",
+   "image_local": "img/2026-12-20/04.jpg"
+  },
+  {
+   "title": "Anthropic 发布编程语言 Rattle，编程门槛又被拉低了吗",
+   "source": "知乎热榜",
+   "heat": "56 万热度",
+   "kind": "ai",
+   "fact": "知乎热榜讨论如何评价 Anthropic 发布的编程语言 Rattle。",
+   "why_hot": "AI公司下场做编程语言，开发者关注，非开发者好奇「以后还要学编程吗」。",
+   "angles": [
+    "用非技术语言讲清 Rattle 是什么、对不懂代码的人意味着什么",
+    "做一期「不会写代码也能做小工具」的AI玩法合集，借势引流",
+    "采访/整理观点：AI时代普通人该学什么技能，编程还值不值得学"
+   ],
+   "xhs_titles": [
+    "AI公司自己造编程语言了",
+    "不会写代码，还能做工具吗"
+   ],
+   "audience": "想用AI做小工具但不会编程的普通人",
+   "url": "https://www.zhihu.com/question/2117419187467559323",
+   "key": "8b34340683a21722",
+   "image": "https://picx.zhimg.com/80/v2-f4f9ebf6c56c5cb811351d60c82b0dd0_1440w.webp?source=1def8aca",
+   "image_local": "img/2026-12-20/05.jpg"
+  },
+  {
+   "title": "羽毛球机器人差点赢世界冠军，AI硬件已经到这一步了",
+   "source": "知乎热榜",
+   "heat": "34 关注 · 15 回答",
+   "kind": "ai",
+   "fact": "世界冠军石宇奇2-1险胜羽龙1号机器人，三局比分4-21、21-13、23-21，讨论机器人不吃转身、抽挡快、边线判断精准。",
+   "why_hot": "世界冠军被机器人先打21-4，画面感强，AI硬件话题容易破圈。",
+   "angles": [
+    "盘点普通人现在能买到的AI硬件（机器人、AI眼镜、AI玩具）和价格",
+    "聊机器人为什么在运动上这么强、生活里却还笨，讲清「AI硬件」的真实水平",
+    "借势做一期「AI运动/健身工具」实测：AI教练、动作识别App好不好用"
+   ],
+   "xhs_titles": [
+    "世界冠军被机器人打21-4",
+    "AI硬件离进家门还有多远"
+   ],
+   "audience": "对AI硬件好奇、爱运动的普通用户",
+   "url": "https://www.zhihu.com/question/2117679550024962244",
+   "key": "9369c26f632e5cc7",
    "image": ""
   },
   {
-   "title": "美国零售商下架 AI 聊天机器人玩具",
+   "title": "Google 开源工具帮编程Agent省token，AI写代码成本能降多少",
    "source": "Hacker News",
-   "heat": "104 分 · 56 评论",
+   "heat": "97 分 · 27 评论",
    "kind": "ai",
-   "fact": "AP News 报道，美国主要零售商在消费者测试出现令人担忧的结果后，下架 AI 聊天机器人玩具，涉及 Amazon、Walmart 等。",
-   "why_hot": "AI 玩具安全争议直接关系家庭用户，家长群体关注度高，适合做 AI 产品避坑。",
+   "fact": "Google 发布开源工具，通过代码图谱（code graphs on Spanner）减少编程Agent的token消耗。",
+   "why_hot": "AI编程成本是重度用户痛点，开源+省token直击钱包。",
    "angles": [
-    "梳理事件时间线：哪些零售商下架、测试暴露了什么问题",
-    "给家长一份“AI 玩具选购避坑清单”：看隐私、看内容过滤、看联网权限",
-    "对比 AI 玩具和普通智能玩具，讲清哪些功能值得为 AI 多花钱"
+    "解释token是什么、为什么AI写代码这么烧钱，给普通人算一笔账",
+    "实测几个AI编程工具的实际花费，给出省钱用法清单",
+    "盘点「让AI干活更省」的通用技巧：拆任务、给上下文、别让它重复读文件"
    ],
    "xhs_titles": [
-    "AI聊天玩具被下架，家长要注意",
-    "给孩子买AI玩具前，先看这3点"
+    "AI写代码太烧钱？教你省token",
+    "Google开源工具，帮你省一半成本"
    ],
-   "audience": "有孩子的家长、关注 AI 产品安全的普通消费者",
-   "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-   "key": "8e0dc0f57f3f82ec",
+   "audience": "用AI写代码/做自动化、在意成本的用户",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "key": "00cb7e82c04668d6",
    "image": ""
   },
   {
-   "title": "Claude Fable 5.2 + GPT6.3 做的搜打撤，B站点击即玩",
-   "source": "B站热门",
-   "heat": "10.7万播放",
-   "kind": "ai",
-   "fact": "B站热门视频展示“在B站就能玩到的搜打撤，点击即玩”，称全程使用 Claude Fable 5.2 + GPT6.3 Astra 开发，并附游玩链接。",
-   "why_hot": "用 AI 开发可点击即玩的小游戏，降低“AI 做游戏”门槛，普通用户可直接体验。",
-   "angles": [
-    "体验这款 AI 开发的搜打撤小游戏，记录玩法和 AI 开发痕迹",
-    "拆解“AI 做小游戏”的最小流程：玩法设计、代码生成、上线试玩",
-    "整理 3 个普通人可以用 AI 做的小游戏点子，附工具建议"
-   ],
-   "xhs_titles": [
-    "AI做的搜打撤游戏，B站点击即玩",
-    "用Claude和GPT做游戏，普通人能试"
-   ],
-   "audience": "想体验 AI 小游戏、对 AI 开发好奇的普通用户",
-   "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
-   "key": "1c84ebeadea609e7",
-   "image": "https://i1.hdslb.com/bfs/archive/ce1dc218a03a0db4ddea0d6d2acf5e3cd4250b20.jpg",
-   "image_local": "img/2026-12-19/09.jpg"
-  },
-  {
-   "title": "GitHub 热门：让 AI 写代码更听话的 skills",
+   "title": "本地优先的AI会议笔记 anarlog：开会内容不上传云端",
    "source": "GitHub Trending",
-   "heat": "1,243 stars today",
+   "heat": "595 stars today",
    "kind": "ai",
-   "fact": "mattpocock/skills 今日获 1,243 stars，定位“Skills for Real Engineers”，内容来自作者的 .agents 目录；google-gemini/gemini-skills 今日 718 stars。",
-   "why_hot": "AI 编程技能包成为 GitHub 趋势，反映普通用户也在找“让 AI 更听话”的方法。",
+   "fact": "开源本地优先AI笔记 anarlog 面向私密会议，无机器人、本地SQLite存储、BYOK，是 Granola 的 Rust/GPUI 替代方案。",
+   "why_hot": "会议记录刚需+隐私焦虑，本地存储和自带Key的组合很抓人。",
    "angles": [
-    "用大白话解释 skills 是什么，为什么能让 AI 写代码/干活更稳定",
-    "挑 3 个适合非开发者的 skill 思路，演示怎么套到日常任务",
-    "对比 mattpocock/skills 和 gemini-skills，给不同人群的选择建议"
+    "对比 anarlog 和主流AI会议工具：隐私、价格、上手难度三张表",
+    "教普通人做「AI会议记录工作流」：录音→转写→摘要→待办，给出替代方案",
+    "聊为什么公司开会不敢用AI工具，以及本地部署怎么解决"
    ],
    "xhs_titles": [
-    "GitHub爆火的AI skills，普通人怎么用",
-    "1243星！让AI更听话的技能包"
+    "开会录音不上传云端，这款AI笔记",
+    "AI会议纪要，隐私党终于有解了"
    ],
-   "audience": "用 AI 写代码或做自动化、想提升稳定性的普通用户",
-   "url": "https://github.com/mattpocock/skills",
-   "key": "c789a46f0810d470",
-   "image": "https://opengraph.githubassets.com/1/mattpocock/skills",
-   "image_local": "img/2026-12-19/10.jpg"
+   "audience": "经常开会、担心内容泄露的职场人",
+   "url": "https://github.com/fastrepl/anarlog",
+   "key": "43c38844dac36d37",
+   "image": "https://opengraph.githubassets.com/1/fastrepl/anarlog",
+   "image_local": "img/2026-12-20/08.jpg"
+  },
+  {
+   "title": "用代码生成电影级片头，cinetic 让AI Agent当导演",
+   "source": "GitHub Trending",
+   "heat": "1,319 stars today",
+   "kind": "ai",
+   "fact": "cinetic 是 GitHub 热门项目，用代码生成电影级发布影片和动态设计，由编程Agent指导。",
+   "why_hot": "今日GitHub Trending第一，AI视频+代码生成的新玩法，创作者关注度高。",
+   "angles": [
+    "用 cinetic 做一个30秒产品片头，全程录屏展示从0到成片",
+    "对比「AI视频工具」和「代码生成视频」两种路线，普通人该选哪个",
+    "给自媒体做一期：不用剪辑软件，用AI做片头片尾的3种方法"
+   ],
+   "xhs_titles": [
+    "不碰剪辑软件，AI帮我做片头",
+    "GitHub第一的AI视频玩法，试试"
+   ],
+   "audience": "做自媒体、需要片头片尾的普通创作者",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "key": "5e05638b242f846a",
+   "image": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic",
+   "image_local": "img/2026-12-20/09.jpg"
+  },
+  {
+   "title": "3823个可复用AI Agent技能库，普通人能直接抄作业",
+   "source": "GitHub Trending",
+   "heat": "91 stars today",
+   "kind": "ai",
+   "fact": "agentic-awesome-skills 收录3823+可复用AI Agent技能，支持 Claude Code、Codex、Cursor、Gemini CLI，含本地目录发现与计划预览。",
+   "why_hot": "「技能库」降低AI使用门槛，抄现成作业是普通用户最爱。",
+   "angles": [
+    "挑10个最实用的技能，逐个演示能帮普通人干什么活",
+    "教读者怎么把技能装进自己的AI工具，从下载到跑通全流程",
+    "按场景分类做一张「AI技能速查表」：写作、表格、爬资料、做PPT"
+   ],
+   "xhs_titles": [
+    "3823个AI技能，直接抄作业",
+    "别再自己写提示词了，用现成的"
+   ],
+   "audience": "想用AI提效但不会写提示词的普通用户",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "key": "5a5e115ba9c94727",
+   "image": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills",
+   "image_local": "img/2026-12-20/10.jpg"
   }
  ]
 }
