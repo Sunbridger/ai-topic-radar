@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,31 +27,32 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 39
+   "count": 41
   },
   "GitHub Trending": {
    "ok": true,
-   "count": 16
+   "count": 21
   },
   "arXiv": {
    "ok": true,
    "count": 40
   },
   "X / FxTwitter": {
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "count": 0,
+   "error": "ValueError: FxTwitter 全部失败：OpenAI: 404 Client Error: Not Found for url: https://fxtwitter.com/OpenAI/feed.xml; AnthropicAI: 404 Client Error: Not Found for url: https://fxtwitter.com/AnthropicAI/feed.xml; karpathy: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/karpathy/feed.xml; _akhaliq: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/_akhaliq/feed.xml; sama: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/sama/feed.xml"
   }
  },
  "stats": {
-  "in": 280,
-  "sensitive": 2,
+  "in": 272,
+  "sensitive": 9,
   "seen": 7,
-  "dup": 30,
-  "stale": 43,
-  "ai": 43,
-  "trend": 125
+  "dup": 28,
+  "stale": 40,
+  "ai": 39,
+  "trend": 120
  },
  "cards": 10,
- "note": "DeepSeek收费与Claude新模型领跑，AI整活和安全话题可借势。",
+ "note": "职场 AI 伪提效与 AI 二创视频最匹配，模型发布可作补充。",
  "pushed": true
 }

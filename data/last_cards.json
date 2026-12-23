@@ -1,222 +1,225 @@
 {
- "date": "2026-12-22",
- "note": "DeepSeek收费与Claude新模型领跑，AI整活和安全话题可借势。",
+ "date": "2026-12-23",
+ "note": "职场 AI 伪提效与 AI 二创视频最匹配，模型发布可作补充。",
  "cards": [
   {
-   "title": "DeepSeek将向普通用户收费，按量计费不包月",
-   "source": "微博热搜",
-   "heat": "33万",
-   "kind": "ai",
-   "fact": "DeepSeek宣布将向普通用户开放付费，采用按量计费、不必包月的方式，引发用户对免费AI时代是否结束的讨论。",
-   "why_hot": "DeepSeek是大众最常用的免费AI之一，收费直接关系到普通用户的钱包，微博和知乎双榜热议。",
-   "angles": [
-    "实测按量计费下，日常写作、翻译、问答各花多少钱，做一张费用估算表",
-    "收费前把免费额度用足的清单：哪些任务现在就该让DeepSeek跑完",
-    "对比包月制AI工具，按量计费更适合哪类普通用户，给出选择建议"
-   ],
-   "xhs_titles": [
-    "DeepSeek要收费了？先算算你每月花多少",
-    "按量计费不包月，普通用户到底亏不亏"
-   ],
-   "audience": "日常用DeepSeek写文案、查资料的普通用户",
-   "url": "https://s.weibo.com/weibo?q=DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
-   "key": "66469aafd0d3ac1b",
-   "image": ""
-  },
-  {
-   "title": "即使AI做得更好，你也不愿交给AI的事",
+   "title": "团队开会互丢 AI 万字文档，伪提效怎么治？",
    "source": "知乎热榜",
-   "heat": "197 万热度",
+   "heat": "108 万热度",
    "kind": "ai",
-   "fact": "知乎热榜提问：有哪些事即使AI做得比你好，你也不愿意交给AI？引发大量用户分享对AI的边界与信任问题。",
-   "why_hot": "AI能力越强，普通人对“哪些事不能交出去”的讨论越强烈，话题贴近生活且引发共鸣。",
+   "fact": "知乎热榜提问指出，不少团队开会时互相丢 AI 生成的万字文档，看似提效实则伪努力，引发广泛讨论。",
+   "why_hot": "戳中职场人用 AI 写长文却无实质产出的痛点，共鸣强，适合分享 AI 提效的正确姿势。",
    "angles": [
-    "列出普通人最不愿交给AI的5件事，并给出每件事的AI辅助折中方案",
-    "用AI做决策前的自查清单：哪些场景适合AI给建议、哪些必须自己拍板",
-    "分享“AI做初稿、人做最终判断”的工作流，覆盖写作、选品、简历等场景"
+    "实测 3 个 AI 工具把万字文档压缩成一页决策摘要的提示词模板",
+    "用 AI 做会议纪要：从「丢文档」到「出行动项」的 3 步工作流",
+    "对比 AI 生成文档 vs 人工提炼的会议效率，教你怎么判断是不是伪提效"
    ],
    "xhs_titles": [
-    "AI再强，这5件事我还是自己来",
-    "哪些事别交给AI？我踩过的坑"
+    "AI 万字文档互丢？3 招治伪提效",
+    "开会丢 AI 长文？这样用才真提效"
    ],
-   "audience": "对AI既想用又担心的普通职场人和学生",
-   "url": "https://www.zhihu.com/question/2116131117967467186",
-   "key": "1d2b77498e443675",
-   "image": "https://pic1.zhimg.com/v2-03fc46c8b48a47ed90e117a6a1b4ace1.png",
-   "image_local": "img/2026-12-22/02.jpg"
+   "audience": "职场白领、团队管理者，日常用 AI 写文档和开会的场景",
+   "url": "https://www.zhihu.com/question/2113717825412112986",
+   "key": "77568af08e3f7e9e",
+   "image": "https://picx.zhimg.com/80/v2-1b2ac6a401006d4b49661ac5f9739979_720w.webp?source=1def8aca",
+   "image_local": "img/2026-12-23/01.jpg"
   },
   {
-   "title": "用AI做古风词人二创：苏轼×辛弃疾言出法随",
+   "title": "初中生用 AI 两个月做种田游戏上架 Steam",
+   "source": "知乎热榜",
+   "heat": "103 万热度",
+   "kind": "ai",
+   "fact": "一名初中生用 AI 工具两个月做出一款种田经营游戏并上架 Steam，但玩家很少，发帖请教优化方向与学习路径。",
+   "why_hot": "AI 让零基础做游戏成为可能，低龄+Steam 上架的反差感强，普通用户好奇 AI 做游戏的门槛与玩法。",
+   "angles": [
+    "拆解初中生用 AI 做游戏的可能流程：策划、美术、代码分别用什么工具",
+    "普通人用 AI 做小游戏上架 Steam 的 5 步清单（含避坑）",
+    "游戏没人玩怎么办？用 AI 做商店页优化和玩家反馈分析的实操"
+   ],
+   "xhs_titles": [
+    "初中生用 AI 两个月上架 Steam 游戏",
+    "AI 做游戏上架 Steam，普通人能抄吗"
+   ],
+   "audience": "对 AI 创作感兴趣的普通用户、想尝试独立游戏的新手",
+   "url": "https://www.zhihu.com/question/2104312421636634404",
+   "key": "49412efd5138d3ba",
+   "image": "https://pic1.zhimg.com/v2-82d2915d33b503515ef14104a44f0a50_1440w.jpg",
+   "image_local": "img/2026-12-23/02.jpg"
+  },
+  {
+   "title": "AI 能秒答显性知识，职场隐形知识还得靠进场",
+   "source": "知乎热榜",
+   "heat": "64 万热度",
+   "kind": "ai",
+   "fact": "知乎热榜讨论：AI 能秒答几乎所有显性知识，但职场里许多隐形知识依然只能靠「进场」才能学到。",
+   "why_hot": "AI 时代职场焦虑与成长话题，普通人关心哪些能力 AI 替代不了，容易引发收藏和讨论。",
+   "angles": [
+    "用 AI 模拟「进场」：让 AI 扮演导师/同事，练习职场隐形知识",
+    "整理 5 类 AI 学不到的隐形知识，并给出用 AI 辅助补短板的工具清单",
+    "实测用 AI 做行业黑话和潜规则问答，哪些能答哪些答不了"
+   ],
+   "xhs_titles": [
+    "AI 秒答知识，但职场这 5 件事它教不了",
+    "用 AI 补职场隐形知识，我试了 3 招"
+   ],
+   "audience": "职场新人、想用 AI 提升职场竞争力的普通用户",
+   "url": "https://www.zhihu.com/question/2118765540500173236",
+   "key": "afc930b34433e771",
+   "image": "https://picx.zhimg.com/80/v2-126f14d3db38f0b3e71199ea0576bf49_720w.webp?source=1def8aca",
+   "image_local": "img/2026-12-23/03.jpg"
+  },
+  {
+   "title": "AI 二创宝可梦神兽对战短片登 B 站日榜",
    "source": "B站日榜",
-   "heat": "433.5万",
+   "heat": "141.1万",
    "kind": "ai",
-   "fact": "B站AI整活视频《苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随》登上日榜，展示AI生成古风人物对话与场景。",
-   "why_hot": "AI整活内容娱乐性强、易传播，古风+AI的组合对普通用户有新鲜感和模仿欲。",
+   "fact": "B 站日榜视频《这将是你见过最震撼的宝可梦神兽对战！固拉多&盖欧卡VS烈空坐》为宝可梦 AI 二创短片，热度 141.1 万。",
+   "why_hot": "AI 二创动画视觉冲击强，宝可梦 IP 受众广，普通用户好奇 AI 短片怎么做。",
    "angles": [
-    "拆解这条视频的制作流程：文案、人物图、配音、剪辑分别用什么AI工具",
-    "教普通人用AI生成“古人对话”短视频，给出提示词模板和3个可复制选题",
-    "对比不同AI视频工具做古风人物的效果，给出新手选工具建议"
+    "拆解这条 AI 二创短片可能用到的工具链：图生视频、角色一致性、音效",
+    "普通人做 AI 二创短片的 4 步入门流程（从分镜到成片）",
+    "对比 3 款 AI 视频工具做同一段宝可梦对战的效果"
    ],
    "xhs_titles": [
-    "苏轼辛弃疾AI对谈，我照着做了一遍",
-    "普通人用AI做古风短片，全流程拆解"
+    "宝可梦 AI 二创短片爆了，怎么做的",
+    "AI 做宝可梦对战短片，4 步上手"
    ],
-   "audience": "想做AI短视频、喜欢古风内容的普通创作者",
-   "url": "https://www.bilibili.com/video/av117802279112968/",
-   "key": "1e9c04db1664dd60",
-   "image": "http://i2.hdslb.com/bfs/archive/c6bf33efb58eb9059707176b305e711d96709739.jpg",
-   "image_local": "img/2026-12-22/03.jpg"
+   "audience": "对 AI 视频创作感兴趣的普通用户、二次元爱好者",
+   "url": "https://www.bilibili.com/video/av117818116866969/",
+   "key": "a61cb6260c4730eb",
+   "image": "http://i1.hdslb.com/bfs/archive/fe21c0479db6bf9f6368e5e28e533a984724931b.jpg",
+   "image_local": "img/2026-12-23/04.jpg"
   },
   {
-   "title": "AI音乐整活：约德尔大佬唱弗雷尔卓德民谣",
-   "source": "B站日榜",
-   "heat": "314.2万",
-   "kind": "ai",
-   "fact": "B站AI音乐视频《约德尔满级大佬演唱〈弗雷尔卓德民谣〉》登上日榜，用AI生成游戏角色风格演唱。",
-   "why_hot": "AI音乐门槛低、效果有趣，游戏梗加AI翻唱容易引发二创和模仿。",
-   "angles": [
-    "用AI音乐工具做一首“角色翻唱”的步骤：选歌、改词、生成人声、后期",
-    "盘点3个普通人能上手的AI音乐工具，对比免费额度和出片效果",
-    "用AI给自家宠物或游戏角色做一首歌，给出可复制的提示词"
-   ],
-   "xhs_titles": [
-    "用AI让游戏角色唱歌，我试了3个工具",
-    "AI音乐真能整活？新手10分钟出片"
-   ],
-   "audience": "想玩AI音乐、做趣味短视频的普通用户",
-   "url": "https://www.bilibili.com/video/av117812144113378/",
-   "key": "b8146447e73b6af8",
-   "image": "http://i0.hdslb.com/bfs/archive/bcffdc9db796ac47f8b64c9eebc9391b2339eeea.jpg",
-   "image_local": "img/2026-12-22/04.jpg"
-  },
-  {
-   "title": "OpenAI推出Voyager计划并介绍GPT-Ada模型",
+   "title": "AI 短片《冬泳怪鸽》登 B 站热门",
    "source": "B站热门",
-   "heat": "39.6万播放",
+   "heat": "112.3万播放",
    "kind": "ai",
-   "fact": "B站视频称OpenAI推出Voyager计划并介绍GPT-Ada模型；Hacker News也有OpenAI Voyager条目和GPT-Ada帮助物理学家的讨论。",
-   "why_hot": "OpenAI新计划和新模型是AI圈高关注事件，普通用户关心新工具能带来什么。",
+   "fact": "B 站热门 AI 短片《冬泳怪鸽》讲述最穷的顶流网红「冻死迎风站，饿死不弯腰」，播放 112.3 万。",
+   "why_hot": "AI 短片叙事+真实人物故事，情绪价值高，普通用户想了解 AI 短片制作与玩法。",
    "angles": [
-    "用大白话解读Voyager计划和GPT-Ada是什么、对普通用户意味着什么",
-    "GPT-Ada在科研上的案例，翻译成普通人能看懂的“AI能帮你做什么”清单",
-    "整理OpenAI近期新动作时间线，给出值得普通用户先试的3个功能"
+    "拆解《冬泳怪鸽》这类 AI 短片的脚本结构和画面生成思路",
+    "用 AI 做人物故事短片的 3 个提示词技巧（保持人物一致）",
+    "普通人用 AI 做 1 分钟短片的工具组合与成本估算"
    ],
    "xhs_titles": [
-    "OpenAI又出新模型，普通人能用上啥",
-    "GPT-Ada是什么？3分钟看懂Voyager"
+    "AI 短片《冬泳怪鸽》火了，拆解做法",
+    "用 AI 做人物故事短片，3 个技巧"
    ],
-   "audience": "关注AI新品、想第一时间尝鲜的普通用户",
-   "url": "https://www.bilibili.com/video/BV1JvSAzSEFj",
-   "key": "6a22f7dd1481bec7",
-   "image": "https://i2.hdslb.com/bfs/archive/566c6cfb1a89289c063c56f76146a0c313e09091.jpg",
-   "image_local": "img/2026-12-22/05.jpg"
+   "audience": "想尝试 AI 短片创作的普通用户、内容创作者",
+   "url": "https://www.bilibili.com/video/BV1DCUezDE3g",
+   "key": "d7daa46a3969f8b4",
+   "image": "https://i2.hdslb.com/bfs/archive/401d70d8a8db84db9890b172a7f5c3477a8b716e.jpg",
+   "image_local": "img/2026-12-23/05.jpg"
   },
   {
-   "title": "Claude Opus 5.6和Sonnet 5.6发布",
-   "source": "Hacker News",
-   "heat": "1036 分 · 1196 评论",
+   "title": "AI 全民制作人：让离开的亲人看见后来的人生",
+   "source": "B站热门",
+   "heat": "56.0万播放",
    "kind": "ai",
-   "fact": "Anthropic发布Claude Opus 5.6和Sonnet 5.6，HN讨论热度1036分、1196条评论，并附系统卡。",
-   "why_hot": "Claude是主流AI工具之一，新版本发布引发开发者和普通用户对能力提升的关注。",
+   "fact": "B 站热门视频《我妈结婚那天【AI全民制作人】》播放 56 万，简介提到若能让离开的亲人看见我们后来的人生该多好。",
+   "why_hot": "AI 情感向创作引发共鸣，普通人好奇如何用 AI 制作纪念类内容，情绪价值高。",
    "angles": [
-    "用3个日常任务实测Opus 5.6和Sonnet 5.6，看写作、总结、代码谁更强",
-    "普通人该选Opus还是Sonnet：按使用场景和成本给出选择表",
-    "新版本发布后，老用户最该试的5个新功能和使用入口"
+    "用 AI 制作亲人纪念视频的 3 个工具和注意事项（隐私与伦理）",
+    "实测 AI 老照片修复+动态化：让旧照片动起来的步骤",
+    "AI 情感类内容创作边界：哪些能做、哪些要谨慎"
    ],
    "xhs_titles": [
-    "Claude 5.6来了，我拿3个任务实测",
-    "Opus还是Sonnet？普通人怎么选"
+    "用 AI 让老照片动起来，我试了这 3 步",
+    "AI 做亲人纪念视频，工具和避坑"
    ],
-   "audience": "用Claude写文案、做总结的普通用户",
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "key": "2b3032941c10abf5",
-   "image": ""
+   "audience": "对 AI 情感创作感兴趣的普通用户、家庭纪念场景",
+   "url": "https://www.bilibili.com/video/BV1JvSAzSE7a",
+   "key": "6ce55b6fc3781d51",
+   "image": "https://i0.hdslb.com/bfs/archive/c5148d60b078e9dc4faebac941dbf094cac2ded8.jpg",
+   "image_local": "img/2026-12-23/06.jpg"
   },
   {
-   "title": "Kimi K3.2 Flash发布",
-   "source": "Hacker News",
-   "heat": "175 分 · 51 评论",
+   "title": "春晚小品「机器人包饺子」AI 视频热播",
+   "source": "B站热门",
+   "heat": "85.9万播放",
    "kind": "ai",
-   "fact": "Kimi发布K3.2 Flash模型，Hacker News讨论热度175分、51条评论。",
-   "why_hot": "国产AI模型更新，普通用户关心是否更快、更便宜、是否值得换工具。",
+   "fact": "B 站热门视频《春晚小品“机器人包饺子”》播放 85.9 万，为 AI 生成的机器人包饺子小品内容。",
+   "why_hot": "春晚+机器人+AI 二创，节日氛围和猎奇感兼具，普通用户对 AI 生成视频的玩法感兴趣。",
    "angles": [
-    "实测Kimi K3.2 Flash的响应速度和日常任务表现，对比旧版",
-    "整理Kimi免费可用入口和适合普通人的3个高频用法",
-    "Kimi K3.2 Flash与主流模型做同一任务对比，给出换不换的建议"
+    "用 AI 生成节日小品视频的提示词和工具组合",
+    "拆解机器人包饺子视频的 AI 制作流程（文生视频/图生视频）",
+    "普通人做 AI 节日二创的 3 个低成本玩法"
    ],
    "xhs_titles": [
-    "Kimi新模型K3.2 Flash，快了多少",
-    "国产AI又更新，Kimi这次值不值得用"
+    "AI 做春晚小品「机器人包饺子」",
+    "用 AI 做节日二创，3 个低成本玩法"
    ],
-   "audience": "用Kimi查资料、写长文的普通用户",
-   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-   "key": "4a3a56b44270362c",
-   "image": ""
+   "audience": "对 AI 视频玩法感兴趣的普通用户、节日内容创作者",
+   "url": "https://www.bilibili.com/video/BV1hNUfz9Ewz",
+   "key": "a1b0b17337cd34a8",
+   "image": "https://i2.hdslb.com/bfs/archive/3a39da56603296c7f10636d2dde53581812fbbe8.jpg",
+   "image_local": "img/2026-12-23/07.jpg"
   },
   {
-   "title": "Luma Build：描述创意工具，AI代理帮你做出来",
-   "source": "X · @_akhaliq",
-   "heat": "X 账号动态",
+   "title": "我让 AI 指挥 AI 指挥 AI 打明日方舟",
+   "source": "B站日榜",
+   "heat": "73.5万",
    "kind": "ai",
-   "fact": "Luma Labs推出Luma Build，用户描述想要的创意工具，Luma的代理将其实现，并支持构建、分享和二次创作。",
-   "why_hot": "“说一句话就能做出工具”降低了创作门槛，符合普通用户对AI玩法的期待。",
+   "fact": "B 站日榜视频《【明日方舟】我让AI指挥AI指挥AI打卫戍……》播放热度 73.5 万，展示多层 AI 代理指挥游戏。",
+   "why_hot": "多智能体套娃玩法新奇有趣，游戏+AI 组合吸引普通用户围观 AI 自动化玩法。",
    "angles": [
-    "用Luma Build做一个日常小工具（如记账、待办、灵感板）的完整演示",
-    "盘点Luma Build适合普通人的5个创意场景，附描述词模板",
-    "对比Luma Build和传统无代码工具，普通人做小工具该选谁"
+    "用 AI 代理玩游戏的 3 种思路：截图识别、指令生成、自动操作",
+    "普通人能上手的 AI 游戏助手工具清单（非开发者版）",
+    "实测让 AI 写游戏攻略并自动执行，哪些环节会翻车"
    ],
    "xhs_titles": [
-    "说一句话就能做工具？Luma Build实测",
-    "不会代码也能做小工具，我试了Luma"
+    "AI 指挥 AI 打游戏，这玩法太野了",
+    "用 AI 自动打游戏，普通人能玩吗"
    ],
-   "audience": "想做小工具但不会编程的普通创作者",
-   "url": "https://x.com/LumaLabsAI/status/2135045801143615608",
-   "key": "77420b6858346cbb",
-   "image": "https://pbs.twimg.com/amplify_video_thumb/2135045659342356480/img/cC16DY0z_umjnoG2.jpg",
-   "image_local": "img/2026-12-22/08.jpg"
+   "audience": "游戏玩家、对 AI 自动化玩法好奇的普通用户",
+   "url": "https://www.bilibili.com/video/av117817898769807/",
+   "key": "150b421f3cf3e9a4",
+   "image": "http://i0.hdslb.com/bfs/archive/497012600b496430f309a141ab506e38b2731732.jpg",
+   "image_local": "img/2026-12-23/08.jpg"
   },
   {
-   "title": "4k恶意Agent技能传播Windows窃密程序",
-   "source": "Hacker News",
-   "heat": "284 分 · 87 评论",
-   "kind": "ai",
-   "fact": "研究称skills.sh上有约4k个恶意agent技能，会投递Windows infostealer窃密程序，HN讨论热度284分。",
-   "why_hot": "AI代理和技能插件普及后，安全问题开始影响普通用户，话题有警示价值。",
-   "angles": [
-    "普通人使用AI Agent技能前必须检查的5个安全点，做成清单",
-    "如何判断一个AI插件/技能是否可疑：看权限、来源、更新记录",
-    "分享安全使用AI代理的设置建议，覆盖浏览器、账号和本地文件"
-   ],
-   "xhs_titles": [
-    "AI插件也有毒？4千个恶意技能曝光",
-    "用AI代理前，先看这5条安全清单"
-   ],
-   "audience": "使用AI代理、插件和技能包的普通用户",
-   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-   "key": "aeee89f6664dd1ca",
-   "image": ""
-  },
-  {
-   "title": "NVIDIA garak：LLM漏洞扫描工具走红",
+   "title": "NVIDIA 开源电脑操作 Agent NOCA 登 GitHub 趋势",
    "source": "GitHub Trending",
-   "heat": "678 stars today",
+   "heat": "2,518 stars today",
    "kind": "ai",
-   "fact": "NVIDIA/garak是LLM漏洞扫描器，今日在GitHub Trending获得678 stars。",
-   "why_hot": "AI安全工具热度上升，普通用户也开始关心自己用的AI工具是否可靠。",
+   "fact": "NVIDIA/NOCA 是 NVIDIA 开源的计算机使用代理（computer-use agent）及 CLI，支持桌面、浏览器和终端工作流，今日获 2,518 stars。",
+   "why_hot": "电脑操作 Agent 是 AI 工具新方向，普通人关心能否让 AI 替自己操作电脑，项目热度高。",
    "angles": [
-    "用大白话介绍garak是做什么的，以及普通人需不需要关心",
-    "把AI安全扫描结果翻译成普通用户能懂的“AI工具避坑指南”",
-    "整理普通人自查AI工具安全性的3个简单动作，不涉及代码"
+    "NOCA 是什么？用大白话讲清电脑操作 Agent 能帮普通人做什么",
+    "实测 NOCA 自动完成浏览器/桌面任务的上手步骤（非开发者版）",
+    "对比 3 款电脑操作 Agent 工具，谁更适合普通用户"
    ],
    "xhs_titles": [
-    "AI也会被攻击？这个扫描工具火了",
-    "普通人需要关心AI安全吗？讲明白"
+    "英伟达开源电脑 Agent，能替你操作电脑",
+    "NOCA 上手实测：AI 帮你点鼠标"
    ],
-   "audience": "关注AI工具安全、非技术背景的普通用户",
-   "url": "https://github.com/NVIDIA/garak",
-   "key": "d37f0d30e402326b",
-   "image": "https://opengraph.githubassets.com/1/NVIDIA/garak",
-   "image_local": "img/2026-12-22/10.jpg"
+   "audience": "想用 AI 自动化电脑操作的普通用户、效率工具爱好者",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "key": "c9296c8efc3dc686",
+   "image": "https://opengraph.githubassets.com/1/NVIDIA/NOCA",
+   "image_local": "img/2026-12-23/09.jpg"
+  },
+  {
+   "title": "Mistral 发布 Discovery：科学家手里的前沿 AI",
+   "source": "Hacker News",
+   "heat": "1327 分 · 267 评论",
+   "kind": "ai",
+   "fact": "Mistral 发布 Mistral Discovery，定位为「科学家手中的前沿 AI」，在 Hacker News 获 1327 分、267 条评论。",
+   "why_hot": "Mistral 新模型发布受关注，普通用户关心新 AI 工具能否用于学习、科研和日常提效。",
+   "angles": [
+    "Mistral Discovery 是什么？普通用户能用它做什么（学习/科研/写作）",
+    "对比 Mistral 新模型与常用 AI 工具在中文任务上的表现",
+    "用 Mistral Discovery 做文献阅读和资料整理的实操步骤"
+   ],
+   "xhs_titles": [
+    "Mistral 新模型 Discovery，普通人能用吗",
+    "用 Mistral Discovery 读文献，实测"
+   ],
+   "audience": "学生、科研爱好者、想尝试新 AI 工具的普通用户",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "key": "ce9fdf22f6366813",
+   "image": ""
   }
  ]
 }
