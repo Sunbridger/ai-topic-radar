@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,11 +27,11 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 41
+   "count": 42
   },
   "GitHub Trending": {
    "ok": true,
-   "count": 21
+   "count": 23
   },
   "arXiv": {
    "ok": true,
@@ -40,19 +40,19 @@
   "X / FxTwitter": {
    "ok": false,
    "count": 0,
-   "error": "ValueError: FxTwitter 全部失败：OpenAI: 404 Client Error: Not Found for url: https://fxtwitter.com/OpenAI/feed.xml; AnthropicAI: 404 Client Error: Not Found for url: https://fxtwitter.com/AnthropicAI/feed.xml; karpathy: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/karpathy/feed.xml; _akhaliq: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/_akhaliq/feed.xml; sama: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/sama/feed.xml"
+   "error": "ValueError: FxTwitter 全部失败：OpenAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/OpenAI/feed.xml; AnthropicAI: 404 Client Error: Not Found for url: https://fxtwitter.com/AnthropicAI/feed.xml; karpathy: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/karpathy/feed.xml; _akhaliq: 404 Client Error: Not Found for url: https://fxtwitter.com/_akhaliq/feed.xml; sama: 404 Client Error: Not Found for url: https://fxtwitter.com/sama/feed.xml"
   }
  },
  "stats": {
-  "in": 272,
-  "sensitive": 9,
-  "seen": 7,
-  "dup": 28,
-  "stale": 40,
-  "ai": 39,
-  "trend": 120
+  "in": 275,
+  "sensitive": 4,
+  "seen": 5,
+  "dup": 31,
+  "stale": 27,
+  "ai": 50,
+  "trend": 117
  },
  "cards": 10,
- "note": "职场 AI 伪提效与 AI 二创视频最匹配，模型发布可作补充。",
+ "note": "AI教育、工具限制与国产模型是今日主线，借势热点需谨慎。",
  "pushed": true
 }
