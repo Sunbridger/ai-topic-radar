@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,32 +27,31 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 42
+   "count": 30
   },
   "GitHub Trending": {
    "ok": true,
-   "count": 23
+   "count": 18
   },
   "arXiv": {
    "ok": true,
    "count": 40
   },
   "X / FxTwitter": {
-   "ok": false,
-   "count": 0,
-   "error": "ValueError: FxTwitter 全部失败：OpenAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/OpenAI/feed.xml; AnthropicAI: 404 Client Error: Not Found for url: https://fxtwitter.com/AnthropicAI/feed.xml; karpathy: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/karpathy/feed.xml; _akhaliq: 404 Client Error: Not Found for url: https://fxtwitter.com/_akhaliq/feed.xml; sama: 404 Client Error: Not Found for url: https://fxtwitter.com/sama/feed.xml"
+   "ok": true,
+   "count": 15
   }
  },
  "stats": {
-  "in": 275,
-  "sensitive": 4,
+  "in": 273,
+  "sensitive": 9,
   "seen": 5,
-  "dup": 31,
-  "stale": 27,
-  "ai": 50,
-  "trend": 117
+  "dup": 33,
+  "stale": 42,
+  "ai": 36,
+  "trend": 122
  },
  "cards": 10,
- "note": "AI教育、工具限制与国产模型是今日主线，借势热点需谨慎。",
+ "note": "今日以模型争议与 AI 工具上新为主，适合做实测和教程。",
  "pushed": true
 }

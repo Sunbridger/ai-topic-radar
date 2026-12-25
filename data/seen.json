@@ -4,46 +4,6 @@
    "title": "Claude Fable 5.2 + GPT6.3 做的搜打撤，B站点击即玩",
    "date": "2026-12-19"
   },
-  "a326db6bc0e2bf38": {
-   "title": "GPT-6.3 Astra 能破解打码图，截图打码还安全吗？",
-   "date": "2026-12-17"
-  },
-  "d9eb1164b44e8fba": {
-   "title": "百度文心智能体平台宣布 12 月 31 日停运",
-   "date": "2026-12-17"
-  },
-  "a6098d23b3966a75": {
-   "title": "DeepSeek 逼近 500 tokens/s，大模型提速对普通人意味着什么",
-   "date": "2026-12-17"
-  },
-  "2baaaa9244a09b1c": {
-   "title": "AI 抗癌药研发或迎 3 年突破",
-   "date": "2026-12-17"
-  },
-  "7a0a63013e847278": {
-   "title": "Claude 输出刷屏被吐槽：AI 长文正在淹没同事",
-   "date": "2026-12-17"
-  },
-  "07c16019cbe10c1f": {
-   "title": "Gemini Live 1 与 Gemini Live Duplex 1 发布",
-   "date": "2026-12-17"
-  },
-  "ae369d29c9115c2b": {
-   "title": "DeepSeek Flash 在编程基准上超过 Sonnet 5.5 和 GPT-6 Astra",
-   "date": "2026-12-17"
-  },
-  "efe5b3f29d046b91": {
-   "title": "AI 整活视频：女儿更新后变聪明，全用在偷看电视",
-   "date": "2026-12-17"
-  },
-  "5be5d75b766897f2": {
-   "title": "Claude Code 最佳实践仓库走红，从 vibe coding 到 agentic engineering",
-   "date": "2026-12-17"
-  },
-  "21e910ca6d229971": {
-   "title": "RTX3070Ti 复产，仅三家合作伙伴规划供货",
-   "date": "2026-12-17"
-  },
   "45f75192882e7e05": {
    "title": "Deepseek v4.1 flash 1214 实测：便宜但时间不对？",
    "date": "2026-12-18"
@@ -319,6 +279,46 @@
   "fb46ecaf2106c625": {
    "title": "AI整活视频爆火：灭霸请病假、贾维斯销户",
    "date": "2026-12-24"
+  },
+  "01386d3ba5b7e0c8": {
+   "title": "DeepSeek 被寄予厚望：普通人怎么用它提效",
+   "date": "2026-12-25"
+  },
+  "e2b982082f37e8be": {
+   "title": "Claude 被曝对中文降智：用户怎么规避",
+   "date": "2026-12-25"
+  },
+  "8c6ab9a3b7ed60d2": {
+   "title": "豆包双旦整活：AI 帮普通人过日子",
+   "date": "2026-12-25"
+  },
+  "237541daa55bc09b": {
+   "title": "用 AI 整活童年动画：怀旧内容新玩法",
+   "date": "2026-12-25"
+  },
+  "51560702aae8eac6": {
+   "title": "英伟达要做前沿模型公司：AI 硬件新变局",
+   "date": "2026-12-25"
+  },
+  "2cd4b3db41ab6dc7": {
+   "title": "OpenAI Codex 禁止用代码作曲：AI 能力边界引争议",
+   "date": "2026-12-25"
+  },
+  "61587211dd13b2e3": {
+   "title": "Orca：用自己订阅跑一队 AI 机器人",
+   "date": "2026-12-25"
+  },
+  "f30221b4c9b5c713": {
+   "title": "t3code：手机远程控制 Claude Code 和 Codex",
+   "date": "2026-12-25"
+  },
+  "f528539ce6c0a8d0": {
+   "title": "reverse-api-engineer：把网站变成 API 的 AI 工具",
+   "date": "2026-12-25"
+  },
+  "61f46556e93d6f50": {
+   "title": "Horizon：用 AI 做自己的每日新闻雷达",
+   "date": "2026-12-25"
   }
  }
 }
