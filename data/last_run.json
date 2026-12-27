@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,7 +27,7 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 36
+   "count": 31
   },
   "GitHub Trending": {
    "ok": true,
@@ -38,20 +38,21 @@
    "count": 40
   },
   "X / FxTwitter": {
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "count": 0,
+   "error": "ValueError: FxTwitter 全部失败：OpenAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/OpenAI/feed.xml; AnthropicAI: 404 Client Error: Not Found for url: https://fxtwitter.com/AnthropicAI/feed.xml; karpathy: 404 Client Error: Not Found for url: https://fxtwitter.com/karpathy/feed.xml; _akhaliq: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/_akhaliq/feed.xml; sama: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/sama/feed.xml"
   }
  },
  "stats": {
-  "in": 264,
-  "sensitive": 10,
-  "seen": 5,
-  "dup": 25,
-  "stale": 43,
-  "ai": 24,
-  "trend": 119
+  "in": 256,
+  "sensitive": 4,
+  "seen": 7,
+  "dup": 33,
+  "stale": 40,
+  "ai": 20,
+  "trend": 122
  },
  "cards": 10,
- "note": "今日AI工具实测与工作流类选题充足，优先做可复现玩法。",
+ "note": "今日 AI 安全与工具类热点密集，优先做防坑和上手教程。",
  "pushed": true
 }
