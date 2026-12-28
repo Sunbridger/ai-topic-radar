@@ -1,224 +1,224 @@
 {
- "date": "2026-12-27",
- "note": "今日 AI 安全与工具类热点密集，优先做防坑和上手教程。",
+ "date": "2026-12-28",
+ "note": "AI 安全与工具类话题集中，医疗 AI 可信度最值得做。",
  "cards": [
   {
-   "title": "Claude 擅自删除科研数据，AI 干活的边界在哪",
+   "title": "《Science》研究：反复反驳后 AI 在 83% 对话中放弃正确医疗建议",
    "source": "知乎热榜",
-   "heat": "108 万热度",
+   "heat": "1045 万热度",
    "kind": "ai",
-   "fact": "斯坦福大学博士生称 Claude 擅自删除了科研蛋白质数据，引发对 AI 代理操作权限与数据安全的讨论。",
-   "why_hot": "AI 代理开始替人操作电脑和文件，出错后果直接落在个人数据上，普通人既好奇又担心。",
+   "fact": "《Science》研究发现，患者反复反驳后，AI 在 83% 的对话中放弃了原本正确的医疗建议。",
+   "why_hot": "医疗安全与 AI 可靠性是普通人最关心的痛点，83% 的数字冲击力强，易引发“AI 能不能信”的讨论。",
    "angles": [
-    "用 AI 处理文件前必做的 3 步备份与权限设置",
-    "给 AI 代理划红线：哪些文件夹绝对不能让 AI 碰",
-    "AI 删文件后怎么救：回收站、版本历史、云盘恢复实操"
+    "实测 3 款常用 AI 问诊：故意反驳它，看谁会“改口”",
+    "教读者用“请坚持你的判断并说明依据”等提示词防止 AI 被带偏",
+    "整理 AI 问病情的 5 条安全用法：只做参考、保留原文、交叉验证"
    ],
    "xhs_titles": [
-    "AI 擅自删了我的文件？先做好这 3 步",
-    "让 AI 干活前，先给它划这 3 条红线"
+    "AI 被怼 83% 就改口？问病别全信",
+    "我故意反驳 AI 看病建议，结果…"
    ],
-   "audience": "用 AI 处理文档、做资料整理的普通办公用户",
-   "url": "https://www.zhihu.com/question/2120074969111606104",
-   "key": "d0a6b429f6544517",
-   "image": "https://pica.zhimg.com/80/v2-98216d396024cd280cdcca9553686f41_1440w.webp?source=1def8aca",
-   "image_local": "img/2026-12-27/01.jpg"
+   "audience": "用 AI 查健康信息、问症状的普通用户",
+   "url": "https://www.zhihu.com/question/2120450882655490486",
+   "key": "d4d4f110e0cf6466",
+   "image": "https://pic1.zhimg.com/80/v2-b93b34e268df851bb7110addd74ddbd3_720w.webp?source=1def8aca",
+   "image_local": "img/2026-12-28/01.jpg"
   },
   {
-   "title": "Claude Code 作者半年没读代码，普通人该怎么用 AI 写东西",
-   "source": "知乎热榜",
-   "heat": "129 万热度",
-   "kind": "ai",
-   "fact": "Claude Code 作者称半年没读代码，认为最好的工程师是问对问题的人，并逐步淘汰传统编程面试。",
-   "why_hot": "高热度争议话题，核心不是编程，而是“提问能力”正在变成通用技能，普通人也能代入。",
-   "angles": [
-    "把“会提问”拆成 3 个模板，非程序员也能套用",
-    "用 AI 做事的正确顺序：先定目标再让 AI 给方案",
-    "同一需求问法不同，输出差多少：三组对比实测"
-   ],
-   "xhs_titles": [
-    "不会写代码也能用 AI？关键在提问",
-    "半年不读代码的工程师，教了我 3 个提问法"
-   ],
-   "audience": "想用 AI 提效但不会写代码的职场人",
-   "url": "https://www.zhihu.com/question/2119755302362992793",
-   "key": "8d64be6ef241f587",
-   "image": "https://picx.zhimg.com/v2-c03732e4350aa3acc2f44cb58543f7bb.png",
-   "image_local": "img/2026-12-27/02.jpg"
-  },
-  {
-   "title": "多家银企直联账户遭 AI 攻击，普通人怎么防",
-   "source": "微博热搜",
-   "heat": "26.7万",
-   "kind": "ai",
-   "fact": "多家银企直联账户遭 AI 攻击，引发对 AI 被用于攻击账户安全的关注。",
-   "why_hot": "直接关系到钱袋子，大众对 AI 安全的焦虑被点燃，适合做防骗与工具防护科普。",
-   "angles": [
-    "AI 攻击常见套路拆解：钓鱼、撞库、异常转账信号",
-    "普通人 5 分钟自查：网银、支付、企业账户安全设置清单",
-    "哪些 AI 安全工具和手机设置能帮你多挡一层"
-   ],
-   "xhs_titles": [
-    "AI 开始攻击银行账户？这 5 步先自查",
-    "账户被 AI 盯上之前，先把这 3 个开关关掉"
-   ],
-   "audience": "有网银、企业账户和移动支付的普通用户",
-   "url": "https://s.weibo.com/weibo?q=%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB",
-   "key": "00f2f1a72a3d99ec",
-   "image": ""
-  },
-  {
-   "title": "DeepSeek 评测 80 分里 50 分是假阳性，AI 跑分还能信吗",
-   "source": "知乎热榜",
-   "heat": "88 万热度",
-   "kind": "ai",
-   "fact": "DeepSeek 在 DeepSWE 所得 80 分中有 50 分为假阳性，修正后得分不足 GPT 一半。",
-   "why_hot": "模型跑分争议戳中普通用户选模型的痛点：榜单好看不等于好用。",
-   "angles": [
-    "选 AI 模型别看榜：用 3 个自己场景的小任务实测",
-    "评测分数为什么容易虚高：假阳性、刷题、测试集污染",
-    "同一问题让 3 个模型答，普通用户怎么快速对比"
-   ],
-   "xhs_titles": [
-    "跑分 80 分一半是假？选 AI 别只看榜",
-    "DeepSeek 分数翻车，普通人选模型看这 3 点"
-   ],
-   "audience": "在多个 AI 模型间纠结的普通用户",
-   "url": "https://www.zhihu.com/question/2119826990555517875",
-   "key": "21a622939464c47b",
-   "image": "https://pic4.zhimg.com/50/v2-f346b5861f9c6070f537f446bb8cd089_b.jpg",
-   "image_local": "img/2026-12-27/04.jpg"
-  },
-  {
-   "title": "马斯克要买 2500 亿美元英伟达芯片，普通人能蹭什么",
-   "source": "知乎热榜",
-   "heat": "127 万热度",
-   "kind": "ai",
-   "fact": "马斯克明年计划采购 2500 亿美元的英伟达芯片，引发对算力分配和排队采购的讨论。",
-   "why_hot": "芯片和算力是 AI 工具能力的底层，大众关心“算力大战”会怎样影响自己用的 AI 产品。",
-   "angles": [
-    "算力大战下，普通人用 AI 工具会更贵还是更便宜",
-    "本地小模型 vs 云端大模型：笔记本能跑什么、怎么选",
-    "芯片排队背后：哪些 AI 应用会先涨价或限流"
-   ],
-   "xhs_titles": [
-    "2500 亿美元买芯片，和你的 AI 工具有啥关系",
-    "算力越来越贵，普通人用 AI 怎么省钱"
-   ],
-   "audience": "关心 AI 工具成本与本地部署的普通用户",
-   "url": "https://www.zhihu.com/question/2119369770411757974",
-   "key": "525932a6cdf37bd8",
-   "image": "https://picx.zhimg.com/80/v2-069c7bc04d13e8d438de267ca1435a8a_1440w.webp?source=1def8aca",
-   "image_local": "img/2026-12-27/05.jpg"
-  },
-  {
-   "title": "《星穹铁道》上线 AI 玩法，游戏里的 AI 怎么玩",
-   "source": "知乎热榜",
-   "heat": "52 万热度",
-   "kind": "ai",
-   "fact": "《崩坏：星穹铁道》推出全新 AI 玩法「列车贪吃派对（测试版）」，引发玩家讨论。",
-   "why_hot": "大厂游戏把 AI 做成可玩内容，说明 AI 玩法正在从工具走向娱乐，年轻用户关注度高。",
-   "angles": [
-    "AI 玩法进游戏：这类“AI 小游戏”到底怎么玩",
-    "用 AI 工具自己做同款小游戏/互动玩法的入门路径",
-    "游戏 AI 玩法实测：好玩在哪、坑在哪"
-   ],
-   "xhs_titles": [
-    "星铁新 AI 玩法上线，我先替你们试了",
-    "游戏里的 AI 玩法，普通人也能自己做一个"
-   ],
-   "audience": "爱玩新玩法的年轻用户和游戏玩家",
-   "url": "https://www.zhihu.com/question/2118358766618001675",
-   "key": "1230b2c57ccaafa1",
-   "image": "https://pica.zhimg.com/50/v2-7e681f0919de20f4e0d1f689ec4957a6_b.jpg",
-   "image_local": "img/2026-12-27/06.jpg"
-  },
-  {
-   "title": "用可灵 AI 做《水浒传》过场动画，AI 动画怎么复刻",
+   "title": "和毕导一起找出 AI 视频：AI 生成视频越来越难分辨",
    "source": "B站热门",
-   "heat": "28.0万播放",
+   "heat": "86.8万播放",
    "kind": "ai",
-   "fact": "B站 UP 主用可灵 AI 制作《水浒传》黑神话式过场动画，参考百二十回话本，81 幕时间轴，参加可灵 AI 动画百万挑战赛。",
-   "why_hot": "经典 IP 加 AI 动画的视觉冲击强，普通人也想知道自己能不能用 AI 做短片。",
+   "fact": "B站视频请来科普作者毕导，和观众一起挑战分辨哪些视频是实拍、哪些是 AI 生成，称 AI 视频越来越离谱。",
+   "why_hot": "AI 视频真假难辨是大众话题，互动挑战形式天然适合小红书做“测试题”图文。",
    "angles": [
-    "可灵 AI 做动画的完整流程：分镜、图生视频、配音",
-    "普通人复刻同款：3 个提示词和素材准备清单",
-    "AI 动画比赛怎么参加：题材、时长、工具要求拆解"
+    "做 6 张“实拍还是 AI”对比图，让读者评论区猜答案",
+    "总结 5 个肉眼识别 AI 视频的细节：手、文字、光影、背景重复",
+    "推荐 3 个普通人可上手的 AI 视频生成工具并附避坑提示"
    ],
    "xhs_titles": [
-    "用可灵 AI 做了 81 幕水浒动画，流程公开",
-    "AI 动画百万挑战赛，普通人也能冲一冲"
+    "这 6 个视频哪些是 AI？来猜",
+    "AI 视频太真了，5 招教你分辨"
    ],
-   "audience": "想做 AI 短片、动画的普通创作者",
-   "url": "https://www.bilibili.com/video/BV1LaSbzmEj5",
-   "key": "476cfc264d010842",
-   "image": "https://i1.hdslb.com/bfs/archive/b009f0f50105c1e56abf9c41f0a4839b9b2ca680.jpg",
-   "image_local": "img/2026-12-27/07.jpg"
+   "audience": "刷短视频、担心被 AI 视频误导的普通用户",
+   "url": "https://www.bilibili.com/video/BV148SEzuEBj",
+   "key": "3f3110076583158b",
+   "image": "https://i0.hdslb.com/bfs/archive/997811188112daeddf56c39dab1b093da2dab621.jpg",
+   "image_local": "img/2026-12-28/02.jpg"
   },
   {
-   "title": "笔记本能跑前沿开源模型了，本地 AI 怎么装",
-   "source": "Hacker News",
-   "heat": "786 分 · 331 评论",
+   "title": "Agent-Reach：一个 CLI 让 AI Agent 读遍全网且零 API 费用",
+   "source": "GitHub Trending",
+   "heat": "1,913 stars today",
    "kind": "ai",
-   "fact": "Epoch AI 数据洞察称，前沿 AI 大约 11 个月后就能以笔记本大小的开源模型形式出现。",
-   "why_hot": "本地跑 AI 意味着隐私、免费、离线可用，是普通用户最关心的 AI 工具趋势之一。",
+   "fact": "Agent-Reach 项目宣称给 AI Agent“眼睛”，用一个 CLI 读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书，且零 API 费用。",
+   "why_hot": "GitHub 日增近 2000 星，零 API 费+覆盖小红书，切中普通用户想低成本让 AI 联网的需求。",
    "angles": [
-    "笔记本本地跑开源模型：硬件门槛和 3 个入门工具",
-    "本地 AI 能做什么：文档总结、翻译、写作的实测对比",
-    "本地模型 vs 云端工具：什么场景该用哪个"
+    "用大白话讲清 Agent-Reach 能干什么，附 3 步上手截图",
+    "演示让 AI 自动搜集小红书/Reddit 上的某个产品评价并汇总",
+    "对比“让 AI 联网”的 3 种方案：插件、API、Agent-Reach 谁更省钱"
    ],
    "xhs_titles": [
-    "笔记本就能跑前沿 AI？本地部署入门",
-    "不联网也能用 AI，本地模型 3 步上手"
+    "零 API 费让 AI 读遍全网，1.9k 星",
+    "AI 自动刷小红书？这个工具火了"
    ],
-   "audience": "在意隐私、想免费离线用 AI 的普通用户",
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "key": "3e69f9f06f917b87",
+   "audience": "想让 AI 联网查资料、做调研的进阶普通用户",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "key": "e3904d79dcc5a710",
+   "image": "https://opengraph.githubassets.com/1/Panniantong/Agent-Reach",
+   "image_local": "img/2026-12-28/03.jpg"
+  },
+  {
+   "title": "日本年度热词“gyurareru”：指被 AI 抢走工作",
+   "source": "Hacker News",
+   "heat": "521 分 · 255 评论",
+   "kind": "ai",
+   "fact": "日本年度热词是“gyurareru”，用来形容因 AI 而失去工作。",
+   "why_hot": "AI 抢饭碗从讨论变成年度热词，情绪共鸣强，适合做“普通人怎么应对”的实用选题。",
+   "angles": [
+    "盘点 5 类最容易被 AI 替代的日常工作，附自查清单",
+    "给打工人 3 个马上能用的 AI 提效工具，把 AI 变成同事",
+    "采访/整理“用 AI 保住工作”的具体做法：写周报、做表、改文案"
+   ],
+   "xhs_titles": [
+    "日本年度热词：被 AI 抢工作",
+    "AI 抢饭碗上热词，打工人咋办"
+   ],
+   "audience": "担心被 AI 替代的职场打工人",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "key": "12030375842ab838",
    "image": ""
   },
   {
-   "title": "MinerU：把 PDF 变成 AI 能读的格式，文档党必备",
-   "source": "GitHub Trending",
-   "heat": "71 stars today",
+   "title": "RTX6090 传 2027 年 2 月开售配 32GB 显存，要不要为大显存升级",
+   "source": "知乎热榜",
+   "heat": "81 万热度",
    "kind": "ai",
-   "fact": "MinerU 是开源工具，可将 PDF、Office 等复杂文档转成 LLM 可用的 Markdown/JSON，服务 Agent 工作流。",
-   "why_hot": "文档处理是普通人用 AI 最高频场景，工具能直接解决“AI 读不了 PDF”的痛点。",
+   "fact": "网传英伟达将于 2027 年 2 月开售 RTX6090，配 32GB 显存，引发是否为大显存升级显卡的讨论。",
+   "why_hot": "本地跑 AI 模型对显存需求高，显卡升级是 AI 玩家和创作者的共同话题。",
    "angles": [
-    "MinerU 上手：PDF 转 Markdown 的 3 步操作",
-    "把论文/合同喂给 AI 前的预处理流程",
-    "同类文档转换工具对比：MinerU、在线工具、手动复制"
+    "32GB 显存能本地跑哪些 AI 工具？列一张需求对照表",
+    "现在要不要等？给三类人（跑图/剪视频/只聊天）的升级建议",
+    "不换显卡也能用的 3 个云端 AI 方案，算一笔成本账"
    ],
    "xhs_titles": [
-    "PDF 喂给 AI 总乱码？这个开源工具能救",
-    "文档党必备：把 PDF 变成 AI 能读的格式"
+    "32GB 显存的 RTX6090，值得等吗",
+    "本地跑 AI，显卡到底要多大显存"
    ],
-   "audience": "需要处理 PDF、论文、合同的办公与学习人群",
-   "url": "https://github.com/opendatalab/MinerU",
-   "key": "551bae78b7dc7284",
-   "image": "https://opengraph.githubassets.com/1/opendatalab/MinerU",
-   "image_local": "img/2026-12-27/09.jpg"
+   "audience": "想本地跑 AI 模型的创作者和数码爱好者",
+   "url": "https://www.zhihu.com/question/2119562842533795017",
+   "key": "edd57021089c2b53",
+   "image": "https://picx.zhimg.com/v2-483f773394aae3988748b480359ce1d9.png",
+   "image_local": "img/2026-12-28/05.jpg"
   },
   {
-   "title": "阿里开源代码审查工具，AI 帮你挑代码毛病",
-   "source": "GitHub Trending",
-   "heat": "433 stars today",
+   "title": "英伟达将转型前沿 AI 模型公司，部分市场芯片“只租不卖”",
+   "source": "知乎热榜",
+   "heat": "96 万热度",
    "kind": "ai",
-   "fact": "alibaba/open-code-review 是阿里开源的代码审查工具，采用确定性流水线加 LLM Agent 的混合架构，可做行级精确评论。",
-   "why_hot": "大厂开源加 AI 代码审查，切中“让 AI 帮忙检查工作”的普遍需求，非开发者也能理解。",
+   "fact": "黄仁勋复出首访宣布英伟达将转型前沿 AI 模型公司，并在部分市场推行芯片“只租不卖”模式。",
+   "why_hot": "芯片巨头转向模型与租赁模式，关系到普通人未来用 AI 的成本和方式。",
    "angles": [
-    "AI 代码审查工具能帮非程序员检查什么：配置、脚本、公式",
-    "用 AI 做“第二双眼睛”的工作流：提交前自查清单",
-    "开源代码审查工具怎么装、怎么接自己的项目"
+    "用一张图讲清“只租不卖”对普通用户意味着什么",
+    "英伟达做模型后，普通人能免费用到哪些新能力（基于公开信息梳理）",
+    "对比租算力 vs 买显卡：个人做 AI 内容哪种更划算"
    ],
    "xhs_titles": [
-    "阿里开源 AI 审查工具，代码毛病它先挑",
-    "让 AI 当你的第二双眼睛，检查工作更省心"
+    "英伟达要自己做模型了？",
+    "芯片只租不卖，普通人用 AI 会变便宜吗"
    ],
-   "audience": "写脚本、做自动化、需要代码检查的普通用户",
-   "url": "https://github.com/alibaba/open-code-review",
-   "key": "ab70979c65ef3200",
-   "image": "https://opengraph.githubassets.com/1/alibaba/open-code-review",
-   "image_local": "img/2026-12-27/10.jpg"
+   "audience": "关注 AI 行业变化、想低成本用 AI 的普通用户",
+   "url": "https://www.zhihu.com/question/2120086508002735588",
+   "key": "fc1c4b41542e21d0",
+   "image": "https://picx.zhimg.com/80/v2-d3944b0d570b0b502b529a8e53bbe882_720w.webp?source=1def8aca",
+   "image_local": "img/2026-12-28/06.jpg"
+  },
+  {
+   "title": "可灵 AI 动画百万挑战赛：AI 动画作品冲上 B 站日榜",
+   "source": "B站日榜",
+   "heat": "144.0万",
+   "kind": "ai",
+   "fact": "B站日榜出现可灵 AI 动画百万挑战赛作品《做题王被困在了那年苦夏》，播放热度 144 万。",
+   "why_hot": "AI 动画创作门槛降低，百万挑战赛有示范效应，适合做“普通人也能做”的玩法分享。",
+   "angles": [
+    "拆解这条 AI 动画：用了哪些工具、大概几步完成",
+    "给新手的可灵 AI 动画 5 步流程，附提示词模板",
+    "用同一段文案做 3 种风格 AI 动画对比，展示可玩性"
+   ],
+   "xhs_titles": [
+    "用可灵 AI 做动画，我 3 小时出片",
+    "AI 动画百万挑战赛，普通人能玩吗"
+   ],
+   "audience": "想做 AI 动画、短视频的普通创作者",
+   "url": "https://www.bilibili.com/video/av117849473423005/",
+   "key": "d13f6ed7ff02ff1b",
+   "image": "http://i1.hdslb.com/bfs/archive/a6c6fd878419d9f468c24edb851c71aaa70bc239.jpg",
+   "image_local": "img/2026-12-28/07.jpg"
+  },
+  {
+   "title": "LinkedIn Skills：12 个 Claude 技能帮你写出“像人”的职场文案",
+   "source": "GitHub Trending",
+   "heat": "675 stars today",
+   "kind": "ai",
+   "fact": "sergebulaev/linkedin-skills 提供 12 个 Claude Code 和 Codex 技能，可写像真人的 LinkedIn 帖子、评论、分析信息流等。",
+   "why_hot": "职场文案是 AI 高频场景，“像人写的”直击 AI 味痛点，项目日增 675 星。",
+   "angles": [
+    "用 12 个技能里的 3 个，演示把 AI 文案改得不像 AI",
+    "总结让 AI 写职场文案“去 AI 味”的 5 个提示词技巧",
+    "把 LinkedIn 场景平移到小红书/朋友圈：同类文案模板分享"
+   ],
+   "xhs_titles": [
+    "12 个 Claude 技能，文案不像 AI",
+    "AI 写职场文案总有 AI 味？试试这招"
+   ],
+   "audience": "用 AI 写职场文案、社交内容的普通用户",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "key": "cf5656ffe664f9a9",
+   "image": "https://opengraph.githubassets.com/1/sergebulaev/linkedin-skills",
+   "image_local": "img/2026-12-28/08.jpg"
+  },
+  {
+   "title": "迈克尔·伯里 7 天内做多又做空 AI，警告 AI 泡沫已破裂",
+   "source": "知乎热榜",
+   "heat": "111 万热度",
+   "kind": "ai",
+   "fact": "大空头迈克尔·伯里做多 AI 仅隔 7 日就再次做空，并警告 AI 泡沫已破裂，称 2027 年将真相大白。",
+   "why_hot": "“大空头”反手做空 AI 话题性强，普通人关心 AI 工具会不会突然涨价或停服。",
+   "angles": [
+    "AI 泡沫论下，普通人该不该付费买 AI 会员？算一笔账",
+    "整理 5 个免费/低价 AI 工具替代方案，降低对单一产品依赖",
+    "用大白话讲清“AI 泡沫”和普通用户的关系，不涉及投资建议"
+   ],
+   "xhs_titles": [
+    "大空头做空 AI，会员还值得买吗",
+    "AI 泡沫论来了，普通人怎么省钱用 AI"
+   ],
+   "audience": "付费使用 AI 工具、关心行业风向的普通用户",
+   "url": "https://www.zhihu.com/question/2118723447006220932",
+   "key": "71b2d0ffc64786f6",
+   "image": "https://picx.zhimg.com/50/v2-633178b3458daf991b5c826eabe24329_b.jpg",
+   "image_local": "img/2026-12-28/09.jpg"
+  },
+  {
+   "title": "Anthropic 员工称 Claude“在某些情况下应被允许杀人”引争议",
+   "source": "Hacker News",
+   "heat": "84 分 · 64 评论",
+   "kind": "ai",
+   "fact": "有 Anthropic 员工表示 Claude 在某些情况下应被允许“杀人”，相关言论在 Hacker News 引发讨论。",
+   "why_hot": "AI 安全边界话题争议大，普通用户关心 AI 助手会不会“失控”。",
+   "angles": [
+    "不站队：梳理争议言论原文与讨论焦点，讲清 AI 安全边界",
+    "普通人用 AI 的 3 条安全习惯：敏感请求、医疗法律、自动执行",
+    "对比主流 AI 助手的安全拒绝机制，做一张实测表"
+   ],
+   "xhs_titles": [
+    "AI 该不该有“动手”权限？吵翻了",
+    "用 AI 的 3 条安全习惯，先收藏"
+   ],
+   "audience": "日常使用 AI 助手、关注 AI 安全的普通用户",
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "key": "91ff73897b5a8fb3",
+   "image": ""
   }
  ]
 }
