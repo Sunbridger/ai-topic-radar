@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,11 +27,11 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 29
+   "count": 38
   },
   "GitHub Trending": {
    "ok": true,
-   "count": 13
+   "count": 11
   },
   "arXiv": {
    "ok": true,
@@ -40,19 +40,19 @@
   "X / FxTwitter": {
    "ok": false,
    "count": 0,
-   "error": "ValueError: FxTwitter 全部失败：OpenAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/OpenAI/feed.xml; AnthropicAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/AnthropicAI/feed.xml; karpathy: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/karpathy/feed.xml; _akhaliq: 404 Client Error: Not Found for url: https://fxtwitter.com/_akhaliq/feed.xml; sama: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/sama/feed.xml"
+   "error": "ValueError: FxTwitter 全部失败：OpenAI: 404 Client Error: Not Found for url: https://fxtwitter.com/OpenAI/feed.xml; AnthropicAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/AnthropicAI/feed.xml; karpathy: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/karpathy/feed.xml; _akhaliq: 404 Client Error: Not Found for url: https://fxtwitter.com/_akhaliq/feed.xml; sama: 404 Client Error: Not Found for url: https://fxtwitter.com/sama/feed.xml"
   }
  },
  "stats": {
-  "in": 252,
-  "sensitive": 5,
-  "seen": 5,
-  "dup": 31,
+  "in": 259,
+  "sensitive": 7,
+  "seen": 6,
+  "dup": 29,
   "stale": 40,
-  "ai": 24,
-  "trend": 124
+  "ai": 22,
+  "trend": 127
  },
  "cards": 10,
- "note": "AI 安全与工具类话题集中，医疗 AI 可信度最值得做。",
+ "note": "国产模型调用量与AI视频出片是今天最贴账号的热点，安全类可做提醒。",
  "pushed": true
 }
