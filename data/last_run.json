@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,7 +27,7 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 38
+   "count": 50
   },
   "GitHub Trending": {
    "ok": true,
@@ -38,21 +38,20 @@
    "count": 40
   },
   "X / FxTwitter": {
-   "ok": false,
-   "count": 0,
-   "error": "ValueError: FxTwitter 全部失败：OpenAI: 404 Client Error: Not Found for url: https://fxtwitter.com/OpenAI/feed.xml; AnthropicAI: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/AnthropicAI/feed.xml; karpathy: 500 Server Error: Internal Server Error for url: https://fxtwitter.com/karpathy/feed.xml; _akhaliq: 404 Client Error: Not Found for url: https://fxtwitter.com/_akhaliq/feed.xml; sama: 404 Client Error: Not Found for url: https://fxtwitter.com/sama/feed.xml"
+   "ok": true,
+   "count": 15
   }
  },
  "stats": {
-  "in": 259,
-  "sensitive": 7,
+  "in": 286,
+  "sensitive": 1,
   "seen": 6,
-  "dup": 29,
-  "stale": 40,
-  "ai": 22,
-  "trend": 127
+  "dup": 35,
+  "stale": 30,
+  "ai": 58,
+  "trend": 120
  },
  "cards": 10,
- "note": "国产模型调用量与AI视频出片是今天最贴账号的热点，安全类可做提醒。",
+ "note": "AI短剧与隐私安全双线领跑，实测和教程类最易出爆款。",
  "pushed": true
 }
