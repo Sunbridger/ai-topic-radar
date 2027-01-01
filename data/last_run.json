@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,11 +27,11 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 33
+   "count": 47
   },
   "GitHub Trending": {
    "ok": true,
-   "count": 16
+   "count": 11
   },
   "arXiv": {
    "ok": true,
@@ -39,19 +39,19 @@
   },
   "X / FxTwitter": {
    "ok": true,
-   "count": 3
+   "count": 15
   }
  },
  "stats": {
-  "in": 262,
-  "sensitive": 4,
-  "seen": 6,
+  "in": 283,
+  "sensitive": 12,
+  "seen": 4,
   "dup": 30,
-  "stale": 3,
-  "ai": 66,
-  "trend": 125
+  "stale": 50,
+  "ai": 44,
+  "trend": 111
  },
  "cards": 10,
- "note": "模型争议与AI工具生态齐热，优先做实测与入门玩法。",
+ "note": "今日 AI 工具与隐私话题密集，学习插件和国产模型对比最值得先做。",
  "pushed": true
 }
