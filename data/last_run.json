@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "statuses": {
   "微博热搜": {
    "ok": true,
@@ -27,31 +27,32 @@
   },
   "Hacker News": {
    "ok": true,
-   "count": 47
+   "count": 32
   },
   "GitHub Trending": {
    "ok": true,
-   "count": 11
+   "count": 15
   },
   "arXiv": {
    "ok": true,
    "count": 40
   },
   "X / FxTwitter": {
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "count": 0,
+   "error": "ValueError: FxTwitter 全部失败：OpenAI: 404 Client Error: Not Found for url: https://fxtwitter.com/OpenAI/feed.xml; AnthropicAI: 404 Client Error: Not Found for url: https://fxtwitter.com/AnthropicAI/feed.xml; karpathy: 404 Client Error: Not Found for url: https://fxtwitter.com/karpathy/feed.xml; _akhaliq: 404 Client Error: Not Found for url: https://fxtwitter.com/_akhaliq/feed.xml; sama: 404 Client Error: Not Found for url: https://fxtwitter.com/sama/feed.xml"
   }
  },
  "stats": {
-  "in": 283,
-  "sensitive": 12,
-  "seen": 4,
-  "dup": 30,
-  "stale": 50,
-  "ai": 44,
-  "trend": 111
+  "in": 257,
+  "sensitive": 6,
+  "seen": 1,
+  "dup": 27,
+  "stale": 40,
+  "ai": 36,
+  "trend": 119
  },
  "cards": 10,
- "note": "今日 AI 工具与隐私话题密集，学习插件和国产模型对比最值得先做。",
+ "note": "隐私安全与AI玩法双主线，安全类选题优先。",
  "pushed": true
 }
